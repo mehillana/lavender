@@ -27,7 +27,7 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
       - name: Build
-        run: npm run build
+        run: npx vite build --configLoader native
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
