@@ -1,0 +1,3752 @@
+{
+  "Features": {
+    "ca": "Funcionalitats",
+    "fr": "Fonctionnalités",
+    "oc": "Foncionalitats",
+    "zh": "功能"
+  },
+  "Event types": {
+    "ca": "Tipus d’esdeveniments",
+    "fr": "Types d’événements",
+    "oc": "Tipes d’eveniments",
+    "zh": "事件类型"
+  },
+  "Open Lavender": {
+    "ca": "Obre Lavender",
+    "fr": "Ouvrir Lavender",
+    "oc": "Dubrir Lavender",
+    "zh": "打开 Lavender"
+  },
+  "Open source. Free forever. Yours.": {
+    "ca": "Codi obert. Gratuït per sempre. Teu.",
+    "fr": "Open source. Gratuit pour toujours. À vous.",
+    "oc": "Còdi dubèrt. Gratuit entà tostemp. Teu.",
+    "zh": "开源。永久免费。完全属于你。"
+  },
+  "The calendar that <em>listens.</em>": {
+    "ca": "El calendari que <em>t’escolta.</em>",
+    "fr": "Le calendrier qui <em>vous écoute.</em>",
+    "oc": "Eth calendari que <em>t’escota.</em>",
+    "zh": "会<em>倾听</em>的日历。"
+  },
+  "Type one sentence. Lavender turns it into events, celebrations and multi-day tasks, with notes built in, a calendar for every person you love, and quests that make planning feel like play.": {
+    "ca": "Escriu una frase. Lavender la converteix en esdeveniments, celebracions i tasques de diversos dies, amb notes integrades, un calendari per a cada persona que estimes i missions que fan que planificar sembli un joc.",
+    "fr": "Tapez une phrase. Lavender la transforme en événements, célébrations et tâches de plusieurs jours, avec des notes intégrées, un calendrier pour chaque personne que vous aimez et des quêtes qui font de la planification un jeu.",
+    "oc": "Escriu ua frasa. Lavender la convertís en eveniments, celebracions e tasques de diuèrsi dies, damb notes integrades, un calendari entà cada persona qu’aimes e misions que hèn deth planificar un jòc.",
+    "zh": "输入一句话，Lavender 就能把它变成事件、庆祝日和多日任务；内置笔记，为每位亲友准备专属日历，还有让规划像游戏一样有趣的任务挑战。"
+  },
+  "Open Lavender, it's free": {
+    "ca": "Obre Lavender, és gratuït",
+    "fr": "Ouvrir Lavender, c’est gratuit",
+    "oc": "Dubrir Lavender, ei gratuit",
+    "zh": "打开 Lavender，完全免费"
+  },
+  "See what's inside": {
+    "ca": "Mira què hi ha a dins",
+    "fr": "Découvrir ce qu’il y a dedans",
+    "oc": "Guarda qué i a laguens",
+    "zh": "看看里面有什么"
+  },
+  "No account. No ads. No tracking. Your calendar stays in your browser.": {
+    "ca": "Sense compte. Sense anuncis. Sense seguiment. El teu calendari es queda al teu navegador.",
+    "fr": "Pas de compte. Pas de pub. Pas de pistage. Votre calendrier reste dans votre navigateur.",
+    "oc": "Sense compte. Sense publicitat. Sense seguiment. Eth teu calendari que demore en eth teu navegador.",
+    "zh": "无需账号，没有广告，不追踪。你的日历只保存在浏览器中。"
+  },
+  "Smart bar": {
+    "ca": "Barra intel·ligent",
+    "fr": "Barre intelligente",
+    "oc": "Barra intelligenta",
+    "zh": "智能栏"
+  },
+  "10:00 Design review": {
+    "ca": "10:00 Revisió del disseny",
+    "fr": "10:00 Revue du design",
+    "oc": "10:00 Revision deth disseny",
+    "zh": "10:00 设计评审"
+  },
+  "Marta's birthday": {
+    "ca": "Aniversari de Marta",
+    "fr": "Anniversaire de Marta",
+    "oc": "Aniversari de Marta",
+    "zh": "Marta 的生日"
+  },
+  "Ship v2, 4 days": {
+    "ca": "Llançar la v2, 4 dies",
+    "fr": "Livrer la v2, 4 jours",
+    "oc": "Lançar era v2, 4 dies",
+    "zh": "发布 v2，4 天"
+  },
+  "Everything your week wants, <em>nothing it doesn't.</em>": {
+    "ca": "Tot el que necessita la teva setmana, <em>i res més.</em>",
+    "fr": "Tout ce que veut votre semaine, <em>rien de plus.</em>",
+    "oc": "Tot çò que vò era tua setmana, <em>e arren mès.</em>",
+    "zh": "你的一周所需的一切，<em>不多一分。</em>"
+  },
+  "Say it. It's scheduled.": {
+    "ca": "Digues-ho. Ja és a l’agenda.",
+    "fr": "Dites-le. C’est planifié.",
+    "oc": "Digues-ac. Ja ei programat.",
+    "zh": "说出来，就安排好了。"
+  },
+  "The Smart bar reads plain English: dates, times, ranges, people and types. \"Dinner with Marta Friday 8pm\" becomes a real event before you lift a finger.": {
+    "ca": "La barra intel·ligent entén el llenguatge natural: dates, hores, intervals, persones i tipus. «Sopar amb la Marta divendres a les 20h» es converteix en un esdeveniment real abans que moguis un dit.",
+    "fr": "La barre intelligente comprend le langage naturel : dates, heures, plages, personnes et types. « Dîner avec Marta vendredi à 20h » devient un vrai événement avant même que vous leviez le petit doigt.",
+    "oc": "Era barra intelligenta compren eth lengatge naturau: dates, ores, intervals, persones e tipes. «Sopar damb Marta divendres a las 20h» que se convertís en un eveniment real abans que lhèves un dit.",
+    "zh": "智能栏能读懂日常语言：日期、时间、范围、人物和类型。“周五晚上8点和 Marta 吃晚饭”不用动手就变成真正的事件。"
+  },
+  "Notes live inside events.": {
+    "ca": "Les notes viuen dins dels esdeveniments.",
+    "fr": "Les notes vivent dans les événements.",
+    "oc": "Es notes que viuen laguens des eveniments.",
+    "zh": "笔记就在事件里。"
+  },
+  "Every event opens into a document made of blocks: headings, text, checklists and reminders. Take meeting notes, plan a trip, keep a memory.": {
+    "ca": "Cada esdeveniment s’obre com un document fet de blocs: títols, text, llistes de tasques i recordatoris. Pren notes d’una reunió, planifica un viatge, guarda un record.",
+    "fr": "Chaque événement s’ouvre sur un document fait de blocs : titres, texte, listes de tâches et rappels. Prenez des notes de réunion, planifiez un voyage, gardez un souvenir.",
+    "oc": "Cada eveniment que se dubrís coma un document hèt de blòcs: títols, tèxte, listes de tasques e remembrances. Pren notes d’ua reünion, planifica un viatge, garda un recòrd.",
+    "zh": "每个事件都是由标题、文本、清单和提醒组成的文档。可以记会议纪要、规划旅行、留住回忆。"
+  },
+  "One calendar per person.": {
+    "ca": "Un calendari per persona.",
+    "fr": "Un calendrier par personne.",
+    "oc": "Un calendari per persona.",
+    "zh": "每人一个日历。"
+  },
+  "Give your partner, your team, your kids and your future self their own colour. Show, hide and overlay them at a glance, with a legend that explains it all.": {
+    "ca": "Dona a la teva parella, al teu equip, als teus fills i al teu jo del futur el seu propi color. Mostra’ls, amaga’ls i superposa’ls d’un cop d’ull, amb una llegenda que ho explica tot.",
+    "fr": "Donnez à votre partenaire, votre équipe, vos enfants et votre futur vous leur propre couleur. Affichez, masquez et superposez-les d’un coup d’œil, avec une légende qui explique tout.",
+    "oc": "Balha ara tua parelha, ath tòn equip, as tòns hilhs e ath tòn futur eth sòn pròpri color. Mòstra-les, amague-les e supèrpausa-les d’un cop d’uelh, damb ua legenda que ac explique tot.",
+    "zh": "为伴侣、团队、孩子和未来的自己各选一种颜色。一目了然地显示、隐藏或叠加，图例会为你说明一切。"
+  },
+  "Quests build the habit.": {
+    "ca": "Les missions creen l’hàbit.",
+    "fr": "Les quêtes créent l’habitude.",
+    "oc": "Es misions que creen eth costum.",
+    "zh": "任务挑战养成习惯。"
+  },
+  "Eight tiny missions teach every feature and grow your level from Seedling to Full bloom. Planning, finally, with momentum.": {
+    "ca": "Vuit petites missions t’ensenyen cada funció i fan créixer el teu nivell de Llavor a Plena floració. Planificar, per fi, amb impuls.",
+    "fr": "Huit mini-missions vous apprennent chaque fonction et font grandir votre niveau de Graine à Pleine floraison. Planifier, enfin, avec de l’élan.",
+    "oc": "Ueit petites misions que t’ensenhen cada foncion e hèn créisher eth tòn nivèl de Sement a Plea floracion. Planificar, finalment, damb impuls.",
+    "zh": "八个小任务教你掌握所有功能，等级从“幼苗”一路升到“盛开”。规划终于有了动力。"
+  },
+  "Seasons, holidays, moon.": {
+    "ca": "Estacions, festius, lluna.",
+    "fr": "Saisons, jours fériés, lune.",
+    "oc": "Sasons, hèstes, lua.",
+    "zh": "季节、节日与月相。"
+  },
+  "Equinoxes, solstices, Easter, festive days and moon phases glow quietly in your calendar. Toggle them any time.": {
+    "ca": "Equinoccis, solsticis, Pasqua, dies festius i fases de la lluna brillen discretament al teu calendari. Activa’ls o desactiva’ls quan vulguis.",
+    "fr": "Équinoxes, solstices, Pâques, jours de fête et phases de la lune brillent discrètement dans votre calendrier. Activez-les ou désactivez-les à tout moment.",
+    "oc": "Equinòcis, solsticis, Pasca, dies de hèsta e fases dera lua que lutzen discretament en eth tòn calendari. Activa-les o desactiva-les quan vòlgues.",
+    "zh": "二分二至、复活节、节庆日和月相静静地点缀在日历里，可随时开关。"
+  },
+  "Built for speed.": {
+    "ca": "Pensat per a la velocitat.",
+    "fr": "Conçu pour la vitesse.",
+    "oc": "Pensat entara velocitat.",
+    "zh": "为速度而生。"
+  },
+  "Search, agenda view, repeating events, reminders, keyboard shortcuts (D, W, M, Y, T, C) and five soft themes from Lavender to Night.": {
+    "ca": "Cerca, vista d’agenda, esdeveniments recurrents, recordatoris, dreceres de teclat (D, W, M, Y, T, C) i cinc temes suaus, de Lavender a Nit.",
+    "fr": "Recherche, vue agenda, événements récurrents, rappels, raccourcis clavier (D, W, M, Y, T, C) et cinq thèmes doux, de Lavender à Nuit.",
+    "oc": "Cèrca, vista d’agenda, eveniments recurrents, remembrances, acorcís de clavièr (D, W, M, Y, T, C) e cinc tèmes doces, de Lavender a Net.",
+    "zh": "搜索、日程视图、重复事件、提醒、键盘快捷键（D、W、M、Y、T、C），以及从薰衣草到夜晚的五种柔和主题。"
+  },
+  "Four kinds of <em>time.</em>": {
+    "ca": "Quatre tipus de <em>temps.</em>",
+    "fr": "Quatre sortes de <em>temps.</em>",
+    "oc": "Quate tipes de <em>temps.</em>",
+    "zh": "四种<em>时间。</em>"
+  },
+  "Event": {
+    "ca": "Esdeveniment",
+    "fr": "Événement",
+    "oc": "Eveniment",
+    "zh": "事件"
+  },
+  "Celebration": {
+    "ca": "Celebració",
+    "fr": "Célébration",
+    "oc": "Celebracion",
+    "zh": "庆祝"
+  },
+  "Task": {
+    "ca": "Tasca",
+    "fr": "Tâche",
+    "oc": "Tasca",
+    "zh": "任务"
+  },
+  "Multi-day task": {
+    "ca": "Tasca de diversos dies",
+    "fr": "Tâche de plusieurs jours",
+    "oc": "Tasca de diuèrsi dies",
+    "zh": "多日任务"
+  },
+  "Other": {
+    "ca": "Altre",
+    "fr": "Autre",
+    "oc": "Aute",
+    "zh": "其他"
+  },
+  "Dinners, meetings, calls. Anything with a moment.": {
+    "ca": "Sopars, reunions, trucades. Qualsevol cosa amb un moment.",
+    "fr": "Dîners, réunions, appels. Tout ce qui a son moment.",
+    "oc": "Sopars, reünions, telefonades. Quinsevolh causa damb un moment.",
+    "zh": "聚餐、会议、通话，任何有具体时刻的事。"
+  },
+  "Birthdays and milestones that deserve to stand out.": {
+    "ca": "Aniversaris i fites que mereixen destacar.",
+    "fr": "Anniversaires et étapes qui méritent de se démarquer.",
+    "oc": "Aniversaris e etapes que mereishen destacar.",
+    "zh": "值得被特别标出的生日和纪念日。"
+  },
+  "Work that spans days, with a checkbox and a finish line.": {
+    "ca": "Feina que dura diversos dies, amb una casella i una meta.",
+    "fr": "Un travail qui s’étale sur plusieurs jours, avec une case à cocher et une ligne d’arrivée.",
+    "oc": "Trabalh que dure diuèrsi dies, damb ua casèla e ua linha d’arribada.",
+    "zh": "跨越多天的工作，有复选框，也有终点线。"
+  },
+  "Ideas, notes and reminders that don't fit a box.": {
+    "ca": "Idees, notes i recordatoris que no caben en cap caixa.",
+    "fr": "Idées, notes et rappels qui ne rentrent dans aucune case.",
+    "oc": "Idèes, notes e remembrances que non caben en nada caisha.",
+    "zh": "无法归类的想法、笔记和提醒。"
+  },
+  "Open source, <em>open future.</em>": {
+    "ca": "Codi obert, <em>futur obert.</em>",
+    "fr": "Open source, <em>avenir ouvert.</em>",
+    "oc": "Còdi dubèrt, <em>futur dubèrt.</em>",
+    "zh": "开源，<em>开放的未来。</em>"
+  },
+  "Lavender is built in the open. Read it, fork it, make it yours. No ads, no tracking, no account. Your calendar lives in your browser and nowhere else.": {
+    "ca": "Lavender es construeix en obert. Llegeix-lo, bifurca’l, fes-lo teu. Sense anuncis, sense seguiment, sense compte. El teu calendari viu al teu navegador i enlloc més.",
+    "fr": "Lavender est construit à ciel ouvert. Lisez-le, forkez-le, faites-en le vôtre. Pas de pub, pas de pistage, pas de compte. Votre calendrier vit dans votre navigateur et nulle part ailleurs.",
+    "oc": "Lavender que se construís en dubèrt. Lèi-lo, bifurca-lo, hèsh-lo teu. Sense publicitat, sense seguiment, sense compte. Eth teu calendari que viu en eth teu navegador e enlòc mès.",
+    "zh": "Lavender 公开开发。你可以阅读、复刻、改成自己的样子。没有广告、不追踪、无需账号。你的日历只存在于浏览器中。"
+  },
+  "Your next great week starts with <em>one sentence.</em>": {
+    "ca": "La teva propera gran setmana comença amb <em>una frase.</em>",
+    "fr": "Votre prochaine grande semaine commence par <em>une phrase.</em>",
+    "oc": "Era tua pròpera gran setmana que comence damb <em>ua frasa.</em>",
+    "zh": "下一个精彩的一周，从<em>一句话</em>开始。"
+  },
+  "Start planning": {
+    "ca": "Comença a planificar",
+    "fr": "Commencer à planifier",
+    "oc": "Començar a planificar",
+    "zh": "开始规划"
+  },
+  "Lavender. The open-source calendar.": {
+    "ca": "Lavender. El calendari de codi obert.",
+    "fr": "Lavender. Le calendrier open source.",
+    "oc": "Lavender. Eth calendari de còdi dubèrt.",
+    "zh": "Lavender，开源日历。"
+  },
+  "Lavender — the open-source calendar that listens": {
+    "ca": "Lavender — el calendari de codi obert que t’escolta",
+    "fr": "Lavender — le calendrier open source qui vous écoute",
+    "oc": "Lavender — eth calendari de còdi dubèrt que t’escota",
+    "zh": "Lavender——会倾听的开源日历"
+  },
+  "Calendars": {
+    "ca": "Calendaris",
+    "fr": "Calendriers",
+    "oc": "Calendaris",
+    "zh": "日历"
+  },
+  "Search events": {
+    "ca": "Cerca esdeveniments",
+    "fr": "Rechercher des événements",
+    "oc": "Cercar eveniments",
+    "zh": "搜索事件"
+  },
+  "Search": {
+    "ca": "Cerca",
+    "fr": "Rechercher",
+    "oc": "Cèrca",
+    "zh": "搜索"
+  },
+  "Previous": {
+    "ca": "Anterior",
+    "fr": "Précédent",
+    "oc": "Anterior",
+    "zh": "上一个"
+  },
+  "Next": {
+    "ca": "Següent",
+    "fr": "Suivant",
+    "oc": "Seguent",
+    "zh": "下一个"
+  },
+  "Today": {
+    "ca": "Avui",
+    "fr": "Aujourd’hui",
+    "oc": "Uei",
+    "zh": "今天"
+  },
+  "Day": {
+    "ca": "Dia",
+    "fr": "Jour",
+    "oc": "Dia",
+    "zh": "日"
+  },
+  "Week": {
+    "ca": "Setmana",
+    "fr": "Semaine",
+    "oc": "Setmana",
+    "zh": "周"
+  },
+  "Month": {
+    "ca": "Mes",
+    "fr": "Mois",
+    "oc": "Mes",
+    "zh": "月"
+  },
+  "Year": {
+    "ca": "Any",
+    "fr": "Année",
+    "oc": "An",
+    "zh": "年"
+  },
+  "Agenda": {
+    "ca": "Agenda",
+    "fr": "Agenda",
+    "oc": "Agenda",
+    "zh": "日程"
+  },
+  "Quests": {
+    "ca": "Missions",
+    "fr": "Quêtes",
+    "oc": "Misions",
+    "zh": "任务挑战"
+  },
+  "Auto": {
+    "ca": "Auto",
+    "fr": "Auto",
+    "oc": "Auto",
+    "zh": "自动"
+  },
+  "Describe it: Dinner with Marta Friday 8pm": {
+    "ca": "Descriu-ho: Sopar amb la Marta divendres a les 20h",
+    "fr": "Décrivez-le : Dîner avec Marta vendredi à 20h",
+    "oc": "Descriu-ac: Sopar damb Marta divendres a las 20h",
+    "zh": "描述一下：周五晚上8点和 Marta 吃晚饭"
+  },
+  "Create": {
+    "ca": "Crea",
+    "fr": "Créer",
+    "oc": "Crea",
+    "zh": "创建"
+  },
+  "Language": {
+    "ca": "Idioma",
+    "fr": "Langue",
+    "oc": "Lengua",
+    "zh": "语言"
+  },
+  "Meetings, plans": {
+    "ca": "Reunions, plans",
+    "fr": "Réunions, projets",
+    "oc": "Reünions, plans",
+    "zh": "会议、计划"
+  },
+  "Birthdays, parties": {
+    "ca": "Aniversaris, festes",
+    "fr": "Anniversaires, fêtes",
+    "oc": "Aniversaris, hèstes",
+    "zh": "生日、聚会"
+  },
+  "Multi-day work": {
+    "ca": "Feina de diversos dies",
+    "fr": "Travail sur plusieurs jours",
+    "oc": "Trabalh de diuèrsi dies",
+    "zh": "多日工作"
+  },
+  "Notes, ideas": {
+    "ca": "Notes, idees",
+    "fr": "Notes, idées",
+    "oc": "Notes, idèes",
+    "zh": "笔记、想法"
+  },
+  "Add a person": {
+    "ca": "Nova persona",
+    "fr": "Une personne",
+    "oc": "Ua persona",
+    "zh": "添加成员"
+  },
+  "Add": {
+    "ca": "Afegeix",
+    "fr": "Ajouter",
+    "oc": "Apondre",
+    "zh": "添加"
+  },
+  "Swatch shows or hides. Name sets the default calendar (bold).": {
+    "ca": "El quadre de color mostra o amaga. El nom estableix el calendari per defecte (en negreta).",
+    "fr": "La pastille affiche ou masque. Le nom définit le calendrier par défaut (en gras).",
+    "oc": "Eth quadre de color que mòstra o amague. Eth nom que definís eth calendari per defècte (en gras).",
+    "zh": "点色块显示或隐藏；点名称设为默认日历（加粗）。"
+  },
+  "Legend": {
+    "ca": "Llegenda",
+    "fr": "Légende",
+    "oc": "Legenda",
+    "zh": "图例"
+  },
+  "Holidays & seasons": {
+    "ca": "Festius i estacions",
+    "fr": "Jours fériés et saisons",
+    "oc": "Hèstes e sasons",
+    "zh": "节日与季节"
+  },
+  "Moon phases": {
+    "ca": "Fases de la lluna",
+    "fr": "Phases de la lune",
+    "oc": "Fases dera lua",
+    "zh": "月相"
+  },
+  "Theme": {
+    "ca": "Tema",
+    "fr": "Thème",
+    "oc": "Tèma",
+    "zh": "主题"
+  },
+  "Lavender": {
+    "ca": "Lavender",
+    "fr": "Lavender",
+    "oc": "Lavender",
+    "zh": "薰衣草"
+  },
+  "Dawn": {
+    "ca": "Alba",
+    "fr": "Aube",
+    "oc": "Auba",
+    "zh": "黎明"
+  },
+  "Ocean": {
+    "ca": "Oceà",
+    "fr": "Océan",
+    "oc": "Ocean",
+    "zh": "海洋"
+  },
+  "Mist": {
+    "ca": "Boira",
+    "fr": "Brume",
+    "oc": "Broma",
+    "zh": "薄雾"
+  },
+  "Night": {
+    "ca": "Nit",
+    "fr": "Nuit",
+    "oc": "Net",
+    "zh": "夜晚"
+  },
+  "Replay tour": {
+    "ca": "Repeteix la visita",
+    "fr": "Revoir la visite guidée",
+    "oc": "Tornar a véder era visita",
+    "zh": "重看导览"
+  },
+  "About": {
+    "ca": "Quant a",
+    "fr": "À propos",
+    "oc": "Informacion",
+    "zh": "关于"
+  },
+  "Sure?": {
+    "ca": "Segur?",
+    "fr": "Sûr ?",
+    "oc": "Segur?",
+    "zh": "确定吗？"
+  },
+  "No matches": {
+    "ca": "Cap resultat",
+    "fr": "Aucun résultat",
+    "oc": "Nat resultat",
+    "zh": "没有匹配项"
+  },
+  "Next 60 days": {
+    "ca": "Els propers 60 dies",
+    "fr": "Les 60 prochains jours",
+    "oc": "Es pròpers 60 dies",
+    "zh": "未来 60 天"
+  },
+  "Nothing planned for the next 60 days. Try the Smart bar below.": {
+    "ca": "No hi ha res planificat els propers 60 dies. Prova la barra intel·ligent de sota.",
+    "fr": "Rien de prévu pour les 60 prochains jours. Essayez la barre intelligente ci-dessous.",
+    "oc": "Arren planificat es pròpers 60 dies. Pròva era barra intelligenta ací dejós.",
+    "zh": "未来 60 天没有安排。试试下方的智能栏。"
+  },
+  "all-day": {
+    "ca": "tot el dia",
+    "fr": "toute la journée",
+    "oc": "tot eth dia",
+    "zh": "全天"
+  },
+  "+{0} more": {
+    "ca": "+{0} més",
+    "fr": "+{0} de plus",
+    "oc": "+{0} mès",
+    "zh": "还有 {0} 项"
+  },
+  "Event title": {
+    "ca": "Títol de l’esdeveniment",
+    "fr": "Titre de l’événement",
+    "oc": "Títol der eveniment",
+    "zh": "事件标题"
+  },
+  "From": {
+    "ca": "Des de",
+    "fr": "Du",
+    "oc": "Dès de",
+    "zh": "从"
+  },
+  "to": {
+    "ca": "fins a",
+    "fr": "au",
+    "oc": "enquia",
+    "zh": "到"
+  },
+  "Time": {
+    "ca": "Hora",
+    "fr": "Heure",
+    "oc": "Ora",
+    "zh": "时间"
+  },
+  "until": {
+    "ca": "fins a",
+    "fr": "jusqu’à",
+    "oc": "enquia",
+    "zh": "至"
+  },
+  "Repeat": {
+    "ca": "Repeteix",
+    "fr": "Répéter",
+    "oc": "Repetir",
+    "zh": "重复"
+  },
+  "Never": {
+    "ca": "Mai",
+    "fr": "Jamais",
+    "oc": "Jamès",
+    "zh": "从不"
+  },
+  "Daily": {
+    "ca": "Cada dia",
+    "fr": "Chaque jour",
+    "oc": "Cada dia",
+    "zh": "每天"
+  },
+  "Weekly": {
+    "ca": "Cada setmana",
+    "fr": "Chaque semaine",
+    "oc": "Cada setmana",
+    "zh": "每周"
+  },
+  "Monthly": {
+    "ca": "Cada mes",
+    "fr": "Chaque mois",
+    "oc": "Cada mes",
+    "zh": "每月"
+  },
+  "Yearly": {
+    "ca": "Cada any",
+    "fr": "Chaque année",
+    "oc": "Cada an",
+    "zh": "每年"
+  },
+  "Remind": {
+    "ca": "Recordatori",
+    "fr": "Rappel",
+    "oc": "Remembrança",
+    "zh": "提醒"
+  },
+  "None": {
+    "ca": "Cap",
+    "fr": "Aucun",
+    "oc": "Nat",
+    "zh": "无"
+  },
+  "At start": {
+    "ca": "A l’inici",
+    "fr": "Au début",
+    "oc": "Ath començament",
+    "zh": "开始时"
+  },
+  "10 min before": {
+    "ca": "10 min abans",
+    "fr": "10 min avant",
+    "oc": "10 min abans",
+    "zh": "提前 10 分钟"
+  },
+  "30 min before": {
+    "ca": "30 min abans",
+    "fr": "30 min avant",
+    "oc": "30 min abans",
+    "zh": "提前 30 分钟"
+  },
+  "1 hour before": {
+    "ca": "1 hora abans",
+    "fr": "1 heure avant",
+    "oc": "1 ora abans",
+    "zh": "提前 1 小时"
+  },
+  "Location": {
+    "ca": "Ubicació",
+    "fr": "Lieu",
+    "oc": "Lòc",
+    "zh": "地点"
+  },
+  "Mark as done": {
+    "ca": "Marca com a feta",
+    "fr": "Marquer comme fait",
+    "oc": "Marcar com hèta",
+    "zh": "标记为完成"
+  },
+  "Notes": {
+    "ca": "Notes",
+    "fr": "Notes",
+    "oc": "Notes",
+    "zh": "备注"
+  },
+  "+ Heading": {
+    "ca": "+ Títol",
+    "fr": "+ Titre",
+    "oc": "+ Títol",
+    "zh": "+ 标题"
+  },
+  "+ Text": {
+    "ca": "+ Text",
+    "fr": "+ Texte",
+    "oc": "+ Tèxte",
+    "zh": "+ 文本"
+  },
+  "+ Checklist": {
+    "ca": "+ Llista de tasques",
+    "fr": "+ Liste de tâches",
+    "oc": "+ Lista de verificacion",
+    "zh": "+ 清单"
+  },
+  "+ Reminder": {
+    "ca": "+ Recordatori",
+    "fr": "+ Rappel",
+    "oc": "+ Remembrança",
+    "zh": "+ 提醒"
+  },
+  "Delete": {
+    "ca": "Elimina",
+    "fr": "Supprimer",
+    "oc": "Eliminar",
+    "zh": "删除"
+  },
+  "Done": {
+    "ca": "Fet",
+    "fr": "Terminé",
+    "oc": "Hèt",
+    "zh": "完成"
+  },
+  "Heading": {
+    "ca": "Títol",
+    "fr": "Titre",
+    "oc": "Títol",
+    "zh": "标题"
+  },
+  "Write something...": {
+    "ca": "Escriu alguna cosa...",
+    "fr": "Écrivez quelque chose…",
+    "oc": "Escriu quaucòm...",
+    "zh": "写点什么…"
+  },
+  "To-do": {
+    "ca": "Per fer",
+    "fr": "À faire",
+    "oc": "Per hèr",
+    "zh": "待办"
+  },
+  "Something to remember": {
+    "ca": "Alguna cosa per recordar",
+    "fr": "Quelque chose à retenir",
+    "oc": "Quaucòm a remembrar",
+    "zh": "要记住的事"
+  },
+  "Keep typing...": {
+    "ca": "Continua escrivint...",
+    "fr": "Continuez à écrire…",
+    "oc": "Contunha escrivent...",
+    "zh": "继续输入…"
+  },
+  "Add a title, like \"{0}\"": {
+    "ca": "Afegeix un títol, per exemple «{0}»",
+    "fr": "Ajoutez un titre, par exemple « {0} »",
+    "oc": "Apon un títol, per exemple «{0}»",
+    "zh": "添加标题，例如“{0}”"
+  },
+  "{0} added for {1}": {
+    "ca": "S’ha afegit: {0} ({1})",
+    "fr": "Ajouté : {0} ({1})",
+    "oc": "Aponut: {0} ({1})",
+    "zh": "已为 {1} 添加 {0}"
+  },
+  "Reminder: {0} at {1}": {
+    "ca": "Recordatori: {0} a les {1}",
+    "fr": "Rappel : {0} à {1}",
+    "oc": "Remembrança: {0} a las {1}",
+    "zh": "提醒：{1} {0}"
+  },
+  "Close": {
+    "ca": "Tanca",
+    "fr": "Fermer",
+    "oc": "Barrar",
+    "zh": "关闭"
+  },
+  "{0} · {1} points": {
+    "ca": "{0} · {1} punts",
+    "fr": "{0} · {1} points",
+    "oc": "{0} · {1} punts",
+    "zh": "{0} · {1} 分"
+  },
+  "Quest complete: {0} (+{1})": {
+    "ca": "Missió completada: {0} (+{1})",
+    "fr": "Quête accomplie : {0} (+{1})",
+    "oc": "Mission completada: {0} (+{1})",
+    "zh": "任务完成：{0}（+{1}）"
+  },
+  "Seedling": {
+    "ca": "Llavor",
+    "fr": "Graine",
+    "oc": "Sement",
+    "zh": "幼苗"
+  },
+  "Sprout": {
+    "ca": "Brot",
+    "fr": "Pousse",
+    "oc": "Brot",
+    "zh": "嫩芽"
+  },
+  "Bud": {
+    "ca": "Poncella",
+    "fr": "Bourgeon",
+    "oc": "Borron",
+    "zh": "花蕾"
+  },
+  "Bloom": {
+    "ca": "Flor",
+    "fr": "Fleur",
+    "oc": "Flor",
+    "zh": "绽放"
+  },
+  "Full bloom": {
+    "ca": "Plena floració",
+    "fr": "Pleine floraison",
+    "oc": "Plea floracion",
+    "zh": "盛开"
+  },
+  "Say it out loud": {
+    "ca": "Digues-ho en veu alta",
+    "fr": "Dites-le à voix haute",
+    "oc": "Digues-ac en votz nauta",
+    "zh": "大声说出来"
+  },
+  "Create anything from the Smart bar.": {
+    "ca": "Crea qualsevol cosa des de la barra intel·ligent.",
+    "fr": "Créez n’importe quoi depuis la barre intelligente.",
+    "oc": "Crea quinsevolh causa dès era barra intelligenta.",
+    "zh": "用智能栏创建任何内容。"
+  },
+  "Make a day special": {
+    "ca": "Fes especial un dia",
+    "fr": "Rendez un jour spécial",
+    "oc": "Hè especiau un dia",
+    "zh": "让一天变得特别"
+  },
+  "Add a celebration, like \"Joan's birthday Oct 28\".": {
+    "ca": "Afegeix una celebració, com ara «Aniversari de Joan 28 d’octubre».",
+    "fr": "Ajoutez une célébration, par exemple « Anniversaire de Joan le 28 octobre ».",
+    "oc": "Apon ua celebracion, coma «Aniversari de Joan 28 d’octobre».",
+    "zh": "添加一个庆祝日，例如“Joan 的生日 10月28日”。"
+  },
+  "Think bigger than a day": {
+    "ca": "Pensa més enllà d’un dia",
+    "fr": "Voyez plus grand qu’un jour",
+    "oc": "Pensa mès enlà d’un dia",
+    "zh": "想得比一天更远"
+  },
+  "Create a multi-day task: \"Launch plan Monday to Friday\".": {
+    "ca": "Crea una tasca de diversos dies: «Pla de llançament de dilluns a divendres».",
+    "fr": "Créez une tâche sur plusieurs jours : « Plan de lancement du lundi au vendredi ».",
+    "oc": "Crea ua tasca de diuèrsi dies: «Plan de lançament de dilhun a divendres».",
+    "zh": "创建多日任务：“周一到周五 发布计划”。"
+  },
+  "Write it down": {
+    "ca": "Apunta-ho",
+    "fr": "Notez-le",
+    "oc": "Escriu-ac",
+    "zh": "记下来"
+  },
+  "Add a notes block inside an event.": {
+    "ca": "Afegeix un bloc de notes dins d’un esdeveniment.",
+    "fr": "Ajoutez un bloc de notes dans un événement.",
+    "oc": "Apon un blòc de notes laguens d’un eveniment.",
+    "zh": "在事件中添加一个笔记块。"
+  },
+  "Check it off": {
+    "ca": "Marca-ho",
+    "fr": "Cochez-le",
+    "oc": "Marca-ac",
+    "zh": "打个勾"
+  },
+  "Tick a checklist item in an event note.": {
+    "ca": "Marca un element d’una llista de tasques en una nota d’esdeveniment.",
+    "fr": "Cochez un élément de liste de tâches dans la note d’un événement.",
+    "oc": "Marca un element d’ua lista de verificacion en ua nota d’eveniment.",
+    "zh": "勾选事件笔记中的一个清单项。"
+  },
+  "Plan together": {
+    "ca": "Planifiqueu junts",
+    "fr": "Planifiez ensemble",
+    "oc": "Planificatz amassa",
+    "zh": "一起规划"
+  },
+  "Add a calendar for someone else.": {
+    "ca": "Afegeix un calendari per a una altra persona.",
+    "fr": "Ajoutez un calendrier pour quelqu’un d’autre.",
+    "oc": "Apon un calendari entà ua auta persona.",
+    "zh": "为其他人添加一个日历。"
+  },
+  "See it all": {
+    "ca": "Mira-ho tot",
+    "fr": "Tout voir",
+    "oc": "Guarda-ac tot",
+    "zh": "一览全局"
+  },
+  "Visit Day, Week, Month and Year views.": {
+    "ca": "Visita les vistes de dia, setmana, mes i any.",
+    "fr": "Visitez les vues Jour, Semaine, Mois et Année.",
+    "oc": "Visita es vistes de dia, setmana, mes e an.",
+    "zh": "依次查看日、周、月、年视图。"
+  },
+  "Find your rhythm": {
+    "ca": "Troba el teu ritme",
+    "fr": "Trouvez votre rythme",
+    "oc": "Trèba eth tòn ritme",
+    "zh": "找到你的节奏"
+  },
+  "Have five events across your calendars.": {
+    "ca": "Tingues cinc esdeveniments entre els teus calendaris.",
+    "fr": "Ayez cinq événements dans vos calendriers.",
+    "oc": "Compta damb cinc eveniments entre es tòns calendaris.",
+    "zh": "在各个日历中共有五个事件。"
+  },
+  "Welcome to Lavender": {
+    "ca": "Et donem la benvinguda a Lavender",
+    "fr": "Bienvenue dans Lavender",
+    "oc": "Bonvengut a Lavender",
+    "zh": "欢迎使用 Lavender"
+  },
+  "The calendar that listens. Here is a 30-second look around.": {
+    "ca": "El calendari que t’escolta. Aquí tens una ullada de 30 segons.",
+    "fr": "Le calendrier qui vous écoute. Voici un tour d’horizon de 30 secondes.",
+    "oc": "Eth calendari que t’escota. Ací as ua guardada de 30 segondes.",
+    "zh": "会倾听的日历。30 秒带你逛一圈。"
+  },
+  "The Smart bar": {
+    "ca": "La barra intel·ligent",
+    "fr": "La barre intelligente",
+    "oc": "Era barra intelligenta",
+    "zh": "智能栏"
+  },
+  "Type a sentence. Lavender finds the date, time, person and type for you. Watch it work.": {
+    "ca": "Escriu una frase. Lavender troba la data, l’hora, la persona i el tipus per tu. Mira com funciona.",
+    "fr": "Tapez une phrase. Lavender trouve la date, l’heure, la personne et le type pour vous. Regardez-le à l’œuvre.",
+    "oc": "Escriu ua frasa. Lavender que trobe era data, l’ora, era persona e eth tipe per tu. Guarda com hè.",
+    "zh": "输入一句话，Lavender 会自动找出日期、时间、人物和类型。看它如何工作。"
+  },
+  "Dinner with Marta Friday 8pm": {
+    "ca": "Sopar amb la Marta divendres a les 20h",
+    "fr": "Dîner avec Marta vendredi à 20h",
+    "oc": "Sopar damb Marta divendres a las 20h",
+    "zh": "周五晚上8点和 Marta 吃晚饭"
+  },
+  "Four ways to see time": {
+    "ca": "Quatre maneres de veure el temps",
+    "fr": "Quatre façons de voir le temps",
+    "oc": "Quate manères de véder eth temps",
+    "zh": "四种查看时间的方式"
+  },
+  "Day, week, month, year and a running agenda. Click any day number to zoom in, or press D, W, M, Y.": {
+    "ca": "Dia, setmana, mes, any i una agenda contínua. Fes clic en qualsevol número de dia per ampliar, o prem D, W, M, Y.",
+    "fr": "Jour, semaine, mois, année et un agenda continu. Cliquez sur un numéro de jour pour zoomer, ou appuyez sur D, W, M, Y.",
+    "oc": "Dia, setmana, mes, an e ua agenda contunha. Clica sus quinsevolh numerò de dia entà amplar, o prèma D, W, M, Y.",
+    "zh": "日、周、月、年和滚动日程。点击任意日期放大，或按 D、W、M、Y。"
+  },
+  "A calendar for every person": {
+    "ca": "Un calendari per a cada persona",
+    "fr": "Un calendrier pour chaque personne",
+    "oc": "Un calendari entà cada persona",
+    "zh": "每人一个日历"
+  },
+  "Add people, give each a colour, show or hide them. The legend filters events, celebrations, tasks and other.": {
+    "ca": "Afegeix persones, dona a cadascuna un color, mostra-les o amaga-les. La llegenda filtra esdeveniments, celebracions, tasques i altres.",
+    "fr": "Ajoutez des personnes, donnez-leur chacune une couleur, affichez-les ou masquez-les. La légende filtre événements, célébrations, tâches et autres.",
+    "oc": "Apon persones, balha a cada ua un color, mòstra-les o amague-les. Era legenda filtre eveniments, celebracions, tasques e autes.",
+    "zh": "添加成员，给每人一种颜色，可随时显示或隐藏。图例可筛选事件、庆祝、任务和其他。"
+  },
+  "Click anywhere to create": {
+    "ca": "Fes clic on vulguis per crear",
+    "fr": "Cliquez n’importe où pour créer",
+    "oc": "Clica en quinsevolh lòc entà crear",
+    "zh": "点击任意位置即可创建"
+  },
+  "Click a day or an hour to start an event. Inside every event you get notes blocks: headings, text, checklists and reminders.": {
+    "ca": "Fes clic en un dia o una hora per començar un esdeveniment. Dins de cada esdeveniment tens blocs de notes: títols, text, llistes de tasques i recordatoris.",
+    "fr": "Cliquez sur un jour ou une heure pour créer un événement. Dans chaque événement, vous avez des blocs de notes : titres, texte, listes de tâches et rappels.",
+    "oc": "Clica sus un dia o ua ora entà començar un eveniment. Laguens de cada eveniment que as blòcs de notes: títols, tèxte, listes de tasques e remembrances.",
+    "zh": "点击某一天或某个小时即可新建事件。每个事件里都有笔记块：标题、文本、清单和提醒。"
+  },
+  "Eight small missions teach you Lavender and grow your level. Start with the Smart bar.": {
+    "ca": "Vuit petites missions t’ensenyen Lavender i fan créixer el teu nivell. Comença per la barra intel·ligent.",
+    "fr": "Huit petites missions vous apprennent Lavender et font monter votre niveau. Commencez par la barre intelligente.",
+    "oc": "Ueit petites misions que t’ensenhen Lavender e hèn créisher eth tòn nivèl. Comença pera barra intelligenta.",
+    "zh": "八个小任务带你熟悉 Lavender 并提升等级。从智能栏开始吧。"
+  },
+  "Skip": {
+    "ca": "Omet",
+    "fr": "Passer",
+    "oc": "Saltar",
+    "zh": "跳过"
+  },
+  "New Year's Day": {
+    "ca": "Cap d’Any",
+    "fr": "Jour de l’An",
+    "oc": "Cap d’An",
+    "zh": "元旦"
+  },
+  "Epiphany": {
+    "ca": "Reis",
+    "fr": "Épiphanie",
+    "oc": "Epifania",
+    "zh": "主显节"
+  },
+  "Valentine's Day": {
+    "ca": "Sant Valentí",
+    "fr": "Saint-Valentin",
+    "oc": "Sant Valentin",
+    "zh": "情人节"
+  },
+  "Women's Day": {
+    "ca": "Dia de la Dona",
+    "fr": "Journée des droits des femmes",
+    "oc": "Dia dera Hemna",
+    "zh": "妇女节"
+  },
+  "Sant Jordi": {
+    "ca": "Sant Jordi",
+    "fr": "Sant Jordi",
+    "oc": "Sant Jordi",
+    "zh": "圣乔治节"
+  },
+  "Labour Day": {
+    "ca": "Dia del Treball",
+    "fr": "Fête du Travail",
+    "oc": "Dia deth Trabalh",
+    "zh": "劳动节"
+  },
+  "Midsummer": {
+    "ca": "Sant Joan",
+    "fr": "Saint-Jean",
+    "oc": "Sant Joan",
+    "zh": "仲夏节"
+  },
+  "Halloween": {
+    "ca": "Halloween",
+    "fr": "Halloween",
+    "oc": "Halloween",
+    "zh": "万圣节"
+  },
+  "All Saints' Day": {
+    "ca": "Tots Sants",
+    "fr": "Toussaint",
+    "oc": "Tots Sants",
+    "zh": "诸圣节"
+  },
+  "Christmas Eve": {
+    "ca": "Nit de Nadal",
+    "fr": "Veille de Noël",
+    "oc": "Net de Nadau",
+    "zh": "平安夜"
+  },
+  "Christmas Day": {
+    "ca": "Nadal",
+    "fr": "Noël",
+    "oc": "Nadau",
+    "zh": "圣诞节"
+  },
+  "New Year's Eve": {
+    "ca": "Cap d’Any (vigília)",
+    "fr": "Saint-Sylvestre",
+    "oc": "Net de Cap d’An",
+    "zh": "除夕夜（跨年夜）"
+  },
+  "Spring equinox": {
+    "ca": "Equinocci de primavera",
+    "fr": "Équinoxe de printemps",
+    "oc": "Equinòci de primavera",
+    "zh": "春分"
+  },
+  "Summer solstice": {
+    "ca": "Solstici d’estiu",
+    "fr": "Solstice d’été",
+    "oc": "Solstici d’estiu",
+    "zh": "夏至"
+  },
+  "Autumn equinox": {
+    "ca": "Equinocci de tardor",
+    "fr": "Équinoxe d’automne",
+    "oc": "Equinòci d’auton",
+    "zh": "秋分"
+  },
+  "Winter solstice": {
+    "ca": "Solstici d’hivern",
+    "fr": "Solstice d’hiver",
+    "oc": "Solstici d’iuèrn",
+    "zh": "冬至"
+  },
+  "Easter Sunday": {
+    "ca": "Diumenge de Pasqua",
+    "fr": "Dimanche de Pâques",
+    "oc": "Dimenge de Pasca",
+    "zh": "复活节"
+  },
+  "Good Friday": {
+    "ca": "Divendres Sant",
+    "fr": "Vendredi saint",
+    "oc": "Divendres Sant",
+    "zh": "耶稣受难日"
+  },
+  "New Moon": {
+    "ca": "Lluna nova",
+    "fr": "Nouvelle lune",
+    "oc": "Lua nauva",
+    "zh": "新月"
+  },
+  "First Quarter": {
+    "ca": "Quart creixent",
+    "fr": "Premier quartier",
+    "oc": "Quart creishent",
+    "zh": "上弦月"
+  },
+  "Full Moon": {
+    "ca": "Lluna plena",
+    "fr": "Pleine lune",
+    "oc": "Lua plea",
+    "zh": "满月"
+  },
+  "Last Quarter": {
+    "ca": "Quart minvant",
+    "fr": "Dernier quartier",
+    "oc": "Quart minvant",
+    "zh": "下弦月"
+  },
+  "Edit calendar": {
+    "ca": "Edita el calendari",
+    "fr": "Modifier le calendrier",
+    "oc": "Editar eth calendari",
+    "zh": "编辑日历"
+  },
+  "Color": {
+    "ca": "Color",
+    "fr": "Couleur",
+    "oc": "Color",
+    "zh": "颜色"
+  },
+  "Let's start?": {
+    "ca": "Comencem?",
+    "fr": "On commence ?",
+    "oc": "Comencem?",
+    "zh": "开始吧？"
+  },
+  "New chat": {
+    "ca": "Xat nou",
+    "fr": "Nouvelle conversation",
+    "oc": "Xat nau",
+    "zh": "新对话"
+  },
+  "Go to date": {
+    "ca": "Ves a una data",
+    "fr": "Aller à une date",
+    "oc": "Vai a ua data",
+    "zh": "跳转到日期"
+  },
+  "Duplicate": {
+    "ca": "Duplica",
+    "fr": "Dupliquer",
+    "oc": "Duplica",
+    "zh": "复制"
+  },
+  "Move to tomorrow": {
+    "ca": "Mou a demà",
+    "fr": "Déplacer à demain",
+    "oc": "Desplaçar a deman",
+    "zh": "移到明天"
+  },
+  "copy": {
+    "ca": "còpia",
+    "fr": "copie",
+    "oc": "còpia",
+    "zh": "副本"
+  },
+  "Duplicated": {
+    "ca": "Duplicat",
+    "fr": "Dupliqué",
+    "oc": "Duplicat",
+    "zh": "已复制"
+  },
+  "Moved to tomorrow": {
+    "ca": "Mogut a demà",
+    "fr": "Déplacé à demain",
+    "oc": "Desplaçat a deman",
+    "zh": "已移到明天"
+  },
+  "Keyboard shortcuts": {
+    "ca": "Dreceres de teclat",
+    "fr": "Raccourcis clavier",
+    "oc": "Acorcís de clavièr",
+    "zh": "键盘快捷键"
+  },
+  "Go to today": {
+    "ca": "Ves a avui",
+    "fr": "Aller à aujourd’hui",
+    "oc": "Vai a uei",
+    "zh": "回到今天"
+  },
+  "Previous / next": {
+    "ca": "Anterior / següent",
+    "fr": "Précédent / suivant",
+    "oc": "Anterior / seguent",
+    "zh": "上一个 / 下一个"
+  },
+  "Ask Mangosoft": {
+    "ca": "Pregunta a Mangosoft",
+    "fr": "Demander à Mangosoft",
+    "oc": "Preguntar a Mangosoft",
+    "zh": "问问 Mangosoft"
+  },
+  "Show this help": {
+    "ca": "Mostra aquesta ajuda",
+    "fr": "Afficher cette aide",
+    "oc": "Mostrar aguesta aida",
+    "zh": "显示此帮助"
+  },
+  "Standup": {
+    "ca": "Reunió diària",
+    "fr": "Point quotidien",
+    "oc": "Reunion diària",
+    "zh": "站会"
+  },
+  "Up and running in three steps": {
+    "ca": "En marxa en tres passos",
+    "fr": "Prêt en trois étapes",
+    "oc": "En marcha en tres passes",
+    "zh": "三步上手"
+  },
+  "Say it or click it": {
+    "ca": "Digues-ho o fes clic",
+    "fr": "Dites-le ou cliquez",
+    "oc": "Digues-ac o clica",
+    "zh": "说出来，或点一下"
+  },
+  "Write a sentence in the Smart bar, ask Mangosoft, or click any day or hour on the grid.": {
+    "ca": "Escriu una frase a la barra intel·ligent, pregunta a Mangosoft o fes clic a qualsevol dia o hora de la quadrícula.",
+    "fr": "Écrivez une phrase dans la barre intelligente, demandez à Mangosoft ou cliquez sur n’importe quel jour ou heure de la grille.",
+    "oc": "Escriu ua frasa ena barra intelligenta, deman a Mangosoft o clica en quinsevolh dia o ora dera quadricula.",
+    "zh": "在智能栏输入一句话、问问 Mangosoft，或点击网格上的任意一天或某个小时。"
+  },
+  "Lavender understands": {
+    "ca": "Lavender t’entén",
+    "fr": "Lavender comprend",
+    "oc": "Lavender te compren",
+    "zh": "Lavender 理解你"
+  },
+  "Dates, times, people and repeats are read for you and placed on the right calendar.": {
+    "ca": "Les dates, hores, persones i repeticions es llegeixen per tu i es col·loquen al calendari correcte.",
+    "fr": "Les dates, heures, personnes et répétitions sont lues pour vous et placées dans le bon calendrier.",
+    "oc": "Es dates, ores, personas e repeticions se legissen per tu e se placen eth calendari corrècte.",
+    "zh": "日期、时间、人物和重复规则都会自动识别，并放到正确的日历上。"
+  },
+  "Keep it, move it, share it": {
+    "ca": "Desa-ho, mou-ho, comparteix-ho",
+    "fr": "Gardez-le, déplacez-le, partagez-le",
+    "oc": "Garda-ac, mòu-ac, comparteish-ac",
+    "zh": "保存、移动、分享"
+  },
+  "Star what matters, colour your events, and export to Google or Apple Calendar with .ics.": {
+    "ca": "Marca amb estrella el que importa, posa color als esdeveniments i exporta a Google o Apple Calendar amb .ics.",
+    "fr": "Mettez une étoile à l’essentiel, colorez vos événements et exportez vers Google ou Apple Calendar avec .ics.",
+    "oc": "Marca damb estela çò important, pinta es eveniments e exporta a Google o Apple Calendar damb .ics.",
+    "zh": "为重要事项加星标，给事件上色，并用 .ics 导出到 Google 或 Apple 日历。"
+  },
+  "Lavender vs Google and Apple Calendar": {
+    "ca": "Lavender davant de Google i Apple Calendar",
+    "fr": "Lavender face à Google et Apple Calendar",
+    "oc": "Lavender dauant de Google e Apple Calendar",
+    "zh": "Lavender 对比 Google 和 Apple 日历"
+  },
+  "Feature": {
+    "ca": "Funcionalitat",
+    "fr": "Fonctionnalité",
+    "oc": "Foncionalitat",
+    "zh": "功能"
+  },
+  "Talk to it in plain language": {
+    "ca": "Parla-hi en llenguatge natural",
+    "fr": "Parlez-lui en langage naturel",
+    "oc": "Parla-li en lengatge naturau",
+    "zh": "用日常语言对话"
+  },
+  "Works with no account": {
+    "ca": "Funciona sense compte",
+    "fr": "Fonctionne sans compte",
+    "oc": "Foncione sense compte",
+    "zh": "无需账号即可使用"
+  },
+  "Your data stays on your device": {
+    "ca": "Les teves dades es queden al teu dispositiu",
+    "fr": "Vos données restent sur votre appareil",
+    "oc": "Es tues dades que se queden en eth tòn dispositiu",
+    "zh": "数据留在你的设备上"
+  },
+  "Notes and checklists inside events": {
+    "ca": "Notes i llistes dins dels esdeveniments",
+    "fr": "Notes et listes dans les événements",
+    "oc": "Notes e listes laguens des eveniments",
+    "zh": "事件内置笔记和清单"
+  },
+  "Focus timer, diary and habits": {
+    "ca": "Temporitzador de focus, dietari i hàbits",
+    "fr": "Minuteur de concentration, journal et habitudes",
+    "oc": "Cronometre de focus, dietari e abituds",
+    "zh": "专注计时、日记和习惯"
+  },
+  "Import and export .ics": {
+    "ca": "Importa i exporta .ics",
+    "fr": "Import et export .ics",
+    "oc": "Importa e exporta .ics",
+    "zh": "导入和导出 .ics"
+  },
+  "Questions, answered": {
+    "ca": "Preguntes, respostes",
+    "fr": "Questions, réponses",
+    "oc": "Preguntes, responses",
+    "zh": "常见问题"
+  },
+  "Is it really free?": {
+    "ca": "De debò és gratis?",
+    "fr": "Est-ce vraiment gratuit ?",
+    "oc": "Ei vertadèrament gratuit?",
+    "zh": "真的免费吗？"
+  },
+  "Yes. It is open source, with no ads and no paid tier.": {
+    "ca": "Sí. És de codi obert, sense anuncis i sense versió de pagament.",
+    "fr": "Oui. Il est open source, sans publicité et sans offre payante.",
+    "oc": "Òc. Ei de còdi dubèrt, sense publicitat e sense version de pagament.",
+    "zh": "是的。它是开源的，没有广告，也没有付费版本。"
+  },
+  "Can I use it with Google or Apple Calendar?": {
+    "ca": "Puc fer-lo servir amb Google o Apple Calendar?",
+    "fr": "Puis-je l’utiliser avec Google ou Apple Calendar ?",
+    "oc": "Pòdi utilizar-ac damb Google o Apple Calendar?",
+    "zh": "能和 Google 或 Apple 日历一起用吗？"
+  },
+  "Yes. Export an .ics file, or import yours, and your events travel with you.": {
+    "ca": "Sí. Exporta un fitxer .ics o importa el teu, i els teus esdeveniments viatgen amb tu.",
+    "fr": "Oui. Exportez un fichier .ics, ou importez le vôtre, et vos événements voyagent avec vous.",
+    "oc": "Òc. Exporta un fichièr .ics o importa eth tòn, e es tòns eveniments viatjen damb tu.",
+    "zh": "可以。导出 .ics 文件，或导入你自己的文件，你的事件就能随身携带。"
+  },
+  "Where is my data?": {
+    "ca": "On són les meves dades?",
+    "fr": "Où sont mes données ?",
+    "oc": "On son es mies dades?",
+    "zh": "我的数据在哪里？"
+  },
+  "Only in your browser. Back it up any time from Settings.": {
+    "ca": "Només al teu navegador. Fes-ne una còpia quan vulguis des de Configuració.",
+    "fr": "Uniquement dans votre navigateur. Sauvegardez-les à tout moment depuis Paramètres.",
+    "oc": "Sonque ath tòn navegador. Fés-ne ua còpia quan vulgues dès Configuracion.",
+    "zh": "只在你的浏览器里。可随时在设置中备份。"
+  },
+  "Colour": {
+    "ca": "Color",
+    "fr": "Couleur",
+    "oc": "Color",
+    "zh": "颜色"
+  },
+  "Default": {
+    "ca": "Per defecte",
+    "fr": "Par défaut",
+    "oc": "Per defaut",
+    "zh": "默认"
+  },
+  "Starred": {
+    "ca": "Destacats",
+    "fr": "Favoris",
+    "oc": "Destacats",
+    "zh": "星标"
+  },
+  "Add to Google Calendar": {
+    "ca": "Afegeix a Google Calendar",
+    "fr": "Ajouter à Google Calendar",
+    "oc": "Apondre a Google Calendar",
+    "zh": "添加到 Google 日历"
+  },
+  "New in v13finale: a new universe": {
+    "ca": "Novetat a v13finale: un univers nou",
+    "fr": "Nouveau dans v13finale : un nouvel univers",
+    "oc": "Navèth en v13finale: un univèrs nau",
+    "zh": "v13finale 新功能：全新宇宙"
+  },
+  "A new look": {
+    "ca": "Un aspecte nou",
+    "fr": "Un nouveau look",
+    "oc": "Un aspècte nau",
+    "zh": "全新外观"
+  },
+  "Yakisoba and Ginger, two new themes with fresh motion. Everything glides, nothing shouts.": {
+    "ca": "Yakisoba i Ginger, dos temes nous amb moviment renovat. Tot llisca, res no crida.",
+    "fr": "Yakisoba et Ginger, deux nouveaux thèmes au mouvement renouvelé. Tout glisse, rien ne crie.",
+    "oc": "Yakisoba e Ginger, dus tèmes navèths damb movement renovat. Tot lisque, arren non crida.",
+    "zh": "Yakisoba 与 Ginger，两个全新主题，动效焕然一新。一切顺滑流动，毫不喧闹。"
+  },
+  "Two typefaces": {
+    "ca": "Dues tipografies",
+    "fr": "Deux typographies",
+    "oc": "Duas tipografies",
+    "zh": "两种字体"
+  },
+  "Lavender Simple Google or Lavender Github Cubed. Choose yours in Settings.": {
+    "ca": "Lavender Simple Google o Lavender Github Cubed. Tria la teva a Configuració.",
+    "fr": "Lavender Simple Google ou Lavender Github Cubed. Choisissez la vôtre dans Réglages.",
+    "oc": "Lavender Simple Google o Lavender Github Cubed. Tria era tua en Configuracion.",
+    "zh": "Lavender Simple Google 或 Lavender Github Cubed，在设置中任选。"
+  },
+  "Daily and weekly summaries": {
+    "ca": "Resums diaris i setmanals",
+    "fr": "Résumés quotidiens et hebdomadaires",
+    "oc": "Resums quotidians e setmanaus",
+    "zh": "每日与每周总结"
+  },
+  "Ask yakisoba-1 for a recap of your day or week. Overloaded days and missing breaks get flagged.": {
+    "ca": "Demana a yakisoba-1 un resum del teu dia o setmana. Marca els dies sobrecarregats i les pauses que falten.",
+    "fr": "Demandez à yakisoba-1 un récap de votre journée ou semaine. Les journées surchargées et les pauses manquantes sont signalées.",
+    "oc": "Demana a yakisoba-1 un resum deth tòn dia o setmana. Marque es dies sobrecargats e es pausas que mancan.",
+    "zh": "让 yakisoba-1 总结你的一天或一周，并标出过载的日子和缺少的休息。"
+  },
+  "Typography": {
+    "ca": "Tipografia",
+    "fr": "Typographie",
+    "oc": "Tipografia",
+    "zh": "字体"
+  },
+  "Your day": {
+    "ca": "El teu dia",
+    "fr": "Votre journée",
+    "oc": "Eth tòn dia",
+    "zh": "你的一天"
+  },
+  "Your week": {
+    "ca": "La teva setmana",
+    "fr": "Votre semaine",
+    "oc": "Era tua setmana",
+    "zh": "你的一周"
+  },
+  "Overloaded day": {
+    "ca": "Dia sobrecarregat",
+    "fr": "Journée surchargée",
+    "oc": "Dia sobrecargat",
+    "zh": "过载的一天"
+  },
+  "No breaks between events": {
+    "ca": "Sense pauses entre esdeveniments",
+    "fr": "Aucune pause entre les événements",
+    "oc": "Senes pausa entre eveniments",
+    "zh": "事件之间没有休息"
+  },
+  "Busiest: {0}": {
+    "ca": "Dia més ocupat: {0}",
+    "fr": "Jour le plus chargé : {0}",
+    "oc": "Dia mès ocupat: {0}",
+    "zh": "最忙的一天：{0}"
+  },
+  "Nothing planned. Enjoy the space.": {
+    "ca": "Res previst. Gaudeix de l’espai.",
+    "fr": "Rien de prévu. Profitez de l’espace.",
+    "oc": "Arren previst. Gaudís der espaci.",
+    "zh": "暂无安排，享受空闲吧。"
+  },
+  "Newest and sharpest. Everything chaufa-9 does, plus daily and weekly summaries.": {
+    "ca": "El més nou i afinat. Tot el que fa chaufa-9, més resums diaris i setmanals.",
+    "fr": "Le plus récent et affûté. Tout ce que fait chaufa-9, plus des résumés quotidiens et hebdomadaires.",
+    "oc": "Eth mès navèth e afinat. Tot çò que hè chaufa-9, mès resums quotidians e setmanaus.",
+    "zh": "最新、最敏锐。具备 chaufa-9 的全部能力，另有每日和每周总结。"
+  },
+  "Yakisoba, a refined dark theme: ink violet with a peach and pink glow, softer motion.": {
+    "ca": "Yakisoba, un tema fosc més refinat: violeta tinta amb llum de préssec i rosa, moviment més suau.",
+    "fr": "Yakisoba, un thème sombre raffiné : violet encre, lueur pêche et rose, mouvement plus doux.",
+    "oc": "Yakisoba, un tèma fosc mès refinat: violet tinta damb lum de presseguèr e ròsa, movement mès doç.",
+    "zh": ""
+  },
+  "More than simple apps.": {
+    "ca": "Més que unes simples apps.",
+    "fr": "Bien plus que de simples apps.",
+    "oc": "Mès qu’uas simples apps.",
+    "zh": "不只是简单的应用。"
+  },
+  "Change": {
+    "ca": "Canvia",
+    "fr": "Modifier",
+    "oc": "Cambia",
+    "zh": "修改"
+  },
+  "Ask": {
+    "ca": "Pregunta",
+    "fr": "Demander",
+    "oc": "Demana",
+    "zh": "提问"
+  },
+  "Type": {
+    "ca": "Tipus",
+    "fr": "Type",
+    "oc": "Tipe",
+    "zh": ""
+  },
+  "More days": {
+    "ca": "Més dies",
+    "fr": "Plusieurs jours",
+    "oc": "Mès dies",
+    "zh": "多天"
+  },
+  "Which items": {
+    "ca": "Quins elements",
+    "fr": "Quels éléments",
+    "oc": "Quini elements",
+    "zh": ""
+  },
+  "Matches: {0}": {
+    "ca": "Coincidències: {0}",
+    "fr": "Correspondances : {0}",
+    "oc": "Coïncidències: {0}",
+    "zh": "匹配：{0}"
+  },
+  "Do this": {
+    "ca": "Fes això",
+    "fr": "Faire ceci",
+    "oc": "Hè aquerò",
+    "zh": "执行"
+  },
+  "Move days": {
+    "ca": "Mou dies",
+    "fr": "Décaler de jours",
+    "oc": "Mòu dies",
+    "zh": ""
+  },
+  "Set type": {
+    "ca": "Posa tipus",
+    "fr": "Définir le type",
+    "oc": "Pausa tipe",
+    "zh": ""
+  },
+  "Set time": {
+    "ca": "Posa l’hora",
+    "fr": "Définir l’heure",
+    "oc": "Pausa era ora",
+    "zh": ""
+  },
+  "Person": {
+    "ca": "Persona",
+    "fr": "Personne",
+    "oc": "Persona",
+    "zh": "成员"
+  },
+  "Name contains": {
+    "ca": "El nom conté",
+    "fr": "Le nom contient",
+    "oc": "Eth nom conten",
+    "zh": ""
+  },
+  "Changed {0} items": {
+    "ca": "S’han canviat {0} elements",
+    "fr": "{0} éléments modifiés",
+    "oc": "S’an cambiat {0} elements",
+    "zh": "已修改 {0} 项"
+  },
+  "Pick it. Watch it move.": {
+    "ca": "Tria. Mira com es mou.",
+    "fr": "Choisissez. Regardez bouger.",
+    "oc": "Tria. Guarda com se mòu.",
+    "zh": "选一选，看它动起来。"
+  },
+  "Next Monday": {
+    "ca": "Dilluns vinent",
+    "fr": "Lundi prochain",
+    "oc": "Dilhun que ve",
+    "zh": ""
+  },
+  "Free slots": {
+    "ca": "Franges lliures",
+    "fr": "Créneaux libres",
+    "oc": "Franges liures",
+    "zh": ""
+  },
+  "Conflicts": {
+    "ca": "Conflictes",
+    "fr": "Conflits",
+    "oc": "Conflictes",
+    "zh": ""
+  },
+  "Birthdays": {
+    "ca": "Aniversaris",
+    "fr": "Anniversaires",
+    "oc": "Aniversaris",
+    "zh": ""
+  },
+  "Lists": {
+    "ca": "Llistes",
+    "fr": "Listes",
+    "oc": "Listes",
+    "zh": "清单"
+  },
+  "Quick notes, always local.": {
+    "ca": "Notes ràpides, sempre en local.",
+    "fr": "Notes rapides, toujours en local.",
+    "oc": "Nòtes rapides, tostemp en local.",
+    "zh": ""
+  },
+  "Checklists for anything.": {
+    "ca": "Llistes de tasques per a tot.",
+    "fr": "Des listes pour tout.",
+    "oc": "Listes entà tot.",
+    "zh": ""
+  },
+  "One tap a day.": {
+    "ca": "Un toc al dia.",
+    "fr": "Un tap par jour.",
+    "oc": "Un cop ath dia.",
+    "zh": ""
+  },
+  "Yakisoba is now a bold new look: thick outlines, chili and noodle colours, springy motion.": {
+    "ca": "Yakisoba estrena un aspecte atrevit: contorns gruixuts, colors de xili i fideus, moviment elàstic.",
+    "fr": "Yakisoba adopte un look audacieux : contours épais, couleurs piment et nouilles, mouvement élastique.",
+    "oc": "Yakisoba estrene un aspècte atrevit: contorns gròssi, colors de piment e fideus, movement elastic.",
+    "zh": ""
+  },
+  "More than simple apps. Notes, Lists, Mood and every Lavender tool in one launcher.": {
+    "ca": "Més que unes simples apps. Notes, Llistes, Humor i totes les eines de Lavender en un sol llançador.",
+    "fr": "Bien plus que de simples apps. Notes, Listes, Humeur et tous les outils Lavender dans un seul lanceur.",
+    "oc": "Mès qu’uas simples apps. Nòtes, Listes, Umor e totes es aisines de Lavender en un sol lançador.",
+    "zh": ""
+  },
+  "A bar, not a chat": {
+    "ca": "Una barra, no un xat",
+    "fr": "Une barre, pas un chat",
+    "oc": "Ua barra, non ua conversa",
+    "zh": ""
+  },
+  "Mangosoft is now a bar of choices: pick the type, day, name and more days, or change everything at once.": {
+    "ca": "Mangosoft ara és una barra d’opcions: tria el tipus, el dia, el nom i més dies, o canvia-ho tot de cop.",
+    "fr": "Mangosoft est désormais une barre de choix : type, jour, nom, plusieurs jours, ou tout modifier d’un coup.",
+    "oc": "Mangosoft ara ei ua barra d’opcions: tria eth tipe, eth dia, eth nom e mès dies, o cambia tot de cop.",
+    "zh": ""
+  },
+  "Mode": {
+    "ca": "Mode",
+    "fr": "Mode",
+    "oc": "Mòde",
+    "zh": "模式"
+  },
+  "Then": {
+    "ca": "Després",
+    "fr": "Ensuite",
+    "oc": "Dempús",
+    "zh": "然后"
+  },
+  "When": {
+    "ca": "Quan",
+    "fr": "Quand",
+    "oc": "Quan",
+    "zh": "何时"
+  },
+  "Any day": {
+    "ca": "Qualsevol dia",
+    "fr": "N’importe quel jour",
+    "oc": "Quinsevolh dia",
+    "zh": ""
+  },
+  "Next week": {
+    "ca": "Setmana vinent",
+    "fr": "Semaine prochaine",
+    "oc": "Setmana que ve",
+    "zh": ""
+  },
+  "Past": {
+    "ca": "Passats",
+    "fr": "Passés",
+    "oc": "Passats",
+    "zh": ""
+  },
+  "Pick date…": {
+    "ca": "Tria data…",
+    "fr": "Choisir une date…",
+    "oc": "Tria data…",
+    "zh": ""
+  },
+  "Days": {
+    "ca": "Dies",
+    "fr": "Jours",
+    "oc": "Dies",
+    "zh": ""
+  },
+  "1 day": {
+    "ca": "1 dia",
+    "fr": "1 jour",
+    "oc": "1 dia",
+    "zh": ""
+  },
+  "{0} days": {
+    "ca": "{0} dies",
+    "fr": "{0} jours",
+    "oc": "{0} dies",
+    "zh": ""
+  },
+  "1 week": {
+    "ca": "1 setmana",
+    "fr": "1 semaine",
+    "oc": "1 setmana",
+    "zh": ""
+  },
+  "2 weeks": {
+    "ca": "2 setmanes",
+    "fr": "2 semaines",
+    "oc": "2 setmanes",
+    "zh": ""
+  },
+  "No time": {
+    "ca": "Sense hora",
+    "fr": "Sans heure",
+    "oc": "Sense ora",
+    "zh": ""
+  },
+  "Length": {
+    "ca": "Durada",
+    "fr": "Durée",
+    "oc": "Durada",
+    "zh": ""
+  },
+  "Set length": {
+    "ca": "Posa durada",
+    "fr": "Définir la durée",
+    "oc": "Pausa durada",
+    "zh": ""
+  },
+  "Save preset": {
+    "ca": "Desa com a preset",
+    "fr": "Enregistrer",
+    "oc": "Gardar",
+    "zh": ""
+  },
+  "Saved bars": {
+    "ca": "Barres desades",
+    "fr": "Barres enregistrées",
+    "oc": "Barres gardades",
+    "zh": "已保存的栏"
+  },
+  "Violet": {
+    "ca": "Violeta",
+    "fr": "Violet",
+    "oc": "Violet",
+    "zh": ""
+  },
+  "Rose": {
+    "ca": "Rosa",
+    "fr": "Rose",
+    "oc": "Ròsa",
+    "zh": ""
+  },
+  "Teal": {
+    "ca": "Verd blau",
+    "fr": "Sarcelle",
+    "oc": "Verd blau",
+    "zh": ""
+  },
+  "Amber": {
+    "ca": "Ambre",
+    "fr": "Ambre",
+    "oc": "Ambre",
+    "zh": ""
+  },
+  "Sky": {
+    "ca": "Cel",
+    "fr": "Ciel",
+    "oc": "Cèu",
+    "zh": ""
+  },
+  "Green": {
+    "ca": "Verd",
+    "fr": "Vert",
+    "oc": "Verd",
+    "zh": ""
+  },
+  "Red": {
+    "ca": "Vermell",
+    "fr": "Rouge",
+    "oc": "Vermelh",
+    "zh": ""
+  },
+  "Ink": {
+    "ca": "Tinta",
+    "fr": "Encre",
+    "oc": "Tinta",
+    "zh": ""
+  },
+  "Set it on the bar. <em>Watch it move.</em>": {
+    "ca": "Posa-ho a la barra. <em>Mira com es mou.</em>",
+    "fr": "Réglez-le sur la barre. <em>Regardez-le bouger.</em>",
+    "oc": "Pausa-u ena barra. <em>Guarda com se mòu.</em>",
+    "zh": "在栏上设置，看它动起来。"
+  },
+  "Meet the Mangosoft bar, powered by the local yakisoba engine. Choose the type, day and name, add more days or change everything at once, and watch it happen live on your calendar.": {
+    "ca": "Descobreix la barra de Mangosoft, amb el motor local yakisoba. Tria el tipus, el dia i el nom, afegeix més dies o canvia-ho tot de cop, i mira-ho en directe al calendari.",
+    "fr": "Découvrez la barre Mangosoft, propulsée par le moteur local yakisoba. Choisissez type, jour et nom, ajoutez des jours ou changez tout d’un coup, en direct sur votre calendrier.",
+    "oc": "Descobrís era barra de Mangosoft, damb eth motor local yakisoba. Tria eth tipe, eth dia e eth nom, aumenta dies o cambia tot de cop, en dirècte ena agenda.",
+    "zh": ""
+  },
+  "See the bar in action": {
+    "ca": "Veure la barra en acció",
+    "fr": "Voir la barre en action",
+    "oc": "Veir era barra en acçion",
+    "zh": ""
+  },
+  "Create · Task · “Launch plan” · Mon · 5 days": {
+    "ca": "Crea · Tasca · “Pla de llançament” · Dl · 5 dies",
+    "fr": "Créer · Tâche · « Plan de lancement » · Lun · 5 jours",
+    "oc": "Crea · Tasca · “Plan de lançament” · Dl · 5 dies",
+    "zh": ""
+  },
+  "Created Launch plan · Mon to Fri": {
+    "ca": "Creat Pla de llançament · de dl a dv",
+    "fr": "Plan de lancement créé · lun à ven",
+    "oc": "Creat Plan de lançament · dilhun a divendres",
+    "zh": ""
+  },
+  "Moved 3 tasks by 1 day": {
+    "ca": "3 tasques mogudes 1 dia",
+    "fr": "3 tâches décalées d’un jour",
+    "oc": "3 tasques mogudes 1 dia",
+    "zh": ""
+  },
+  "Colour set on 5 events": {
+    "ca": "Color aplicat a 5 esdeveniments",
+    "fr": "Couleur appliquée à 5 événements",
+    "oc": "Color aplicat a 5 eveniments",
+    "zh": ""
+  },
+  "lavender. is a private, open source calendar that lives in your browser. It brings your events, tasks, celebrations, diary and habits into one calm place, with a bar, Mangosoft, where you simply choose what you want.": {
+    "ca": "lavender. és un calendari privat i de codi obert que viu al teu navegador. Reuneix esdeveniments, tasques, celebracions, diari i hàbits en un sol lloc tranquil, amb una barra, Mangosoft, on simplement tries què vols.",
+    "fr": "lavender. est un calendrier privé et open source qui vit dans votre navigateur. Il réunit événements, tâches, célébrations, journal et habitudes dans un lieu calme, avec une barre, Mangosoft, où vous choisissez simplement ce que vous voulez.",
+    "oc": "lavender. ei ua agenda privada e de còdi dubèrt que viu ath navegador. Amassa eveniments, tasques, celebracions, diari e costumes en un lòc tranquil, damb ua barra, Mangosoft, a on tries çò que vòs.",
+    "zh": ""
+  },
+  "Click the grid or use the Mangosoft bar. Events, tasks, celebrations and repeats, with reminders and notes.": {
+    "ca": "Fes clic a la quadrícula o usa la barra de Mangosoft. Esdeveniments, tasques, celebracions i repeticions, amb recordatoris i notes.",
+    "fr": "Cliquez sur la grille ou utilisez la barre Mangosoft. Événements, tâches, célébrations et répétitions, avec rappels et notes.",
+    "oc": "Clica ena grelha o usa era barra de Mangosoft. Eveniments, tasques, celebracions e repeticions, damb rebrembi e nòtes.",
+    "zh": ""
+  },
+  "Three engines. One goal: your time.": {
+    "ca": "Tres motors. Un objectiu: el teu temps.",
+    "fr": "Trois moteurs. Un objectif : votre temps.",
+    "oc": "Tres motors. Un objectiu: eth tòn temps.",
+    "zh": "三个引擎，一个目标：你的时间。"
+  },
+  "Powers the bar: bulk changes, daily and weekly summaries, conflict checks and saved bars.": {
+    "ca": "Mou la barra: canvis en bloc, resums diaris i setmanals, control de conflictes i barres desades.",
+    "fr": "Fait tourner la barre : changements en masse, résumés, détection de conflits et barres enregistrées.",
+    "oc": "Mòu era barra: cambis en blòc, resums, contròl de conflictes e barres gardades.",
+    "zh": ""
+  },
+  "Smart": {
+    "ca": "Intel·ligent",
+    "fr": "Intelligent",
+    "oc": "Intelligent",
+    "zh": ""
+  },
+  "Remembers months of your calendar, suggests focus blocks before you ask and resolves conflicts with three alternatives.": {
+    "ca": "Recorda mesos del teu calendari, suggereix blocs de concentració abans que ho demanis i resol conflictes amb tres alternatives.",
+    "fr": "Se souvient de mois de votre calendrier, suggère des blocs de concentration et résout les conflits avec trois alternatives.",
+    "oc": "Que se rebrembe mesi der agenda, suggerís blòts de concentracion e solucione conflictes damb tres alternatives.",
+    "zh": ""
+  },
+  "Mangosoft is now a bar of selectors: type, day, name, days, time, repeat, person and colour.": {
+    "ca": "Mangosoft ara és una barra de selectors: tipus, dia, nom, dies, hora, repetició, persona i color.",
+    "fr": "Mangosoft est désormais une barre de sélecteurs : type, jour, nom, jours, heure, répétition, personne et couleur.",
+    "oc": "Mangosoft ara ei ua barra de seleccionadors: tipe, dia, nom, dies, ora, repeticion, persona e color.",
+    "zh": ""
+  },
+  "Change everything at once": {
+    "ca": "Canvia-ho tot de cop",
+    "fr": "Tout changer d’un coup",
+    "oc": "Cambia tot de cop",
+    "zh": ""
+  },
+  "Filter by type, name or dates, see how many items match, then set, move, duplicate, colour or delete them all.": {
+    "ca": "Filtra per tipus, nom o dates, mira quants coincideixen i després canvia, mou, duplica, acoloreix o esborra tot.",
+    "fr": "Filtrez par type, nom ou dates, voyez combien correspondent, puis modifiez, déplacez, dupliquez, colorez ou supprimez tout.",
+    "oc": "Filtra per tipe, nom o dates, guarda quants coïncidissen e dempús cambia, mòu, duplica, acolorís o escafa tot.",
+    "zh": ""
+  },
+  "Save any bar as a preset and run it again with one tap.": {
+    "ca": "Desa qualsevol barra com a preset i torna-la a executar amb un toc.",
+    "fr": "Enregistrez n’importe quelle barre et relancez-la d’un tap.",
+    "oc": "Garda quinsevolh barra e torna-la a executar damb un cop.",
+    "zh": ""
+  },
+  "Ctrl+K anywhere": {
+    "ca": "Ctrl+K des de qualsevol lloc",
+    "fr": "Ctrl+K partout",
+    "oc": "Ctrl+K en quinsevolh lòc",
+    "zh": ""
+  },
+  "Open the bar from anywhere in Lavender.": {
+    "ca": "Obre la barra des de qualsevol lloc de Lavender.",
+    "fr": "Ouvrez la barre depuis n’importe où dans Lavender.",
+    "oc": "Dubrís era barra dès quinsevolh lòc de Lavender.",
+    "zh": ""
+  },
+  "How the bar works": {
+    "ca": "Com funciona la barra",
+    "fr": "Comment fonctionne la barre",
+    "oc": "Com foncione era barra",
+    "zh": "这个栏如何工作"
+  },
+  "Choose": {
+    "ca": "Tria",
+    "fr": "Choisir",
+    "oc": "Tria",
+    "zh": "选择"
+  },
+  "Pick the type, day, name and more with simple selectors.": {
+    "ca": "Tria el tipus, el dia, el nom i més amb selectors senzills.",
+    "fr": "Choisissez type, jour, nom et plus avec de simples sélecteurs.",
+    "oc": "Tria eth tipe, eth dia, eth nom e mès damb seleccionadors simples.",
+    "zh": ""
+  },
+  "Preview": {
+    "ca": "Previsualitza",
+    "fr": "Aperçu",
+    "oc": "Previsualitza",
+    "zh": "预览"
+  },
+  "The bar tells you what will happen and how many items match, before you press go.": {
+    "ca": "La barra t’explica què passarà i quants elements coincideixen, abans de prémer.",
+    "fr": "La barre vous dit ce qui va se passer et combien d’éléments correspondent, avant de valider.",
+    "oc": "Era barra te ditz çò que passarà e quants elements coïncidissen, abans de prémer.",
+    "zh": ""
+  },
+  "Pick it your way": {
+    "ca": "Tria-ho a la teva manera",
+    "fr": "Choisissez à votre façon",
+    "oc": "Tria-u ara tua manèra",
+    "zh": ""
+  },
+  "Tap one to load it into the bar.": {
+    "ca": "Toca’n un per carregar-lo a la barra.",
+    "fr": "Touchez-en un pour le charger dans la barre.",
+    "oc": "Tòca-ne un entà cargar-lo ena barra.",
+    "zh": ""
+  },
+  "Choose it or click it": {
+    "ca": "Tria-ho o clica-ho",
+    "fr": "Choisissez ou cliquez",
+    "oc": "Tria-u o clica-u",
+    "zh": ""
+  },
+  "Use the Mangosoft bar, write a sentence in the Smart bar, or click any day or hour on the grid.": {
+    "ca": "Usa la barra de Mangosoft, escriu una frase a la barra intel·ligent o fes clic a qualsevol dia o hora.",
+    "fr": "Utilisez la barre Mangosoft, écrivez une phrase dans la barre intelligente ou cliquez sur un jour ou une heure.",
+    "oc": "Usa era barra de Mangosoft, escrivís ua frasa ena barra intelligenta o clica quinsevolh dia o ora.",
+    "zh": ""
+  },
+  "A task for Friday": {
+    "ca": "Una tasca per al divendres",
+    "fr": "Une tâche pour vendredi",
+    "oc": "Ua tasca entath divendres",
+    "zh": ""
+  },
+  "A week-long event": {
+    "ca": "Un esdeveniment d’una setmana",
+    "fr": "Un événement d’une semaine",
+    "oc": "Un eveniment d’ua setmana",
+    "zh": ""
+  },
+  "Move this week by one day": {
+    "ca": "Mou aquesta setmana un dia",
+    "fr": "Décaler cette semaine d’un jour",
+    "oc": "Mòu aguesta setmana un dia",
+    "zh": ""
+  },
+  "Colour all celebrations": {
+    "ca": "Acoloreix totes les celebracions",
+    "fr": "Colorer toutes les célébrations",
+    "oc": "Acolorís totes es celebracions",
+    "zh": ""
+  },
+  "v13finale: the final version": {
+    "ca": "v13finale: la versió final",
+    "fr": "v13finale : la version finale",
+    "oc": "v13finale: era version finau",
+    "zh": "v13finale：最终版本"
+  },
+  "The final design": {
+    "ca": "El disseny final",
+    "fr": "Le design final",
+    "oc": "Eth dissenh final",
+    "zh": "最终设计"
+  },
+  "Yakisoba polished down to the last pixel: softer glass, gradient edges and calm motion.": {
+    "ca": "Yakisoba polit fins l’últim píxel: vidre més suau, vores amb degradat i moviment tranquil.",
+    "fr": "Yakisoba poli jusqu’au dernier pixel : verre plus doux, bords en dégradé et mouvement calme.",
+    "oc": "Yakisoba polit enquia ath darrèr píxel: veire mès doç, vores damb degradat e movement tranquil.",
+    "zh": ""
+  },
+  "Finished, on purpose": {
+    "ca": "Acabada, a propòsit",
+    "fr": "Terminée, exprès",
+    "oc": "Acabada, a posta",
+    "zh": "有意完结"
+  },
+  "v13finale is the last version. No more features, no more updates: Lavender stays as it is, free and local, forever.": {
+    "ca": "v13finale és l’última versió. Cap funció nova, cap actualització: Lavender es queda com és, lliure i en local, per sempre.",
+    "fr": "v13finale est la dernière version. Plus de fonctions, plus de mises à jour : Lavender reste comme elle est, libre et locale, pour toujours.",
+    "oc": "v13finale ei era darrèra version. Cap foncion naua, cap d’actualizacion: Lavender que demòre tau com ei, liure e en local, entà tostemp.",
+    "zh": ""
+  },
+  "One engine. One goal: your time.": {
+    "ca": "Un motor. Un objectiu: el teu temps.",
+    "fr": "Un moteur. Un objectif : votre temps.",
+    "oc": "Un motor. Un objectiu: eth tòn temps.",
+    "zh": "一个引擎，一个目标：你的时间。"
+  },
+  "Final": {
+    "ca": "Final",
+    "fr": "Final",
+    "oc": "Final",
+    "zh": "最终"
+  },
+  "The one engine behind the bar: bulk changes, summaries, conflict checks and saved bars, all in your browser.": {
+    "ca": "L’únic motor darrere la barra: canvis en bloc, resums, control de conflictes i barres desades, tot al navegador.",
+    "fr": "Le seul moteur derrière la barre : changements en masse, résumés, détection de conflits et barres enregistrées, dans votre navigateur.",
+    "oc": "Er unic motor darrèr era barra: cambis en blòc, resums, contròl de conflictes e barres gardades, tot ath navegador.",
+    "zh": ""
+  },
+  "Long-term memory": {
+    "ca": "Memòria a llarg termini",
+    "fr": "Mémoire à long terme",
+    "oc": "Memòria a long tèrme",
+    "zh": ""
+  },
+  "It looks back through months of your own history, locally.": {
+    "ca": "Repassa mesos del teu propi historial, en local.",
+    "fr": "Il parcourt des mois de votre propre historique, en local.",
+    "oc": "Repasse mesi deth tòn pròpri istoric, en local.",
+    "zh": ""
+  },
+  "Focus blocks and conflict fixes": {
+    "ca": "Blocs de concentració i solució de conflictes",
+    "fr": "Blocs de concentration et résolution de conflits",
+    "oc": "Blòts de concentracion e solucion de conflictes",
+    "zh": ""
+  },
+  "It suggests focus blocks in your gaps and offers three better slots when events collide. Nothing is booked without your tap.": {
+    "ca": "Suggereix blocs de concentració als teus buits i ofereix tres franges millors quan es creuen esdeveniments. Res no es reserva sense el teu toc.",
+    "fr": "Il suggère des blocs de concentration dans vos creux et propose trois meilleurs créneaux en cas de conflit. Rien n’est réservé sans votre tap.",
+    "oc": "Suggerís blòts de concentracion enes tòns vueds e ofrís tres franges melhors quan es eveniments se crotzen. Arren non se reserve sense eth tòn cop.",
+    "zh": ""
+  },
+  "yakisoba-1 runs in your browser. Your calendar and diary never leave your device. No servers, no accounts, no tracking.": {
+    "ca": "yakisoba-1 s’executa al teu navegador. El teu calendari i diari no surten mai del dispositiu. Sense servidors, sense comptes, sense seguiment.",
+    "fr": "yakisoba-1 s’exécute dans votre navigateur. Votre calendrier et votre journal ne quittent jamais votre appareil. Pas de serveurs, pas de comptes, pas de suivi.",
+    "oc": "yakisoba-1 s’execute ath navegador. Era tua agenda e eth diari non sortissen jamès deth dispositiu. Sense servidors, sense compdes, sense seguiment.",
+    "zh": ""
+  },
+  "Calendar": {
+    "ca": "Calendari",
+    "fr": "Calendrier",
+    "oc": "Calendari",
+    "zh": "日历"
+  },
+  "Dietary": {
+    "ca": "Dietari",
+    "fr": "Journal",
+    "oc": "Dietari",
+    "zh": "日记"
+  },
+  "Ask Mangosoft about your calendar": {
+    "ca": "Pregunta a Mangosoft sobre el teu calendari",
+    "fr": "Demandez à Mangosoft à propos de votre calendrier",
+    "oc": "Pregunta a Mangosoft sus eth tòn calendari",
+    "zh": "向 Mangosoft 询问你的日历"
+  },
+  "Natural language, no AI. Everything runs in your browser.": {
+    "ca": "Llenguatge natural, sense IA. Tot s’executa al teu navegador.",
+    "fr": "Langage naturel, sans IA. Tout s’exécute dans votre navigateur.",
+    "oc": "Lengatge naturau, sense IA. Tot s’executa en eth tòn navegador.",
+    "zh": "自然语言，不依赖 AI。一切都在浏览器中运行。"
+  },
+  "Hi! I am Mangosoft. Ask me about events, reminders, notes, birthdays, the time or the day.": {
+    "ca": "Hola! Sóc Mangosoft. Pregunta’m sobre esdeveniments, recordatoris, notes, aniversaris, l’hora o el dia.",
+    "fr": "Bonjour ! Je suis Mangosoft. Interrogez-moi sur vos événements, rappels, notes, anniversaires, l’heure ou le jour.",
+    "oc": "Adiu! Soi Mangosoft. Pregunta-me sus eveniments, recordatoris, nòtes, aniversaris, l’ora o eth dia.",
+    "zh": "你好！我是 Mangosoft。可以问我事件、提醒、备注、生日、时间或日期。"
+  },
+  "It is {0}.": {
+    "ca": "Són les {0}.",
+    "fr": "Il est {0}.",
+    "oc": "Son las {0}.",
+    "zh": "现在是 {0}。"
+  },
+  "Today is {0}.": {
+    "ca": "Avui és {0}.",
+    "fr": "Nous sommes {0}.",
+    "oc": "Uei ei {0}.",
+    "zh": "今天是 {0}。"
+  },
+  "That is {0}.": {
+    "ca": "Això és {0}.",
+    "fr": "C’est {0}.",
+    "oc": "Aquerò ei {0}.",
+    "zh": "那是 {0}。"
+  },
+  "Nothing planned for {0}.": {
+    "ca": "No hi ha res planificat per a {0}.",
+    "fr": "Rien de prévu pour {0}.",
+    "oc": "Pas res planificat entà {0}.",
+    "zh": "{0} 没有安排。"
+  },
+  "Here is what you have for {0}:": {
+    "ca": "Això és el que tens per a {0}:",
+    "fr": "Voici ce que vous avez pour {0} :",
+    "oc": "Aquerò qu’as entà {0}:",
+    "zh": "{0} 的安排如下："
+  },
+  "You have {0} items.": {
+    "ca": "Tens {0} elements.",
+    "fr": "Vous avez {0} éléments.",
+    "oc": "As {0} elements.",
+    "zh": "你有 {0} 项安排。"
+  },
+  "Your next one:": {
+    "ca": "El teu proper:",
+    "fr": "Le prochain :",
+    "oc": "Eth tòn pròplan:",
+    "zh": "你的下一个："
+  },
+  "Upcoming birthdays:": {
+    "ca": "Propers aniversaris:",
+    "fr": "Prochains anniversaires :",
+    "oc": "Pròplans aniversaris:",
+    "zh": "即将到来的生日："
+  },
+  "No birthdays found.": {
+    "ca": "No he trobat aniversaris.",
+    "fr": "Aucun anniversaire trouvé.",
+    "oc": "Non èi trobat aniversaris.",
+    "zh": "没有找到生日。"
+  },
+  "{0}: {1} days to go.": {
+    "ca": "Falten {1} dies per a {0}.",
+    "fr": "Il reste {1} jours avant {0}.",
+    "oc": "Que manquen {1} dies entà {0}.",
+    "zh": "{0}：还有 {1} 天。"
+  },
+  "Reminders coming up:": {
+    "ca": "Propers recordatoris:",
+    "fr": "Prochains rappels :",
+    "oc": "Pròplans recordatoris:",
+    "zh": "即将到来的提醒："
+  },
+  "No reminders set. Add one inside an event.": {
+    "ca": "No tens recordatoris. Afegeix-ne un dins d’un esdeveniment.",
+    "fr": "Aucun rappel. Ajoutez-en un dans un événement.",
+    "oc": "Cap recordatori. Apondís-ne un dehens d’un eveniment.",
+    "zh": "尚未设置提醒。请在事件中添加。"
+  },
+  "Notes that match:": {
+    "ca": "Notes que coincideixen:",
+    "fr": "Notes correspondantes :",
+    "oc": "Nòtes que coïncidissen:",
+    "zh": "匹配的笔记："
+  },
+  "No notes found.": {
+    "ca": "No he trobat notes.",
+    "fr": "Aucune note trouvée.",
+    "oc": "Non èi trobat nòtes.",
+    "zh": "没有找到笔记。"
+  },
+  "Open tasks:": {
+    "ca": "Tasques obertes:",
+    "fr": "Tâches en cours :",
+    "oc": "Tasques dubèrtes:",
+    "zh": "未完成任务："
+  },
+  "All clear, no open tasks.": {
+    "ca": "Tot fet, no hi ha tasques obertes.",
+    "fr": "Tout est fait, aucune tâche ouverte.",
+    "oc": "Tot hèt, cap tasca dubèrta.",
+    "zh": "一切就绪，没有未完成任务。"
+  },
+  "Free slots on {0}:": {
+    "ca": "Franges lliures el {0}:",
+    "fr": "Créneaux libres le {0} :",
+    "oc": "Franges liures eth {0}:",
+    "zh": "{0} 的空闲时段："
+  },
+  "Next full moon: {0}. Next new moon: {1}.": {
+    "ca": "Propera lluna plena: {0}. Propera lluna nova: {1}.",
+    "fr": "Prochaine pleine lune : {0}. Prochaine nouvelle lune : {1}.",
+    "oc": "Proplèa lua plea: {0}. Proplèa lua naua: {1}.",
+    "zh": "下一次满月：{0}。下一次新月：{1}。"
+  },
+  "Added: {0} on {1}.": {
+    "ca": "Afegit: {0} el {1}.",
+    "fr": "Ajouté : {0} le {1}.",
+    "oc": "Apondut: {0} eth {1}.",
+    "zh": "已添加：{1} {0}。"
+  },
+  "I did not catch that. Try one of these:": {
+    "ca": "No t’he entès. Prova una d’aquestes:",
+    "fr": "Je n’ai pas compris. Essayez :",
+    "oc": "Non t’èi entenut. Pròva una d’aqueres:",
+    "zh": "我没听懂。试试这些："
+  },
+  "Search entries": {
+    "ca": "Cerca entrades",
+    "fr": "Rechercher des entrées",
+    "oc": "Cercar entrades",
+    "zh": "搜索日记"
+  },
+  "Export": {
+    "ca": "Exporta",
+    "fr": "Exporter",
+    "oc": "Exportar",
+    "zh": "导出"
+  },
+  "{0}-day streak": {
+    "ca": "Ratxa de {0} dies",
+    "fr": "Série de {0} jours",
+    "oc": "Ratxa de {0} dies",
+    "zh": "连续 {0} 天"
+  },
+  "entries": {
+    "ca": "entrades",
+    "fr": "entrées",
+    "oc": "entrades",
+    "zh": "篇日记"
+  },
+  "No entries yet.": {
+    "ca": "Encara no hi ha entrades.",
+    "fr": "Pas encore d’entrées.",
+    "oc": "Enquèra pas entrades.",
+    "zh": "还没有日记。"
+  },
+  "How was your day?": {
+    "ca": "Com ha anat el dia?",
+    "fr": "Comment s’est passée votre journée ?",
+    "oc": "Com a anat eth dia?",
+    "zh": "今天过得怎么样？"
+  },
+  "Energy": {
+    "ca": "Energia",
+    "fr": "Énergie",
+    "oc": "Energia",
+    "zh": "精力"
+  },
+  "Sleep (h)": {
+    "ca": "Son (h)",
+    "fr": "Sommeil (h)",
+    "oc": "Som (h)",
+    "zh": "睡眠（小时）"
+  },
+  "Water": {
+    "ca": "Aigua",
+    "fr": "Eau",
+    "oc": "Aigua",
+    "zh": "饮水"
+  },
+  "Write about your day...": {
+    "ca": "Escriu sobre el teu dia...",
+    "fr": "Écrivez sur votre journée...",
+    "oc": "Escriu sus eth tòn dia...",
+    "zh": "写写你的一天…"
+  },
+  "Gratitude or tags": {
+    "ca": "Gratitud o etiquetes",
+    "fr": "Gratitude ou étiquettes",
+    "oc": "Gratitud o etiquetes",
+    "zh": "感恩或标签"
+  },
+  "Add photo": {
+    "ca": "Afegeix una foto",
+    "fr": "Ajouter une photo",
+    "oc": "Apondir ua fòto",
+    "zh": "添加照片"
+  },
+  "{0} words": {
+    "ca": "{0} paraules",
+    "fr": "{0} mots",
+    "oc": "{0} mots",
+    "zh": "{0} 字"
+  },
+  "Storage is full. Remove a photo.": {
+    "ca": "L’emmagatzematge és ple. Treu una foto.",
+    "fr": "Stockage plein. Supprimez une photo.",
+    "oc": "Emmagatzematge plen. Traiga ua fòto.",
+    "zh": "存储已满。请删除一张照片。"
+  },
+  "Name": {
+    "ca": "Nom",
+    "fr": "Nom",
+    "oc": "Nòm",
+    "zh": "名称"
+  },
+  "Phone": {
+    "ca": "Telèfon",
+    "fr": "Téléphone",
+    "oc": "Telefòn",
+    "zh": "电话"
+  },
+  "Email": {
+    "ca": "Correu electrònic",
+    "fr": "E-mail",
+    "oc": "Corrèu electronic",
+    "zh": "邮箱"
+  },
+  "Birthday": {
+    "ca": "Aniversari",
+    "fr": "Anniversaire",
+    "oc": "Aniversari",
+    "zh": "生日"
+  },
+  "Note": {
+    "ca": "Nota",
+    "fr": "Note",
+    "oc": "Nòta",
+    "zh": "备注"
+  },
+  "Save": {
+    "ca": "Desa",
+    "fr": "Enregistrer",
+    "oc": "Gravar",
+    "zh": "保存"
+  },
+  "Edit": {
+    "ca": "Edita",
+    "fr": "Modifier",
+    "oc": "Editar",
+    "zh": "编辑"
+  },
+  "Add birthday to calendar": {
+    "ca": "Afegeix l’aniversari al calendari",
+    "fr": "Ajouter l’anniversaire au calendrier",
+    "oc": "Apondir er aniversari ath calendari",
+    "zh": "将生日添加到日历"
+  },
+  "{0}'s birthday": {
+    "ca": "Aniversari de {0}",
+    "fr": "Anniversaire de {0}",
+    "oc": "Aniversari de {0}",
+    "zh": "{0} 的生日"
+  },
+  "Birthday added to your calendar": {
+    "ca": "Aniversari afegit al calendari",
+    "fr": "Anniversaire ajouté au calendrier",
+    "oc": "Aniversari apondut ath calendari",
+    "zh": "生日已添加到日历"
+  },
+  "Data": {
+    "ca": "Dades",
+    "fr": "Données",
+    "oc": "Dades",
+    "zh": "数据"
+  },
+  "Backup": {
+    "ca": "Còpia de seguretat",
+    "fr": "Sauvegarde",
+    "oc": "Copia de seguretat",
+    "zh": "备份"
+  },
+  "Import": {
+    "ca": "Importa",
+    "fr": "Importer",
+    "oc": "Importar",
+    "zh": "导入"
+  },
+  "Imported {0} items": {
+    "ca": "Importats {0} elements",
+    "fr": "{0} éléments importés",
+    "oc": "{0} elements importats",
+    "zh": "已导入 {0} 项"
+  },
+  "Replace all your current data with this backup?": {
+    "ca": "Vols substituir totes les dades actuals per aquesta còpia?",
+    "fr": "Remplacer toutes vos données actuelles par cette sauvegarde ?",
+    "oc": "Voles substituir toti es dades actuaus per aguesta copia?",
+    "zh": "用此备份替换你当前的所有数据？"
+  },
+  "Backup restored": {
+    "ca": "Còpia restaurada",
+    "fr": "Sauvegarde restaurée",
+    "oc": "Copia restaurada",
+    "zh": "备份已恢复"
+  },
+  "That file could not be read.": {
+    "ca": "No s’ha pogut llegir el fitxer.",
+    "fr": "Impossible de lire ce fichier.",
+    "oc": "Non s’a pogut liéger eth fichièr.",
+    "zh": "无法读取该文件。"
+  },
+  "Your data stays in your browser. Download a backup now and then.": {
+    "ca": "Les teves dades es queden al navegador. Descarrega una còpia de tant en tant.",
+    "fr": "Vos données restent dans votre navigateur. Téléchargez une sauvegarde de temps en temps.",
+    "oc": "Es tues dades que se demoren en eth navegador. Descarga ua copia de quan en quan.",
+    "zh": "你的数据保存在浏览器中。请定期下载备份。"
+  },
+  "This week": {
+    "ca": "Aquesta setmana",
+    "fr": "Cette semaine",
+    "oc": "Aguesta setmana",
+    "zh": "本周"
+  },
+  "Last 30 days": {
+    "ca": "Últims 30 dies",
+    "fr": "30 derniers jours",
+    "oc": "Darrèrs 30 dies",
+    "zh": "最近 30 天"
+  },
+  "Avg sleep": {
+    "ca": "Son mitjà",
+    "fr": "Sommeil moyen",
+    "oc": "Som mejan",
+    "zh": "平均睡眠"
+  },
+  "Avg energy": {
+    "ca": "Energia mitjana",
+    "fr": "Énergie moyenne",
+    "oc": "Energia mejana",
+    "zh": "平均精力"
+  },
+  "Top tags": {
+    "ca": "Etiquetes principals",
+    "fr": "Étiquettes principales",
+    "oc": "Etiquetes principaus",
+    "zh": "热门标签"
+  },
+  "Review": {
+    "ca": "Revisió",
+    "fr": "Bilan",
+    "oc": "Revision",
+    "zh": "回顾"
+  },
+  "Meals": {
+    "ca": "Àpats",
+    "fr": "Repas",
+    "oc": "Repàs",
+    "zh": "饮食"
+  },
+  "Gratitude": {
+    "ca": "Gratitud",
+    "fr": "Gratitude",
+    "oc": "Gratitud",
+    "zh": "感恩"
+  },
+  "Highlight": {
+    "ca": "Allò millor",
+    "fr": "Le meilleur",
+    "oc": "Çò miélhor",
+    "zh": "亮点"
+  },
+  "Challenge": {
+    "ca": "Repte",
+    "fr": "Défi",
+    "oc": "Repte",
+    "zh": "挑战"
+  },
+  "Tomorrow": {
+    "ca": "Demà",
+    "fr": "Demain",
+    "oc": "Deman",
+    "zh": "明天"
+  },
+  "Breakfast": {
+    "ca": "Esmorzar",
+    "fr": "Petit-déjeuner",
+    "oc": "Dejunar",
+    "zh": "早餐"
+  },
+  "Lunch": {
+    "ca": "Dinar",
+    "fr": "Déjeuner",
+    "oc": "Dinnar",
+    "zh": "午餐"
+  },
+  "Dinner": {
+    "ca": "Sopar",
+    "fr": "Dîner",
+    "oc": "Sopar",
+    "zh": "晚餐"
+  },
+  "Grateful for": {
+    "ca": "Agraït per",
+    "fr": "Reconnaissant pour",
+    "oc": "Agraït per",
+    "zh": "感恩的事"
+  },
+  "All": {
+    "ca": "Tots",
+    "fr": "Tous",
+    "oc": "Toti",
+    "zh": "全部"
+  },
+  "in {0} days": {
+    "ca": "d’aquí a {0} dies",
+    "fr": "dans {0} jours",
+    "oc": "d’aciu a {0} dies",
+    "zh": "{0} 天后"
+  },
+  "Group": {
+    "ca": "Grup",
+    "fr": "Groupe",
+    "oc": "Grop",
+    "zh": "分组"
+  },
+  "Maple": {
+    "ca": "Auró",
+    "fr": "Érable",
+    "oc": "Auró",
+    "zh": "枫叶"
+  },
+  "Harvest": {
+    "ca": "Collita",
+    "fr": "Récolte",
+    "oc": "Culhuda",
+    "zh": "丰收"
+  },
+  "Embers": {
+    "ca": "Brases",
+    "fr": "Braises",
+    "oc": "Brasas",
+    "zh": "余烬"
+  },
+  "Frost": {
+    "ca": "Gebre",
+    "fr": "Givre",
+    "oc": "Gèl",
+    "zh": "霜"
+  },
+  "Pine": {
+    "ca": "Pi",
+    "fr": "Pin",
+    "oc": "Pin",
+    "zh": "松"
+  },
+  "Rain": {
+    "ca": "Pluja",
+    "fr": "Pluie",
+    "oc": "Plueja",
+    "zh": "雨"
+  },
+  "More options": {
+    "ca": "Més opcions",
+    "fr": "Plus d’options",
+    "oc": "Mès opcions",
+    "zh": "更多选项"
+  },
+  "Profile": {
+    "ca": "Perfil",
+    "fr": "Profil",
+    "oc": "Perfil",
+    "zh": "个人资料"
+  },
+  "Edit profile": {
+    "ca": "Edita el perfil",
+    "fr": "Modifier le profil",
+    "oc": "Editar eth perfil",
+    "zh": "编辑资料"
+  },
+  "Motto": {
+    "ca": "Lema",
+    "fr": "Devise",
+    "oc": "Lèma",
+    "zh": "座右铭"
+  },
+  "Hello, {0}!": {
+    "ca": "Hola, {0}!",
+    "fr": "Bonjour, {0} !",
+    "oc": "Adiu, {0}!",
+    "zh": "你好，{0}！"
+  },
+  "About Lavender Dietary": {
+    "ca": "Sobre Lavender Dietari",
+    "fr": "À propos de Lavender Journal",
+    "oc": "Sus Lavender Dietari",
+    "zh": "关于 Lavender 日记"
+  },
+  "A private diary for your days. Pick a mood, write freely, add photos and track sleep, water and energy. The weekly review and the mood chart build themselves as you write.": {
+    "ca": "Un dietari privat per als teus dies. Tria un estat d’ànim, escriu lliurement, afegeix fotos i segueix el son, l’aigua i l’energia. El resum setmanal i el gràfic d’ànim es construeixen sols mentre escrius.",
+    "fr": "Un journal privé pour vos journées. Choisissez une humeur, écrivez librement, ajoutez des photos et suivez sommeil, eau et énergie. Le bilan de la semaine et le graphique d’humeur se construisent tout seuls au fil de l’écriture.",
+    "oc": "Un dietari privat entàs tos dies. Tria un estat d’anim, escriu liurament, apond fòtos e seguís eth som, l’aigua e l’energia. Eth resumit setmanau e eth gràfic d’anim que se bastissen sòs entre que escrius.",
+    "zh": "属于你每一天的私密日记。选择心情，自由书写，添加照片，记录睡眠、饮水和精力。每周回顾和心情图表会随着你的书写自动生成。"
+  },
+  "Options": {
+    "ca": "Opcions",
+    "fr": "Options",
+    "oc": "Opcions",
+    "zh": "选项"
+  },
+  "Fast and light. Adds events and answers the basics.": {
+    "ca": "Ràpid i lleuger. Afegeix esdeveniments i respon el bàsic.",
+    "fr": "Rapide et léger. Ajoute des événements et répond à l’essentiel.",
+    "oc": "Rapid e leugèr. Apond eveniments e respon çò basic.",
+    "zh": "快速轻巧。可添加事件并回答基本问题。"
+  },
+  "Our most powerful model. Understands the whole calendar.": {
+    "ca": "El nostre model més potent. Entén tot el calendari.",
+    "fr": "Notre modèle le plus puissant. Comprend tout le calendrier.",
+    "oc": "Eth nòste modèl mès potent. Entén tot eth calendari.",
+    "zh": "我们最强大的模型，能理解整个日历。"
+  },
+  "Dinner with Marta on Friday at 8pm": {
+    "ca": "Sopar amb Marta divendres a les 20h",
+    "fr": "Dîner avec Marta vendredi à 20h",
+    "oc": "Sopar damb Marta divendres a las 20h",
+    "zh": "周五晚上8点和 Marta 吃晚饭"
+  },
+  "Dentist tomorrow at 10:30": {
+    "ca": "Dentista demà a les 10:30",
+    "fr": "Dentiste demain à 10h30",
+    "oc": "Dentista deman a las 10:30",
+    "zh": "明天 10:30 看牙医"
+  },
+  "Share": {
+    "ca": "Comparteix",
+    "fr": "Partager",
+    "oc": "Compartir",
+    "zh": "分享"
+  },
+  "Copied to clipboard": {
+    "ca": "Copiat al porta-retalls",
+    "fr": "Copié dans le presse-papiers",
+    "oc": "Copiat ath tablèr",
+    "zh": "已复制到剪贴板"
+  },
+  "More tools": {
+    "ca": "Més eines",
+    "fr": "Plus d’outils",
+    "oc": "Mès aisines",
+    "zh": "更多工具"
+  },
+  "Share this week": {
+    "ca": "Comparteix la setmana",
+    "fr": "Partager la semaine",
+    "oc": "Compartir era setmana",
+    "zh": "分享本周"
+  },
+  "Print / PDF": {
+    "ca": "Imprimeix / PDF",
+    "fr": "Imprimer / PDF",
+    "oc": "Imprimir / PDF",
+    "zh": "打印 / PDF"
+  },
+  "Notifications": {
+    "ca": "Avisos",
+    "fr": "Notifications",
+    "oc": "Avisos",
+    "zh": "通知"
+  },
+  "On": {
+    "ca": "Activat",
+    "fr": "Activé",
+    "oc": "Activat",
+    "zh": "开"
+  },
+  "Off": {
+    "ca": "Desactivat",
+    "fr": "Désactivé",
+    "oc": "Desactivat",
+    "zh": "关"
+  },
+  "Install app": {
+    "ca": "Instal·la l’aplicació",
+    "fr": "Installer l’application",
+    "oc": "Installar era aplicacion",
+    "zh": "安装应用"
+  },
+  "Custom theme": {
+    "ca": "Tema propi",
+    "fr": "Thème personnalisé",
+    "oc": "Tèma pròpri",
+    "zh": "自定义主题"
+  },
+  "Classic": {
+    "ca": "Clàssics",
+    "fr": "Classiques",
+    "oc": "Clàssics",
+    "zh": "经典"
+  },
+  "Autumn & winter": {
+    "ca": "Tardor i hivern",
+    "fr": "Automne et hiver",
+    "oc": "Auton e iuèrn",
+    "zh": "秋冬"
+  },
+  "Spring & summer": {
+    "ca": "Primavera i estiu",
+    "fr": "Printemps et été",
+    "oc": "Primauèra e estiu",
+    "zh": "春夏"
+  },
+  "Special": {
+    "ca": "Especials",
+    "fr": "Spéciaux",
+    "oc": "Especiaus",
+    "zh": "特别"
+  },
+  "Sakura": {
+    "ca": "Sakura",
+    "fr": "Sakura",
+    "oc": "Sakura",
+    "zh": "樱花"
+  },
+  "Meadow": {
+    "ca": "Prat",
+    "fr": "Prairie",
+    "oc": "Prat",
+    "zh": "草地"
+  },
+  "Citrus": {
+    "ca": "Cítrics",
+    "fr": "Agrumes",
+    "oc": "Citrics",
+    "zh": "柑橘"
+  },
+  "Lagoon": {
+    "ca": "Llacuna",
+    "fr": "Lagon",
+    "oc": "Lagona",
+    "zh": "泻湖"
+  },
+  "Dusk": {
+    "ca": "Capvespre",
+    "fr": "Crépuscule",
+    "oc": "Vèspre",
+    "zh": "黄昏"
+  },
+  "Snowfall": {
+    "ca": "Nevada",
+    "fr": "Chute de neige",
+    "oc": "Nevada",
+    "zh": "落雪"
+  },
+  "Custom": {
+    "ca": "Propi",
+    "fr": "Personnalisé",
+    "oc": "Pròpri",
+    "zh": "自定义"
+  },
+  "Mood": {
+    "ca": "Estat d’ànim",
+    "fr": "Humeur",
+    "oc": "Estat d’anim",
+    "zh": "心情"
+  },
+  "Habits": {
+    "ca": "Hàbits",
+    "fr": "Habitudes",
+    "oc": "Abituds",
+    "zh": "习惯"
+  },
+  "New habit": {
+    "ca": "Nou hàbit",
+    "fr": "Nouvelle habitude",
+    "oc": "Naua abitud",
+    "zh": "新习惯"
+  },
+  "Time block": {
+    "ca": "Bloc de temps",
+    "fr": "Bloc de temps",
+    "oc": "Bloc de temps",
+    "zh": "时间块"
+  },
+  "Focus": {
+    "ca": "Focus",
+    "fr": "Focus",
+    "oc": "Focus",
+    "zh": "专注"
+  },
+  "Block added.": {
+    "ca": "Bloc afegit.",
+    "fr": "Bloc ajouté.",
+    "oc": "Bloc apondut.",
+    "zh": "已添加时间块。"
+  },
+  "No free time found.": {
+    "ca": "No he trobat temps lliure.",
+    "fr": "Aucun temps libre trouvé.",
+    "oc": "Non èi trobat temps liure.",
+    "zh": "没有找到空闲时间。"
+  },
+  "Suggested times:": {
+    "ca": "Horaris suggerits:",
+    "fr": "Horaires suggérés :",
+    "oc": "Oraris suggerits:",
+    "zh": "建议时间："
+  },
+  "These events overlap:": {
+    "ca": "Aquests esdeveniments se superposen:",
+    "fr": "Ces événements se chevauchent :",
+    "oc": "Aguesti eveniments que se sobrepausen:",
+    "zh": "这些事件有冲突："
+  },
+  "No conflicts found.": {
+    "ca": "No hi ha conflictes.",
+    "fr": "Aucun conflit.",
+    "oc": "Cap conflicte.",
+    "zh": "没有发现冲突。"
+  },
+  "Dear diary": {
+    "ca": "Benvolgut dietari",
+    "fr": "Cher journal",
+    "oc": "Estimat dietari",
+    "zh": "亲爱的日记"
+  },
+  "Write your first Dietary entry.": {
+    "ca": "Escriu la teva primera entrada al Dietari.",
+    "fr": "Écrivez votre première entrée dans le Journal.",
+    "oc": "Escriu era tua purmèra entrada ath Dietari.",
+    "zh": "写下你的第一篇日记。"
+  },
+  "Know your people": {
+    "ca": "Coneix la teva gent",
+    "fr": "Connaissez vos proches",
+    "oc": "Coneish ta gent",
+    "zh": "了解你的人"
+  },
+  "Make it yours": {
+    "ca": "Fes-ho teu",
+    "fr": "Faites-le vôtre",
+    "oc": "Hè-lo tòn",
+    "zh": "打造专属于你"
+  },
+  "Set your name in your profile.": {
+    "ca": "Posa el teu nom al perfil.",
+    "fr": "Renseignez votre nom dans le profil.",
+    "oc": "Pausa eth tòn nom ath perfil.",
+    "zh": "在个人资料中设置你的名字。"
+  },
+  "Small steps": {
+    "ca": "Petits passos",
+    "fr": "Petits pas",
+    "oc": "Petits pas",
+    "zh": "小步前进"
+  },
+  "Tick a habit three days in a row.": {
+    "ca": "Marca un hàbit tres dies seguits.",
+    "fr": "Cochez une habitude trois jours de suite.",
+    "oc": "Marca ua abitud tres dies seguits.",
+    "zh": "连续三天完成一个习惯打卡。"
+  },
+  "Everything in one place": {
+    "ca": "Tot en un sol lloc",
+    "fr": "Tout au même endroit",
+    "oc": "Tot en un sol lòc",
+    "zh": "一切尽在一处"
+  },
+  "Calendars, themes, language and more live in Options. Your calendar always keeps the full screen.": {
+    "ca": "Calendaris, temes, idioma i més viuen a Opcions. El calendari sempre té tota la pantalla.",
+    "fr": "Calendriers, thèmes, langue et plus vivent dans Options. Votre calendrier garde toujours tout l’écran.",
+    "oc": "Calendaris, tèmes, lengua e mès que viuen en Opcions. Eth calendari que a tostemp tota era pantalla.",
+    "zh": "日历、主题、语言等都在选项里。你的日历始终占满整个屏幕。"
+  },
+  "Your day at a glance": {
+    "ca": "El teu dia d’un cop d’ull",
+    "fr": "Votre journée d’un coup d’œil",
+    "oc": "Eth tòn dia d’un cop d’uelh",
+    "zh": "一览你的一天"
+  },
+  "Today shows your events, mood, water, habits and quick time blocks.": {
+    "ca": "Avui mostra els teus esdeveniments, ànim, aigua, hàbits i blocs de temps ràpids.",
+    "fr": "Aujourd’hui affiche vos événements, humeur, eau, habitudes et blocs de temps rapides.",
+    "oc": "Uei mostre es tòns eveniments, anim, aigua, abituds e blocs de temps rapids.",
+    "zh": "“今天”会显示你的事件、心情、饮水、习惯和快捷时间块。"
+  },
+  "Ask Mangosoft or give long instructions…": {
+    "ca": "Pregunta a Mangosoft o dona instruccions llargues…",
+    "fr": "Demandez à Mangosoft ou donnez de longues instructions…",
+    "oc": "Pregunta a Mangosoft o da instruccions lonques…",
+    "zh": "问问 Mangosoft，或给出一长串指令…"
+  },
+  "Undo": {
+    "ca": "Desfés",
+    "fr": "Annuler",
+    "oc": "Desfèr",
+    "zh": "撤销"
+  },
+  "Apply": {
+    "ca": "Aplica",
+    "fr": "Appliquer",
+    "oc": "Aplicar",
+    "zh": "应用"
+  },
+  "Cancel": {
+    "ca": "Cancel·la",
+    "fr": "Annuler",
+    "oc": "Cancelar",
+    "zh": "取消"
+  },
+  "Fast. One calendar action at a time.": {
+    "ca": "Ràpid. Una acció de calendari alhora.",
+    "fr": "Rapide. Une action de calendrier à la fois.",
+    "oc": "Rapid. Ua accion de calendari a un còp.",
+    "zh": "快速。一次执行一个日历操作。"
+  },
+  "Most powerful. Long instructions, up to 12 steps across Calendar and Diary, with previews and undo.": {
+    "ca": "El més potent. Instruccions llargues, fins a 12 passos entre Calendari i Dietari, amb previsualització i desfer.",
+    "fr": "Le plus puissant. Longues instructions, jusqu’à 12 étapes entre Calendrier et Journal, avec aperçu et annulation.",
+    "oc": "Eth mès potent. Instruccions lonques, enquia 12 passes entre Calendari e Dietari, damb previsualizacion e desfèr.",
+    "zh": "最强大。支持长指令，日历和日记最多 12 步，可预览并撤销。"
+  },
+  "This will change {0} items. Apply?": {
+    "ca": "Això canviarà {0} elements. Ho apliques?",
+    "fr": "Cela modifiera {0} éléments. Appliquer ?",
+    "oc": "Aquerò cambiarà {0} elements. L’aplicas?",
+    "zh": "这将更改 {0} 项。是否应用？"
+  },
+  "Created {0} · {1}": {
+    "ca": "Creat {0} · {1}",
+    "fr": "Créé {0} · {1}",
+    "oc": "Creat {0} · {1}",
+    "zh": "已创建 {0} · {1}"
+  },
+  "Moved {0} to {1}": {
+    "ca": "He mogut {0} a {1}",
+    "fr": "{0} déplacé à {1}",
+    "oc": "{0} desplaçat a {1}",
+    "zh": "已将 {0} 移到 {1}"
+  },
+  "Deleted {0}": {
+    "ca": "Eliminat {0}",
+    "fr": "{0} supprimé",
+    "oc": "{0} eliminat",
+    "zh": "已删除 {0}"
+  },
+  "Shifted {0} events by {1} min": {
+    "ca": "He desplaçat {0} esdeveniments {1} min",
+    "fr": "{0} événements décalés de {1} min",
+    "oc": "{0} eveniments desplaçats {1} min",
+    "zh": "已将 {0} 个事件平移 {1} 分钟"
+  },
+  "Booked {0} · {1}": {
+    "ca": "Reservat {0} · {1}",
+    "fr": "Réservé {0} · {1}",
+    "oc": "Reservat {0} · {1}",
+    "zh": "已预约 {0} · {1}"
+  },
+  "Marked {0} as done": {
+    "ca": "He marcat {0} com a fet",
+    "fr": "{0} marqué comme fait",
+    "oc": "{0} marcat coma hèt",
+    "zh": "已将 {0} 标记为完成"
+  },
+  "Birthday of {0} added to the calendar": {
+    "ca": "Aniversari de {0} afegit al calendari",
+    "fr": "Anniversaire de {0} ajouté au calendrier",
+    "oc": "Aniversari de {0} apondut ath calendari",
+    "zh": "已将 {0} 的生日添加到日历"
+  },
+  "Diary updated · {0}": {
+    "ca": "Dietari actualitzat · {0}",
+    "fr": "Journal mis à jour · {0}",
+    "oc": "Dietari actualizat · {0}",
+    "zh": "日记已更新 · {0}"
+  },
+  "Habit ticked: {0}": {
+    "ca": "Hàbit marcat: {0}",
+    "fr": "Habitude cochée : {0}",
+    "oc": "Abitud marcada: {0}",
+    "zh": "已打卡习惯：{0}"
+  },
+  "Habit created: {0}": {
+    "ca": "Hàbit creat: {0}",
+    "fr": "Habitude créée : {0}",
+    "oc": "Abitud creada: {0}",
+    "zh": "已创建习惯：{0}"
+  },
+  "Undone.": {
+    "ca": "Desfet.",
+    "fr": "Annulé.",
+    "oc": "Desfèt.",
+    "zh": "已撤销。"
+  },
+  "Nothing to undo.": {
+    "ca": "No hi ha res a desfer.",
+    "fr": "Rien à annuler.",
+    "oc": "Pas arren a desfèr.",
+    "zh": "没有可撤销的操作。"
+  },
+  "I could not find \"{0}\".": {
+    "ca": "No trobo «{0}».",
+    "fr": "Je ne trouve pas « {0} ».",
+    "oc": "Non trobi «{0}».",
+    "zh": "我找不到“{0}”。"
+  },
+  "Heads up: overlaps with {0}.": {
+    "ca": "Atenció: se superposa amb {0}.",
+    "fr": "Attention : chevauche {0}.",
+    "oc": "Atencion: se sobrepause damb {0}.",
+    "zh": "注意：与 {0} 冲突。"
+  },
+  "chaufa-8 does one calendar action at a time. Switch to chaufa-8-pro for this.": {
+    "ca": "chaufa-8 fa una acció de calendari alhora. Canvia a chaufa-8-pro per a això.",
+    "fr": "chaufa-8 fait une action de calendrier à la fois. Passez à chaufa-8-pro pour cela.",
+    "oc": "chaufa-8 hè ua accion de calendari a un còp. Cambia a chaufa-8-pro entà aquerò.",
+    "zh": "chaufa-8 一次只能执行一个日历操作。请切换到 chaufa-8-pro。"
+  },
+  "Cancelled.": {
+    "ca": "Cancel·lat.",
+    "fr": "Annulé.",
+    "oc": "Cancelat.",
+    "zh": "已取消。"
+  },
+  "No free slot found.": {
+    "ca": "No he trobat cap franja lliure.",
+    "fr": "Aucun créneau libre trouvé.",
+    "oc": "Non èi trobat cap franja liura.",
+    "zh": "没有找到空闲时段。"
+  },
+  "Only the first action was run. chaufa-8-pro handles long instructions.": {
+    "ca": "Només s’ha executat la primera acció. chaufa-8-pro gestiona instruccions llargues.",
+    "fr": "Seule la première action a été exécutée. chaufa-8-pro gère les longues instructions.",
+    "oc": "Sonque s’a executat era purmèra accion. chaufa-8-pro gestione instruccions lonques.",
+    "zh": "只执行了第一个操作。chaufa-8-pro 可处理长指令。"
+  },
+  "Talk to your calendar. <em>Watch it move.</em>": {
+    "ca": "Parla amb el teu calendari. <em>Mira com es mou.</em>",
+    "fr": "Parlez à votre calendrier. <em>Regardez-le bouger.</em>",
+    "oc": "Parla damb eth tòn calendari. <em>Guarda com se mòu.</em>",
+    "zh": "和你的日历对话，<em>看它动起来。</em>"
+  },
+  "Meet chaufa, the local engine behind Mangosoft. Give it a long, messy instruction and it books, moves and updates your events and diary, live, right on your calendar.": {
+    "ca": "Coneix chaufa, el motor local de Mangosoft. Dona-li una instrucció llarga i desordenada i reserva, mou i actualitza esdeveniments i dietari en directe, sobre el teu calendari.",
+    "fr": "Découvrez chaufa, le moteur local de Mangosoft. Donnez-lui une longue instruction en vrac : il réserve, déplace et met à jour vos événements et votre journal, en direct, sur votre calendrier.",
+    "oc": "Coneish chaufa, eth motor locau de Mangosoft. Dèna-li ua instruccion lonca e desordenada e que reserve, mòu e actualize eveniments e dietari en dirècte, sus eth tòn calendari.",
+    "zh": "认识 chaufa，Mangosoft 背后的本地引擎。给它一条又长又乱的指令，它就会在你的日历上实时预约、移动并更新事件和日记。"
+  },
+  "See chaufa in action": {
+    "ca": "Veure chaufa en acció",
+    "fr": "Voir chaufa en action",
+    "oc": "Veir chaufa en accion",
+    "zh": "看看 chaufa 的实际效果"
+  },
+  "No account. No ads. No tracking. Everything runs in your browser.": {
+    "ca": "Sense compte. Sense anuncis. Sense seguiment. Tot s’executa al teu navegador.",
+    "fr": "Sans compte. Sans publicité. Sans suivi. Tout s’exécute dans votre navigateur.",
+    "oc": "Sense compte. Sense publicitat. Sense seguiment. Tot s’executa en eth tòn navegador.",
+    "zh": "无需账号，没有广告，不追踪。一切都在浏览器中运行。"
+  },
+  "Move dinner with Marta to Friday at 9pm, add her birthday to the calendar and log mood happy.": {
+    "ca": "Mou el sopar amb Marta a divendres a les 21h, afegeix-ne l’aniversari al calendari i apunta ànim feliç.",
+    "fr": "Déplace le dîner avec Marta à vendredi 21h, ajoute son anniversaire au calendrier et note humeur heureux.",
+    "oc": "Mòu eth sopar damb Marta a divendres a las 21h, apond-ne er aniversari ath calendari e apunta anim content.",
+    "zh": "把和 Marta 的晚餐改到周五晚上9点，把她的生日加到日历，并记录心情开心。"
+  },
+  "Moved Dinner with Marta · Fri 21:00": {
+    "ca": "He mogut Sopar amb Marta · dv 21:00",
+    "fr": "Dîner avec Marta déplacé · ven 21:00",
+    "oc": "Sopar damb Marta desplaçat · dv 21:00",
+    "zh": "已移动 与 Marta 晚餐 · 周五 21:00"
+  },
+  "Dinner with Marta": {
+    "ca": "Sopar amb Marta",
+    "fr": "Dîner avec Marta",
+    "oc": "Sopar damb Marta",
+    "zh": "与 Marta 晚餐"
+  },
+  "Two models. One goal: your time.": {
+    "ca": "Dos models. Un objectiu: el teu temps.",
+    "fr": "Deux modèles. Un objectif : votre temps.",
+    "oc": "Dus modèls. Un objectiu: eth tòn temps.",
+    "zh": "两个模型，一个目标：你的时间。"
+  },
+  "Fast and focused": {
+    "ca": "Ràpid i concret",
+    "fr": "Rapide et précis",
+    "oc": "Rapid e concrèt",
+    "zh": "快速专注"
+  },
+  "One calendar action at a time. Instant and light, perfect for quick edits: add, move, cancel.": {
+    "ca": "Una acció de calendari alhora. Instantani i lleuger, perfecte per a edicions ràpides: afegir, moure, cancel·lar.",
+    "fr": "Une action de calendrier à la fois. Instantané et léger, parfait pour les modifications rapides : ajouter, déplacer, annuler.",
+    "oc": "Ua accion de calendari a un còp. Instantanèu e leugèr, perfècte entàs edicions rapides: apondir, desplaçar, cancelar.",
+    "zh": "一次一个日历操作。即时轻巧，适合快速修改：添加、移动、取消。"
+  },
+  "Most powerful": {
+    "ca": "El més potent",
+    "fr": "Le plus puissant",
+    "oc": "Eth mès potent",
+    "zh": "最强大"
+  },
+  "Up to 12 steps in one message across Calendar and Diary. It previews risky changes, understands follow-ups like “move it 1 hour later”, and undoes everything in one tap.": {
+    "ca": "Fins a 12 passos en un sol missatge entre Calendari i Dietari. Previsualitza els canvis arriscats, entén seguiments com «mou-ho 1 hora més tard» i ho desfà tot amb un toc.",
+    "fr": "Jusqu’à 12 étapes en un seul message entre Calendrier et Journal. Il prévisualise les changements risqués, comprend les suites comme « décale-le d’une heure » et annule tout d’un geste.",
+    "oc": "Enquia 12 passes en un sol messatge entre Calendari e Dietari. Previsualize es cambiaments arriscats, entén seguiments coma «muda-ac 1 ora mès tard» e ac desfè tot damb un toc.",
+    "zh": "一条消息最多 12 步，横跨日历和日记。风险改动会先预览，能理解“推迟一小时”这样的追问，一键即可全部撤销。"
+  },
+  "How chaufa thinks": {
+    "ca": "Com pensa chaufa",
+    "fr": "Comment pense chaufa",
+    "oc": "Com pense chaufa",
+    "zh": "chaufa 如何思考"
+  },
+  "Understand": {
+    "ca": "Entén",
+    "fr": "Comprend",
+    "oc": "Entén",
+    "zh": "理解"
+  },
+  "It splits your message into actions and reads the structure of your local data.": {
+    "ca": "Divideix el missatge en accions i llegeix l’estructura de les teves dades locals.",
+    "fr": "Il découpe votre message en actions et lit la structure de vos données locales.",
+    "oc": "Divise eth messatge en accions e liegís era estructura des tues dades locaus.",
+    "zh": "它把你的话拆成多个操作，并读取本地数据的结构。"
+  },
+  "Plan": {
+    "ca": "Planifica",
+    "fr": "Planifie",
+    "oc": "Planifica",
+    "zh": "规划"
+  },
+  "It builds a step by step plan using safe tools. It never edits your data directly.": {
+    "ca": "Construeix un pla pas a pas amb eines segures. Mai edita les teves dades directament.",
+    "fr": "Il construit un plan étape par étape avec des outils sûrs. Il ne modifie jamais vos données directement.",
+    "oc": "Bastís un plan pas a pas damb aisines segures. Jamès edite es tues dades dirèctament.",
+    "zh": "它用安全的工具制定分步计划，绝不直接修改你的数据。"
+  },
+  "Apply live": {
+    "ca": "Aplica en directe",
+    "fr": "Applique en direct",
+    "oc": "Aplica en dirècte",
+    "zh": "实时执行"
+  },
+  "Each step appears on your calendar as it happens, with undo one tap away.": {
+    "ca": "Cada pas apareix al calendari mentre passa, amb desfer a un toc.",
+    "fr": "Chaque étape apparaît sur votre calendrier en direct, avec annulation à portée de main.",
+    "oc": "Cada pas apareish eth calendari entre que passe, damb desfèr a un toc.",
+    "zh": "每一步都会实时出现在日历上，随时一键撤销。"
+  },
+  "Say it your way": {
+    "ca": "Digues-ho al teu estil",
+    "fr": "Dites-le à votre façon",
+    "oc": "Digues-ac ath tòn biaish",
+    "zh": "用你的方式说"
+  },
+  "Tap one to try it in Mangosoft.": {
+    "ca": "Toca’n una per provar-la a Mangosoft.",
+    "fr": "Touchez-en une pour l’essayer dans Mangosoft.",
+    "oc": "Tòca-ne ua entà pròvar-la en Mangosoft.",
+    "zh": "点一个，在 Mangosoft 中试试。"
+  },
+  "100% local. 100% yours.": {
+    "ca": "100% local. 100% teu.",
+    "fr": "100 % local. 100 % à vous.",
+    "oc": "100% locau. 100% tòn.",
+    "zh": "100% 本地，100% 属于你。"
+  },
+  "chaufa runs in your browser. Your calendar and diary never leave your device. No servers, no accounts, no tracking.": {
+    "ca": "chaufa s’executa al teu navegador. El teu calendari i dietari no surten mai del dispositiu. Sense servidors, sense comptes, sense seguiment.",
+    "fr": "chaufa s’exécute dans votre navigateur. Votre calendrier et votre journal ne quittent jamais votre appareil. Pas de serveurs, pas de comptes, pas de suivi.",
+    "oc": "chaufa s’executa en eth tòn navegador. Eth tòn calendari e dietari non sortissen jamès deth dispositiu. Sense servidors, sense comptes, sense seguiment.",
+    "zh": "chaufa 在你的浏览器中运行。你的日历和日记不会离开设备。没有服务器，没有账号，不追踪。"
+  },
+  "Ready when you are.": {
+    "ca": "Quan vulguis.",
+    "fr": "Quand vous voulez.",
+    "oc": "Quan tu vòlgues.",
+    "zh": "随时可以开始。"
+  },
+  "Try": {
+    "ca": "Prova",
+    "fr": "Essayez",
+    "oc": "Pròva",
+    "zh": "试试"
+  },
+  "Talk to your calendar. chaufa reads and edits your events and diary while you watch.": {
+    "ca": "Parla amb el teu calendari. chaufa llegeix i edita esdeveniments i dietari mentre ho veus.",
+    "fr": "Parlez à votre calendrier. chaufa lit et modifie vos événements et votre journal sous vos yeux.",
+    "oc": "Parla damb eth tòn calendari. chaufa liegís e edite eveniments e dietari entre mentre que ac veses.",
+    "zh": "和你的日历对话。chaufa 会在你眼前读取并编辑事件和日记。"
+  },
+  "Ask Mangosoft to add an event.": {
+    "ca": "Demana a Mangosoft que afegeixi un esdeveniment.",
+    "fr": "Demandez à Mangosoft d’ajouter un événement.",
+    "oc": "Demana a Mangosoft qu’apondi un eveniment.",
+    "zh": "让 Mangosoft 添加一个事件。"
+  },
+  "Settings": {
+    "ca": "Configuració",
+    "fr": "Paramètres",
+    "oc": "Configuracion",
+    "zh": "设置"
+  },
+  "Voice": {
+    "ca": "Veu",
+    "fr": "Voix",
+    "oc": "Votz",
+    "zh": "语音"
+  },
+  "Send": {
+    "ca": "Envia",
+    "fr": "Envoyer",
+    "oc": "Enviar",
+    "zh": "发送"
+  },
+  "Favorite": {
+    "ca": "Preferit",
+    "fr": "Favori",
+    "oc": "Preferit",
+    "zh": "最爱"
+  },
+  "Great": {
+    "ca": "Genial",
+    "fr": "Super",
+    "oc": "Gran",
+    "zh": "很棒"
+  },
+  "Good": {
+    "ca": "Bé",
+    "fr": "Bien",
+    "oc": "Plan",
+    "zh": "不错"
+  },
+  "Calm": {
+    "ca": "Tranquil",
+    "fr": "Calme",
+    "oc": "Tranquil",
+    "zh": "平静"
+  },
+  "Tired": {
+    "ca": "Cansat",
+    "fr": "Fatigué",
+    "oc": "Cansat",
+    "zh": "疲惫"
+  },
+  "Sad": {
+    "ca": "Trist",
+    "fr": "Triste",
+    "oc": "Trist",
+    "zh": "难过"
+  },
+  "Angry": {
+    "ca": "Enfadat",
+    "fr": "En colère",
+    "oc": "Enfadat",
+    "zh": "生气"
+  },
+  "Diary updated · mood: happy": {
+    "ca": "Dietari actualitzat · ànim: feliç",
+    "fr": "Journal mis à jour · humeur : heureux",
+    "oc": "Dietari actualizat · anim: content",
+    "zh": "日记已更新 · 心情：开心"
+  },
+  "Calendars, themes, language, data and more live in Settings. Your calendar always keeps the full screen.": {
+    "ca": "Calendaris, temes, idioma, dades i més viuen a Configuració. El calendari sempre té tota la pantalla.",
+    "fr": "Calendriers, thèmes, langue, données et plus vivent dans Paramètres. Votre calendrier garde toujours tout l’écran.",
+    "oc": "Calendaris, tèmes, lengua, dades e mès que viuen en Configuracion. Eth calendari que a tostemp tota era pantalla.",
+    "zh": "日历、主题、语言、数据等都在设置里。你的日历始终占满整个屏幕。"
+  },
+  "Habits opens your day at a glance: events, mood, water, habits and quick time blocks.": {
+    "ca": "Hàbits obre el teu dia d’un cop d’ull: esdeveniments, ànim, aigua, hàbits i blocs de temps ràpids.",
+    "fr": "Habitudes ouvre votre journée d’un coup d’œil : événements, humeur, eau, habitudes et blocs de temps rapides.",
+    "oc": "Abituds dubrís eth tòn dia d’un cop d’uelh: eveniments, anim, aigua, abituds e blocs de temps rapids.",
+    "zh": "“习惯”会展示你一天的概览：事件、心情、饮水、习惯和快捷时间块。"
+  },
+  "What is lavender.": {
+    "ca": "Què és lavender.",
+    "fr": "Qu’est-ce que lavender.",
+    "oc": "Qué ei lavender.",
+    "zh": "什么是 lavender。"
+  },
+  "lavender. is a private, open source calendar that lives in your browser. It brings your events, tasks, celebrations, diary and habits into one calm place, with an assistant, Mangosoft, that you can simply talk to.": {
+    "ca": "lavender. és un calendari privat i de codi obert que viu al teu navegador. Reuneix esdeveniments, tasques, celebracions, dietari i hàbits en un sol lloc tranquil, amb un assistent, Mangosoft, amb qui simplement pots parlar.",
+    "fr": "lavender. est un calendrier privé et open source qui vit dans votre navigateur. Il réunit événements, tâches, célébrations, journal et habitudes en un seul endroit calme, avec un assistant, Mangosoft, à qui vous pouvez simplement parler.",
+    "oc": "lavender. qu’ei un calendari privat e de còdi dubèrt que viu en eth tòn navegador. Amassa eveniments, tasques, celebracions, dietari e abituds en un sol lòc tranquil, damb un assistent, Mangosoft, damb qui pòts simplament parlar.",
+    "zh": "lavender. 是一款私密的开源日历，就在你的浏览器里。它把事件、任务、庆祝日、日记和习惯汇集在一个宁静的地方，还有可以直接对话的助手 Mangosoft。"
+  },
+  "How lavender works": {
+    "ca": "Com funciona lavender",
+    "fr": "Comment fonctionne lavender",
+    "oc": "Com foncione lavender",
+    "zh": "lavender 如何运作"
+  },
+  "Add anything": {
+    "ca": "Afegeix el que sigui",
+    "fr": "Ajoutez ce que vous voulez",
+    "oc": "Apond çò que vòlgues",
+    "zh": "随心添加"
+  },
+  "Click the grid or tell Mangosoft. Events, tasks, celebrations and repeats, with reminders and notes.": {
+    "ca": "Fes clic a la graella o digues-ho a Mangosoft. Esdeveniments, tasques, celebracions i repeticions, amb recordatoris i notes.",
+    "fr": "Cliquez sur la grille ou dites-le à Mangosoft. Événements, tâches, célébrations et répétitions, avec rappels et notes.",
+    "oc": "Clica era grelha o digues-ac a Mangosoft. Eveniments, tasques, celebracions e repeticions, damb recordatoris e nòtes.",
+    "zh": "点击网格或告诉 Mangosoft。事件、任务、庆祝日和重复事项，都可附带提醒和笔记。"
+  },
+  "See your time": {
+    "ca": "Mira el teu temps",
+    "fr": "Voyez votre temps",
+    "oc": "Guarda eth tòn temps",
+    "zh": "看见你的时间"
+  },
+  "Day, week, month, year and agenda views, with week numbers and a go-to-date picker. Every calendar has its own color, and you can show or hide each one.": {
+    "ca": "Vistes de dia, setmana, mes, any i agenda, amb números de setmana i selector de data. Cada calendari té el seu color i el pots mostrar o amagar.",
+    "fr": "Vues jour, semaine, mois, année et agenda, avec numéros de semaine et sélecteur de date. Chaque calendrier a sa couleur et vous pouvez l’afficher ou le masquer.",
+    "oc": "Vistes de dia, setmana, mes, an e agenda, damb numerò de setmana e selector de data. Cada calendari a eth sòn color e eth pòts mostrar o amagar.",
+    "zh": "日、周、月、年和日程视图，带周数和日期跳转。每个日历都有自己的颜色，可单独显示或隐藏。"
+  },
+  "Keep your life together": {
+    "ca": "Tingues la teva vida junta",
+    "fr": "Gardez votre vie réunie",
+    "oc": "Mantén ta vida amassa",
+    "zh": "让生活井然有序"
+  },
+  "A private diary with mood colors, habits and time blocks, all in one calm place.": {
+    "ca": "Un dietari privat amb colors d’ànim, hàbits i blocs de temps, tot en un sol lloc tranquil.",
+    "fr": "Un journal privé avec couleurs d’humeur, habitudes et blocs de temps, le tout au même endroit calme.",
+    "oc": "Un dietari privat damb colors d’anim, abituds e blocs de temps, tot en un sol lòc tranquil.",
+    "zh": "私密日记，含心情颜色、习惯和时间块，全都在一个宁静的地方。"
+  },
+  "Take it anywhere": {
+    "ca": "Porta-ho a tot arreu",
+    "fr": "Emportez-le partout",
+    "oc": "Pòrta-ac pertot",
+    "zh": "随身携带"
+  },
+  "Install it as an app, use it offline and back up or move your data from Settings with ICS and JSON files.": {
+    "ca": "Instal·la-ho com a aplicació, fes-la servir sense connexió i desa o mou les dades des de Configuració amb fitxers ICS i JSON.",
+    "fr": "Installez-le comme application, utilisez-le hors ligne et sauvegardez ou déplacez vos données depuis Paramètres avec des fichiers ICS et JSON.",
+    "oc": "Installa-ac coma aplicacion, usa-ac sense connexion e garda o bòge es tues dades dempús Configuracion damb fichièrs ICS e JSON.",
+    "zh": "可安装为应用并离线使用，还能在设置中用 ICS 和 JSON 文件备份或迁移数据。"
+  },
+  "Birthday of Marta added to the calendar": {
+    "ca": "Aniversari de Marta afegit al calendari",
+    "fr": "Anniversaire de Marta ajouté au calendrier",
+    "oc": "Aniversari de Marta apondut ath calendari",
+    "zh": "已将 Marta 的生日添加到日历"
+  },
+  "Lavender · v8chaufa · Open source": {
+    "ca": "Lavender · v8chaufa · Codi obert",
+    "fr": "Lavender · v8chaufa · Open source",
+    "oc": "Lavender · v8chaufa · Còdi dubèrt",
+    "zh": "Lavender · v8chaufa · 开源"
+  },
+  "Enter to send · Shift+Enter for a new line": {
+    "ca": "Enter per enviar · Maj+Enter per a una línia nova",
+    "fr": "Entrée pour envoyer · Maj+Entrée pour une nouvelle ligne",
+    "oc": "Enter entà enviar · Maj+Enter entà ua linha navèra",
+    "zh": "回车发送 · Shift+回车换行"
+  },
+  "Tasks": {
+    "ca": "Tasques",
+    "fr": "Tâches",
+    "oc": "Tasques",
+    "zh": "任务"
+  },
+  "Celebrations": {
+    "ca": "Celebracions",
+    "fr": "Célébrations",
+    "oc": "Celebracions",
+    "zh": "庆祝"
+  },
+  "Diary": {
+    "ca": "Dietari",
+    "fr": "Journal",
+    "oc": "Dietari",
+    "zh": "日记"
+  },
+  "Newest and most powerful. It remembers months of your calendar, suggests focus blocks, fixes conflicts and listens while you speak.": {
+    "ca": "El més nou i potent. Recorda mesos del teu calendari, suggereix blocs de concentració, arregla conflictes i t’escolta mentre parles.",
+    "fr": "Le plus récent et puissant. Il se souvient de mois de votre calendrier, suggère des blocs de concentration, résout les conflits et vous écoute pendant que vous parlez.",
+    "oc": "Eth mès nau e potent. Se remembre de mesi deth tòn calendari, suggerís blocs de concentracion, arregle conflictes e t’escota entre que parles.",
+    "zh": "最新、最强大。它记得你数月的日程，会建议专注时段、解决冲突，并在你说话时同步聆听。"
+  },
+  "Focus block suggestions": {
+    "ca": "Suggeriments de blocs de concentració",
+    "fr": "Suggestions de blocs de concentration",
+    "oc": "Sugerències de blocs de concentracion",
+    "zh": "专注时段建议"
+  },
+  "You usually focus around this time.": {
+    "ca": "Normalment et concentres cap a aquesta hora.",
+    "fr": "Vous vous concentrez généralement à cette heure.",
+    "oc": "Normauments te concentres tà aguesta ora.",
+    "zh": "你通常在这个时间专注。"
+  },
+  "A quiet gap in your week.": {
+    "ca": "Un forat tranquil a la teva setmana.",
+    "fr": "Un creux tranquille dans votre semaine.",
+    "oc": "Un traucat tranquil ena tua setmana.",
+    "zh": "这周里的一段空闲时间。"
+  },
+  "Dismiss": {
+    "ca": "Descarta",
+    "fr": "Ignorer",
+    "oc": "Descartar",
+    "zh": "忽略"
+  },
+  "Proactive suggestions": {
+    "ca": "Suggeriments proactius",
+    "fr": "Suggestions proactives",
+    "oc": "Sugerències proactives",
+    "zh": "主动建议"
+  },
+  "Better slots:": {
+    "ca": "Millors franges:",
+    "fr": "Meilleurs créneaux :",
+    "oc": "Mèsliu franges:",
+    "zh": "更合适的时段："
+  },
+  "Last time: {0}": {
+    "ca": "Última vegada: {0}",
+    "fr": "Dernière fois : {0}",
+    "oc": "Darrèra vegada: {0}",
+    "zh": "上一次：{0}"
+  },
+  "{0} times in the last year.": {
+    "ca": "{0} vegades l’últim any.",
+    "fr": "{0} fois l’an dernier.",
+    "oc": "{0} vegades er an passat.",
+    "zh": "过去一年共 {0} 次。"
+  },
+  "Nothing like that in your history.": {
+    "ca": "No trobo res semblant al teu historial.",
+    "fr": "Rien de tel dans votre historique.",
+    "oc": "Non trobi arren parièr en tòn istoric.",
+    "zh": "你的历史记录中没有类似的内容。"
+  },
+  "Same time as {0}": {
+    "ca": "Mateixa hora que {0}",
+    "fr": "Même heure que {0}",
+    "oc": "Madeisha ora que {0}",
+    "zh": "与 {0} 同一时间"
+  },
+  "I found no matching event in your history.": {
+    "ca": "No he trobat cap esdeveniment coincident al teu historial.",
+    "fr": "Aucun événement correspondant dans votre historique.",
+    "oc": "Non èi trobat cap eveniment corresponent en tòn istoric.",
+    "zh": "我在你的历史记录中没有找到匹配的事件。"
+  },
+  "Repeated {0} events from last week": {
+    "ca": "He repetit {0} esdeveniments de la setmana passada",
+    "fr": "{0} événements de la semaine dernière répétés",
+    "oc": "Èi repetit {0} eveniments dera setmana passada",
+    "zh": "已重复上周的 {0} 个事件"
+  },
+  "Live grid": {
+    "ca": "Graella en directe",
+    "fr": "Grille en direct",
+    "oc": "Grelha en dirècte",
+    "zh": "实时网格"
+  },
+  "Listening…": {
+    "ca": "Escoltant…",
+    "fr": "J’écoute…",
+    "oc": "Escotant…",
+    "zh": "正在聆听…"
+  },
+  "Stop": {
+    "ca": "Atura",
+    "fr": "Arrêter",
+    "oc": "Aturar",
+    "zh": "停止"
+  },
+  "Undo all": {
+    "ca": "Desfés-ho tot",
+    "fr": "Tout annuler",
+    "oc": "Desfèr tot",
+    "zh": "全部撤销"
+  },
+  "Applied {0} actions while you spoke.": {
+    "ca": "He aplicat {0} accions mentre parlaves.",
+    "fr": "{0} actions appliquées pendant que vous parliez.",
+    "oc": "Èi aplicat {0} accions entre que parlaves.",
+    "zh": "你说话期间已执行 {0} 个操作。"
+  },
+  "Powerful": {
+    "ca": "Potent",
+    "fr": "Puissant",
+    "oc": "Potent",
+    "zh": "强大"
+  },
+  "Newest": {
+    "ca": "El més nou",
+    "fr": "Le plus récent",
+    "oc": "Eth mès nau",
+    "zh": "最新"
+  },
+  "Remembers months of your calendar, suggests focus blocks before you ask, resolves conflicts with three alternatives and listens while you speak.": {
+    "ca": "Recorda mesos del teu calendari, suggereix blocs de concentració abans que ho demanis, resol conflictes amb tres alternatives i t’escolta mentre parles.",
+    "fr": "Se souvient de mois de votre calendrier, suggère des blocs de concentration avant que vous demandiez, résout les conflits avec trois alternatives et vous écoute pendant que vous parlez.",
+    "oc": "Se remembre de mesi deth tòn calendari, suggerís blocs de concentracion abans que ac demandes, resòlv conflictes damb tres alternatives e t’escota entre que parles.",
+    "zh": "记得你数月的日程，不用你开口就建议专注时段，用三个备选方案解决冲突，并在你说话时同步聆听。"
+  },
+  "New in v9chaufa: time-aware": {
+    "ca": "Novetat a v9chaufa: entén el temps",
+    "fr": "Nouveau dans v9chaufa : il comprend le temps",
+    "oc": "Navèth en v9chaufa: entén eth temps",
+    "zh": "v9chaufa 新功能：懂时间"
+  },
+  "Long-term memory vault": {
+    "ca": "Cau de memòria a llarg termini",
+    "fr": "Coffre de mémoire à long terme",
+    "oc": "Cava de memòria a long tèrme",
+    "zh": "长期记忆库"
+  },
+  "Say “move this meeting to the same time we met last month”. chaufa-9 looks back through months of your own history, locally.": {
+    "ca": "Digues «mou aquesta reunió a la mateixa hora que vam fer el mes passat». chaufa-9 repassa mesos del teu propi historial, en local.",
+    "fr": "Dites « déplace cette réunion à la même heure que le mois dernier ». chaufa-9 parcourt des mois de votre propre historique, en local.",
+    "oc": "Digues «muda aguesta reunion ara madeisha ora deth mes passat». chaufa-9 repassa mesi deth tòn pròpri istoric, en local.",
+    "zh": "说“把这个会议改到和上个月开会同一时间”。chaufa-9 会在本地回看你数月的历史记录。"
+  },
+  "Proactive focus blocks": {
+    "ca": "Blocs de concentració proactius",
+    "fr": "Blocs de concentration proactifs",
+    "oc": "Blocs de concentracion proactius",
+    "zh": "主动专注时段"
+  },
+  "It learns when you work best and suggests focus blocks in your empty gaps. It never books anything without your tap.": {
+    "ca": "Aprèn quan treballes millor i suggereix blocs de concentració als teus forats buits. Mai reserva res sense el teu toc.",
+    "fr": "Il apprend quand vous travaillez le mieux et suggère des blocs de concentration dans vos creux. Il ne réserve jamais rien sans votre accord.",
+    "oc": "Apren quan trebalhes melhor e suggerís blocs de concentracion enes tòns vueds. Jamès reserve arren sense eth tòn toc.",
+    "zh": "它会学习你何时效率最高，并在空档中建议专注时段。没有你的点击，它绝不会预约任何内容。"
+  },
+  "Live voice": {
+    "ca": "Veu en directe",
+    "fr": "Voix en direct",
+    "oc": "Votz en dirècte",
+    "zh": "实时语音"
+  },
+  "Speak several instructions in a row. Each one is understood and applied on the live grid while you are still talking.": {
+    "ca": "Digues diverses instruccions seguides. Cadascuna s’entén i s’aplica a la graella en directe mentre encara parles.",
+    "fr": "Dites plusieurs instructions à la suite. Chacune est comprise et appliquée sur la grille en direct pendant que vous parlez encore.",
+    "oc": "Digues quauqui instruccions seguides. Cada ua s’entén e s’aplique ena grelha en dirècte entre que encara parles.",
+    "zh": "连续说出多条指令。你还在说话时，每一条就已被理解并应用到实时网格上。"
+  },
+  "Smart conflict fixes": {
+    "ca": "Solucions intel·ligents de conflictes",
+    "fr": "Résolution intelligente des conflits",
+    "oc": "Solucions intelligentes de conflictes",
+    "zh": "智能解决冲突"
+  },
+  "When two events collide, it offers three better slots based on your own habits.": {
+    "ca": "Quan dos esdeveniments xoquen, t’ofereix tres franges millors segons els teus propis hàbits.",
+    "fr": "Quand deux événements se chevauchent, il propose trois meilleurs créneaux selon vos propres habitudes.",
+    "oc": "Quan dus eveniments se crotzen, t’ofrís tres franges melhors segontes es tues pròpries abituds.",
+    "zh": "两个事件冲突时，它会根据你的习惯给出三个更合适的时段。"
+  },
+  "Lavender · v13finale · Open source": {
+    "ca": "Lavender · v13finale · Codi obert",
+    "fr": "Lavender · v13finale · Open source",
+    "oc": "Lavender · v13finale · Còdi dubèrt",
+    "zh": "Lavender · v13finale · 开源"
+  },
+  "Meet Mangosoft": {
+    "ca": "Coneix Mangosoft",
+    "fr": "Découvrez Mangosoft",
+    "oc": "Coneish Mangosoft",
+    "zh": "认识 Mangosoft"
+  },
+  "Ask your calendar <em class=\"mgm\">anything.</em>": {
+    "ca": "Pregunta-li al teu calendari <em class=\"mgm\">el que vulguis.</em>",
+    "fr": "Demandez à votre calendrier <em class=\"mgm\">ce que vous voulez.</em>",
+    "oc": "Pregunta ath tòn calendari <em class=\"mgm\">çò que vòles.</em>",
+    "zh": "向你的日历<em class=\"mgm\">随便问。</em>"
+  },
+  "Mangosoft is our own natural-language engine. Not AI, no cloud, no tracking: just fast, smart rules that live in your browser and understand English, Catalan, French and Aranese.": {
+    "ca": "Mangosoft és el nostre motor de llenguatge natural. Sense IA, sense núvol, sense seguiment: regles ràpides i intel·ligents que viuen al teu navegador i entenen anglès, català, francès i aranès.",
+    "fr": "Mangosoft est notre moteur de langage naturel. Pas d’IA, pas de cloud, pas de suivi : des règles rapides et intelligentes qui vivent dans votre navigateur et comprennent l’anglais, le catalan, le français et l’aranais.",
+    "oc": "Mangosoft qu’ei eth nòste motor de lengatge naturau. Sense IA, sense nívol, sense seguiment: règles rapides e intelligentes que viuen en eth tòn navegador e entenen anglés, catalan, francés e aranés.",
+    "zh": "Mangosoft 是我们自研的自然语言引擎。不是 AI，没有云端，不追踪：只有运行在浏览器里的快速智能规则，能听懂英语、加泰罗尼亚语、法语和阿兰语。"
+  },
+  "What do I have tomorrow?": {
+    "ca": "Què tinc demà?",
+    "fr": "Qu’ai-je demain ?",
+    "oc": "Qué i a deman?",
+    "zh": "我明天有什么安排？"
+  },
+  "When is Marta's birthday?": {
+    "ca": "Quan és l’aniversari de Marta?",
+    "fr": "Quand est l’anniversaire de Marta ?",
+    "oc": "Quan ei er aniversari de Marta?",
+    "zh": "Marta 的生日是什么时候？"
+  },
+  "When am I free on Friday?": {
+    "ca": "Quan estic lliure divendres?",
+    "fr": "Quand suis-je libre vendredi ?",
+    "oc": "Quan sò liure divendres?",
+    "zh": "我周五什么时候有空？"
+  },
+  "Not AI. Just yours.": {
+    "ca": "No és IA. És teu.",
+    "fr": "Pas d’IA. Juste à vous.",
+    "oc": "Non ei IA. Qu’ei tòn.",
+    "zh": "不是 AI，只属于你。"
+  },
+  "No servers, no model to train, no data leaving your device. It answers in milliseconds.": {
+    "ca": "Cap servidor, cap model per entrenar, cap dada surt del teu dispositiu. Respon en mil·lisegons.",
+    "fr": "Aucun serveur, aucun modèle à entraîner, aucune donnée ne quitte votre appareil. Il répond en millisecondes.",
+    "oc": "Cap servidor, cap modèl entà entrenar, cap dada non sortís deth tòn dispositiu. Respon en milisegondes.",
+    "zh": "没有服务器，无需训练模型，数据不离开你的设备，毫秒级响应。"
+  },
+  "Understands how you talk.": {
+    "ca": "Entén com parles.",
+    "fr": "Comprend comme vous parlez.",
+    "oc": "Entén com parles.",
+    "zh": "听得懂你的说话方式。"
+  },
+  "Dates, times and ranges in four languages: tomorrow at 8, or from Monday to Friday.": {
+    "ca": "Dates, hores i intervals en quatre idiomes: demà a les 8, o de dilluns a divendres.",
+    "fr": "Dates, heures et plages dans quatre langues : demain à 8 h, ou du lundi au vendredi.",
+    "oc": "Dates, ores e intervals en quate lengües: deman a las 8, o de dilhun a divendres.",
+    "zh": "四种语言的日期、时间和范围：明天8点，或周一到周五。"
+  },
+  "The whole calendar, one question away.": {
+    "ca": "Tot el calendari, a una pregunta.",
+    "fr": "Tout le calendrier, à une question.",
+    "oc": "Tot eth calendari, a ua question.",
+    "zh": "整个日历，一问即答。"
+  },
+  "Events, reminders, notes, birthdays, tasks, free slots, moon phases, the time and the day. It can even add events for you.": {
+    "ca": "Esdeveniments, recordatoris, notes, aniversaris, tasques, franges lliures, fases de la lluna, l’hora i el dia. Fins i tot t’afegeix esdeveniments.",
+    "fr": "Événements, rappels, notes, anniversaires, tâches, créneaux libres, phases de la lune, l’heure et le jour. Il peut même ajouter des événements pour vous.",
+    "oc": "Eveniments, recordatoris, nòtes, aniversaris, tasques, franges liures, fases dera lua, l’ora e eth dia. Que t’aponh enquia e tot eveniments.",
+    "zh": "事件、提醒、笔记、生日、任务、空闲时段、月相、时间和日期，它甚至能帮你添加事件。"
+  },
+  "Try Mangosoft": {
+    "ca": "Prova Mangosoft",
+    "fr": "Essayez Mangosoft",
+    "oc": "Pròva Mangosoft",
+    "zh": "试试 Mangosoft"
+  },
+  "Insights": {
+    "ca": "Resum",
+    "fr": "Bilan",
+    "oc": "Resumit",
+    "zh": "概览"
+  },
+  "Countdown": {
+    "ca": "Falten",
+    "fr": "Échéances",
+    "oc": "Manquen",
+    "zh": "倒计时"
+  },
+  "Start": {
+    "ca": "Comença",
+    "fr": "Démarrer",
+    "oc": "Començar",
+    "zh": "开始"
+  },
+  "Pause": {
+    "ca": "Pausa",
+    "fr": "Pause",
+    "oc": "Pausa",
+    "zh": "暂停"
+  },
+  "Reset": {
+    "ca": "Reinicia",
+    "fr": "Réinitialiser",
+    "oc": "Reïnicializar",
+    "zh": "重置"
+  },
+  "Break": {
+    "ca": "Descans",
+    "fr": "Repos",
+    "oc": "Descans",
+    "zh": "休息"
+  },
+  "Calm noise": {
+    "ca": "Soroll suau",
+    "fr": "Bruit apaisant",
+    "oc": "Soroll suau",
+    "zh": "舒缓噪音"
+  },
+  "Focused today": {
+    "ca": "Concentració d’avui",
+    "fr": "Concentration aujourd’hui",
+    "oc": "Concentracion d’uei",
+    "zh": "今日专注"
+  },
+  "Session done! Saved as a focus block.": {
+    "ca": "Sessió acabada! Desada com a bloc de concentració.",
+    "fr": "Session terminée ! Enregistrée comme bloc de concentration.",
+    "oc": "Session acabada! Gardada com a bloc de concentracion.",
+    "zh": "专注完成！已保存为专注时段。"
+  },
+  "Items this week": {
+    "ca": "Elements aquesta setmana",
+    "fr": "Éléments cette semaine",
+    "oc": "Elements aguesta setmana",
+    "zh": "本周事项"
+  },
+  "Tasks done": {
+    "ca": "Tasques fetes",
+    "fr": "Tâches terminées",
+    "oc": "Tasques hètes",
+    "zh": "已完成任务"
+  },
+  "Focus this week": {
+    "ca": "Concentració setmanal",
+    "fr": "Concentration (semaine)",
+    "oc": "Concentracion setmanau",
+    "zh": "本周专注"
+  },
+  "Busiest day": {
+    "ca": "Dia més ple",
+    "fr": "Jour le plus chargé",
+    "oc": "Dia mès plen",
+    "zh": "最忙的一天"
+  },
+  "Events per weekday": {
+    "ca": "Elements per dia de la setmana",
+    "fr": "Éléments par jour de la semaine",
+    "oc": "Elements per dia",
+    "zh": "每周各日事件数"
+  },
+  "Last 12 weeks": {
+    "ca": "Últimes 12 setmanes",
+    "fr": "12 dernières semaines",
+    "oc": "Darrères 12 setmanes",
+    "zh": "最近 12 周"
+  },
+  "Nothing to count down to yet. Add a celebration or a task.": {
+    "ca": "Encara no hi ha res per comptar. Afegeix una celebració o una tasca.",
+    "fr": "Rien à compter pour l’instant. Ajoutez une célébration ou une tâche.",
+    "oc": "Enquèra pas res a comptar. Apondi ua celebracion o ua tasca.",
+    "zh": "还没有可倒数的内容。添加一个庆祝或任务吧。"
+  },
+  "today": {
+    "ca": "avui",
+    "fr": "aujourd’hui",
+    "oc": "uei",
+    "zh": "今天"
+  },
+  "day": {
+    "ca": "dia",
+    "fr": "jour",
+    "oc": "dia",
+    "zh": "天"
+  },
+  "days": {
+    "ca": "dies",
+    "fr": "jours",
+    "oc": "dies",
+    "zh": "天"
+  },
+  "Undone": {
+    "ca": "Desfet",
+    "fr": "Annulé",
+    "oc": "Desfèt",
+    "zh": "已撤销"
+  },
+  "Redone": {
+    "ca": "Refet",
+    "fr": "Rétabli",
+    "oc": "Refèt",
+    "zh": "已重做"
+  },
+  "Star": {
+    "ca": "Destaca",
+    "fr": "Favori",
+    "oc": "Destacar",
+    "zh": "星标"
+  },
+  "Unstar": {
+    "ca": "Treu destacat",
+    "fr": "Retirer le favori",
+    "oc": "Trair destacat",
+    "zh": "取消星标"
+  },
+  "Deleted": {
+    "ca": "Eliminat",
+    "fr": "Supprimé",
+    "oc": "Eliminat",
+    "zh": "已删除"
+  },
+  "{0} items today": {
+    "ca": "{0} elements avui",
+    "fr": "{0} éléments aujourd’hui",
+    "oc": "{0} elements uei",
+    "zh": "今天有 {0} 项"
+  },
+  "Next: {0} at {1}": {
+    "ca": "Següent: {0} a les {1}",
+    "fr": "Ensuite : {0} à {1}",
+    "oc": "Seguent: {0} a las {1}",
+    "zh": "下一个：{0}，{1}"
+  },
+  "All clear today": {
+    "ca": "Avui tot fet",
+    "fr": "Rien de prévu aujourd’hui",
+    "oc": "Uei tot hèt",
+    "zh": "今天没有安排"
+  },
+  "Redo": {
+    "ca": "",
+    "fr": "",
+    "oc": "",
+    "zh": "重做"
+  },
+  "Themes": {
+    "ca": "",
+    "fr": "",
+    "oc": "",
+    "zh": "主题"
+  },
+  "{0} min": {
+    "ca": "",
+    "fr": "",
+    "oc": "",
+    "zh": "{0} 分钟"
+  },
+  "Open": {
+    "ca": "",
+    "fr": "",
+    "oc": "",
+    "zh": "打开"
+  },
+  "12h / 24h": {
+    "ca": "",
+    "fr": "",
+    "oc": "",
+    "zh": "12 / 24 小时制"
+  },
+  "How it works": {
+    "ca": "",
+    "fr": "",
+    "oc": "",
+    "zh": "工作原理"
+  },
+  "Why people switch": {
+    "ca": "",
+    "fr": "",
+    "oc": "",
+    "zh": "为什么人们选择转用"
+  }
+}
