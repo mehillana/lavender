@@ -1,6 +1,12 @@
 import { useEffect } from 'react';
 import { mountLavender } from './runtime/mountLavender';
 
+// Perfil de l'autor: mehillana.cat quan s'hi accedeix des del domini nou, si no GitHub Pages
+const PERFIL_URL =
+  typeof window !== 'undefined' && window.location.hostname.endsWith('mehillana.cat')
+    ? 'https://mehillana.cat/'
+    : 'https://mehillana.github.io/mehillana/';
+
 const Chevron = () => (
   <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <path d="M2.5 4.5 6 8l3.5-3.5" />
@@ -28,7 +34,7 @@ export default function App() {
             <div className="lg" data-open>
               lavender<span className="lxp">.</span>
             </div>
-            <a className="by-pill" href="https://mehillana.cat/" target="_blank" rel="noopener noreferrer">
+            <a className="by-pill" href={PERFIL_URL} target="_blank" rel="noopener noreferrer">
               by /mehillana
             </a>
             <div className="dd-wrap" id="land-menu-dd">
@@ -47,7 +53,7 @@ export default function App() {
                   <span>Questions, answered</span>
                 </a>
                 <div className="dd-sep" />
-                <a className="dd-item" href="https://mehillana.cat/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
+                <a className="dd-item" href={PERFIL_URL} target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
                   <span>mehillana.cat</span>
                 </a>
               </div>
@@ -365,7 +371,7 @@ export default function App() {
 
           <footer className="lxft">
             <span>Lavender · Open source</span> ·{' '}
-            <a href="https://mehillana.cat/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
+            <a href={PERFIL_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
               by /mehillana
             </a>
           </footer>
