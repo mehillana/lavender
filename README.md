@@ -2,20 +2,20 @@
 
 # lavender.
 
-### the calendar that **listens**. and also, apparently, has feelings about your Tuesday.
+### the private calendar that listens, plans, remembers, and occasionally judges your schedule (lovingly).
 
-![Version](https://img.shields.io/badge/version-v13finale-ff6f9c?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v19%20Yakisoba-ff6f9c?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-GPLv3-e57ba8?style=for-the-badge)
 ![Price](https://img.shields.io/badge/price-%240%20forever-3fb3a6?style=for-the-badge)
-![Tracking](https://img.shields.io/badge/tracking-literally%20none-f2a05a?style=for-the-badge)
-![Accounts](https://img.shields.io/badge/accounts-not%20needed-6b9bf2?style=for-the-badge)
+![Tracking](https://img.shields.io/badge/tracking-none%20%F0%9F%AB%A1-f2a05a?style=for-the-badge)
+![Accounts](https://img.shields.io/badge/accounts-nope-6b9bf2?style=for-the-badge)
 
 ![Made in](https://img.shields.io/badge/made%20in-Sant%20Cugat%20del%20Vall%C3%A8s-6dbb72?style=flat-square)
 ![Runs in](https://img.shields.io/badge/runs%20in-your%20browser-8b6bf0?style=flat-square)
 ![Servers](https://img.shields.io/badge/servers-0-e57ba8?style=flat-square)
 ![Ads](https://img.shields.io/badge/ads-0-3fb3a6?style=flat-square)
-![PWA](https://img.shields.io/badge/PWA-installable-f2a05a?style=flat-square)
-![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20CA%20%C2%B7%20FR%20%C2%B7%20OC%20%C2%B7%20%E4%B8%AD%E6%96%87-6b9bf2?style=flat-square)
+![PWA](https://img.shields.io/badge/PWA-offline-friendly-f2a05a?style=flat-square)
+![Languages](https://img.shields.io/badge/languages-7-6b9bf2?style=flat-square)
 ![Vibes](https://img.shields.io/badge/vibes-immaculate-6dbb72?style=flat-square)
 
 **Open source. Free forever. Yours.**
@@ -24,34 +24,41 @@
 
 ---
 
-## 🍜 TL;DR (too long; wanted noodles)
+## 🍜 TL;DR: noodles, but for your time
 
-Lavender is a **private, open-source calendar that lives in your browser**. No account. No cloud. No ads. No tracking. No "we value your privacy" popup that values nothing.
+Lavender is a **private, local-first calendar and daily planning workspace** that lives in your browser.
 
-You type *"Dinner with Marta Friday 8pm"*. It becomes a real event. You didn't click a single tiny box. Your thumb thanks you.
+No account. No cloud. No ads. No tracking. No popup asking for your consent to do the one thing you expressly did not consent to.
 
-> Your calendar stays **on your device**. Lavender literally has nowhere to send it. We checked. There is no "where".
+Type:
+
+```text
+Dinner with Marta Friday 8pm
+```
+
+Lavender makes it an event. It does not ask you to fill six tiny boxes like you're applying for a loan.
+
+Your calendar, diary, habits and focus blocks stay in your browser. Lavender has nowhere to send them. It has, in fact, no server, so please stop offering it one.
 
 ---
 
-## 📚 Table of contents (a.k.a. the map of this beautiful chaos)
+## 📚 Table of contents
 
 - [🚀 Quick start](#-quick-start)
 - [✨ What can it do?](#-what-can-it-do)
-- [🥭 Mangosoft, the bar](#-mangosoft-the-bar)
-- [🍜 The engine](#-the-engine)
-- [📅 Views, calendars and types](#-views-calendars-and-types)
-- [🧘 Focus, Insights, Countdown](#-focus-insights-countdown)
+- [🥭 Mangosoft](#-mangosoft)
+- [🍜 yakisoba-1](#-yakisoba-1)
+- [📅 Calendar views and planning](#-calendar-views-and-planning)
+- [🌍 World Days, seasons and moon phases](#-world-days-seasons-and-moon-phases)
 - [📔 Diary, mood and habits](#-diary-mood-and-habits)
+- [⏱️ Focus, Insights and Countdown](#️-focus-insights-and-countdown)
 - [🎮 Quests](#-quests)
-- [🎨 Themes](#-themes)
-- [🌍 Languages](#-languages)
+- [🎨 Themes and typography](#-themes-and-typography)
+- [🌐 Languages](#-languages)
 - [⌨️ Keyboard shortcuts](#️-keyboard-shortcuts)
-- [📦 Import, export and moving house](#-import-export-and-moving-house)
-- [🔒 Privacy (the boring part we love)](#-privacy-the-boring-part-we-love)
+- [📦 Import and export](#-import-and-export)
+- [🔒 Privacy](#-privacy)
 - [🆚 Lavender vs. the big ones](#-lavender-vs-the-big-ones)
-- [🏁 The final version](#-the-final-version)
-- [📜 Changelog highlights](#-changelog-highlights)
 - [🤝 Contributing](#-contributing)
 - [⚖️ License and legal](#️-license-and-legal)
 - [💜 Credits](#-credits)
@@ -60,141 +67,260 @@ You type *"Dinner with Marta Friday 8pm"*. It becomes a real event. You didn't c
 
 ## 🚀 Quick start
 
-No installer. No `npm install` that downloads half the internet. No Docker whale.
+Zero installers. Zero cloud setup. Zero Docker whales pretending a YAML file is a personality.
 
-1. **Open `index.html`** in any modern browser. That's it. That's the whole setup.
-2. Type something in the **Smart bar** at the bottom: `Dentist tomorrow at 10:30`.
-3. Watch it appear. Feel smug.
-4. *(Optional)* Install it as an app from your browser's menu and use it offline.
+1. Open `index.html` in a modern browser.
+2. Use the **Smart bar**: `Dentist tomorrow at 10:30`.
+3. Watch it become a real event.
+4. Optional: install Lavender as a PWA and use it offline.
+
+For the full ceremony:
 
 ```text
-you      >  Move dinner with Marta to Friday at 9pm, add her birthday
-            to the calendar and log mood happy.
-lavender >  ✓ Moved Dinner with Marta · Fri 21:00
-            ✓ Birthday of Marta added to the calendar
-            ✓ Diary updated · mood: happy
-you      >  (leans back in chair like a movie villain)
+you      > Move dinner with Marta to Friday at 9pm, add her birthday,
+           log mood happy, and find a focus block on Thursday.
+
+lavender > ✓ Dinner moved to Friday 21:00
+           ✓ Marta's birthday added
+           ✓ Diary mood set to happy
+           ✓ Three focus slots suggested
+
+you      > (leans back in chair like a movie villain)
 ```
 
-Want to host it yourself? It's a static site. Drop the files on any static host, a USB stick, or your cousin's server. It will not complain.
+You can also host it as a static site. GitHub Pages, Netlify, a USB stick, or the server in your cousin's garage: Lavender is not picky. It is a static app.
 
 ---
 
 ## ✨ What can it do?
 
-| 🧩 Thing | 🎉 What you get |
+| Thing | What you get |
 |---|---|
-| **Smart bar** | Plain-language events. Dates, times, ranges, people and types are read for you. |
-| **Four kinds of time** | Events, celebrations, multi-day tasks and "other" (ideas, notes, reminders that don't fit a box). |
-| **Notes inside events** | Every event is a little document: headings, text, checklists and reminders. |
-| **A calendar per person** | Partner, team, kids, future you. Each one gets a colour. Show, hide, overlay. |
-| **Custom colour per event** | *(new in v10)* Because that one meeting deserves to be angry red. |
-| **Starred filter** | *(new in v10)* One tap to see only what matters. |
-| **12/24-hour time** | *(new in v10)* Pick your clock. Fight your friends about it. |
-| **Add to Google Calendar** | *(new in v10)* A link inside every event, for when you need to mingle with the big kids. |
-| **Reminders & repeats** | Daily, weekly, monthly, yearly. Reminders from "at start" to "1 hour before". |
-| **Seasons, holidays, moon** | Equinoxes, solstices, Easter, festive days and moon phases glow quietly. Toggle them any time. |
-| **Undo / redo** | Buttons, `Ctrl+Z`, `Ctrl+Y`. Mistakes are now just suggestions. |
-| **Right-click menu** | Star, duplicate, move to tomorrow, mark done, delete. |
-| **Search** | Finds events fast, and notes too. |
-| **Install as app** | PWA-friendly, works offline. |
+| **Natural-language scheduling** | Dates, times, ranges, people and event types understood from everyday sentences. |
+| **Four kinds of time** | Events, celebrations, tasks and "other" for ideas and reminders that refuse categorization. |
+| **Notes inside events** | Text, headings and checklists attached to the event instead of trapped in a separate app. |
+| **Multiple calendars** | One per person or context, with individual colours and on/off visibility. |
+| **Custom event colours** | Every meeting deserves an emotional support gradient. |
+| **Starred items** | Hide the noise and leave only the things that matter. |
+| **12/24-hour time** | Pick your clock and stop arguing on behalf of 17th-century conventions. |
+| **Reminders and repeats** | Daily, weekly, monthly or yearly, with reminders from the start through to hours before. |
+| **Undo and redo** | `Ctrl+Z` and `Ctrl+Y`. Your mistakes are now reversible plot twists. |
+| **Right-click actions** | Star, duplicate, move to tomorrow, mark done or delete. |
+| **Search** | Finds events and notes quickly. |
+| **Google Calendar hand-off** | Add an event through a direct Google Calendar link. |
+| **ICS and JSON** | Import/export calendars and make a full backup. |
+| **PWA** | Installable and usable without a network. |
 
 ---
 
-## 🥭 Mangosoft, the bar
+## 🥭 Mangosoft
 
-**Mangosoft** is the bar inside Lavender. You don't chat with it, you **choose**: every field is a selector, a live preview tells you what will happen, and the change lands on your calendar in front of you. Like a very polite magic trick.
+Mangosoft is not a chat full of ellipses while a datacentre goes `vroom`.
 
-- 🎛️ **A bar of selectors** *(new in v12)*. Three modes:
-  - **Create:** type, name, day (today, tomorrow, next Monday or any date), how many days, time and length, repeat, person and colour. A live preview shows the result and warns about overlaps.
-  - **Change:** filter by type, when (today, this week, next week, past, a date) and name, see the matching items live, then set type, move days, duplicate, set person, colour, time or length, star, mark done or delete, all at once.
-  - **Ask:** summaries of your day or week, free slots, conflicts and birthdays.
-- ★ **Saved bars:** save any bar as a preset and run it again with one tap.
-- ⌨️ **Ctrl+K** opens the bar from anywhere.
-- 🗣️ **Natural language, not cloud AI.** It runs locally in your browser. Fast, smart rules. No servers, no model to train, no data leaving your device. Answers in milliseconds.
-- 🌐 **Understands** English, Catalan, French and Aranese (and Chinese and Spanish commands are on the roadmap).
-- 💬 **Ask it anything about your calendar:** *"What do I have tomorrow?"*, *"When is Marta's birthday?"*, *"When am I free on Friday?"*
-- 🧠 **Memory:** *"Move this meeting to the same time we met last month."* It looks back through months of your own history. Locally.
-- 🎯 **Focus block suggestions:** it learns when you work best and offers focus blocks in your empty gaps. It **never** books anything without your tap.
-- 💥 **Conflicts:** when two events collide it offers three better slots.
-- ↩️ **Undo everything** in one tap.
+It is a **bar of selectors**: choose the action, preview exactly what will happen, then apply it live.
 
-### How Mangosoft thinks (3 steps, no drama)
+### Create
 
-| Step | What happens |
-|---|---|
-| **1. Understand** | Splits your message into actions and reads the structure of your local data. |
-| **2. Plan** | Builds a step-by-step plan using safe tools. It never edits your data directly. |
-| **3. Apply live** | Each step appears on your calendar as it happens, undo one tap away. |
+- Event, celebration, task or other.
+- Today, tomorrow, next Monday or a chosen date.
+- One day or a multi-day plan.
+- Start time and duration.
+- Repeat rules.
+- Person/calendar.
+- Colour.
+- Live overlap warnings.
+
+### Change
+
+Filter by type, date range or name, inspect the matching items, and then:
+
+- move them,
+- change their type,
+- duplicate them,
+- assign a person,
+- recolour them,
+- change time or duration,
+- star them,
+- mark them done,
+- or delete them.
+
+Bulk changes finally work the way bulk changes should: together, on purpose, and with Undo nearby.
+
+### Ask
+
+- Summaries for today or the week.
+- Free slots.
+- Conflict checks.
+- Three alternative slots for collisions.
+- Birthday and calendar lookups.
+- Natural-language changes.
+- Long-term memory across your own local history.
+- Focus-block suggestions for gaps in your schedule.
+
+Saved bars turn a useful setup into a reusable preset. `Ctrl+K` opens Mangosoft from anywhere in the app.
 
 ---
 
-## 🍜 The engine
+## 🍜 yakisoba-1
 
-Mangosoft runs on a single engine: **yakisoba-1**. No model picker, no tiers. It powers the bar (create, change, ask), bulk changes, daily and weekly summaries, conflict checks with three alternatives, focus block suggestions and long-term memory over your own history. All local, all in your browser.
+The current engine is **yakisoba-1**: one local engine behind create, change, ask, bulk operations, summaries, conflict resolution, focus suggestions and local history.
 
-> 🍜 **Naming lore:** versions up to **v10** used the **chaufa** codename, **v11** and **v12** used **yakisoba**, and **v13 is the finale**. The noodles were inevitable.
+It runs in the browser. It does not phone a model, unless you count the 100% fictional model in which a calendar engine can be worried about.
+
+It also understands:
+
+- English
+- Catalan
+- French
+- Aranese
+- Chinese
+- Portuguese
+- Japanese
+
+Noodle naming lore: **chaufa** took us through the early eras; **yakisoba** is the current universe, and v19 is the one currently sitting on the calendar and looking suspiciously organised.
 
 ---
 
-## 📅 Views, calendars and types
+## 📅 Calendar views and planning
 
-- **Views:** Day · Week · Month · Year · Agenda (next 60 days), with week numbers and a go-to-date picker.
-- **Today strip** so you never wonder what day it is. (We all do. Sometimes.)
-- **Types:** Event, Celebration, Task, Other. Auto-detected, or pick one yourself.
-- **Calendars:** one per person, each with a colour, each toggleable. The legend explains it all.
-- **Multi-day tasks** with a checkbox and a finish line: *"Launch plan Monday to Friday"*.
+- Day, Week, Month, Year and Agenda views.
+- Next 60 days in Agenda.
+- Week numbers.
+- A go-to-date picker.
+- Today strip.
+- Week grid with calm navigation.
+- Multi-day tasks with a definite finish line.
+- Per-person calendars, each with its own colour.
+- Starred, event, celebration, task and other filters.
+- Holidays and seasons.
+- Print/PDF support.
+
+Example: "Launch plan Monday to Friday" becomes a five-day task instead of a Monday promise that mysteriously haunts every subsequent week.
 
 ---
 
-## 🧘 Focus, Insights, Countdown
+## 🌍 World Days, seasons and moon phases
 
-- ⏱️ **Focus** — a pomodoro timer with breaks and calm noise. Finished sessions are saved as focus blocks on your calendar.
-- 📊 **Insights** — weekly stats, events per weekday and a 12-week heatmap. Charts, but make them cosy.
-- ⏳ **Countdown** — days left until celebrations, tasks and starred items. Suspense, but useful.
+Lavender includes:
+
+- International World Days.
+- Equinoxes and solstices.
+- Easter and festive dates.
+- Moon phases.
+- A live **This month in Lavender** section with observances and monthly ideas.
+
+Everything can be toggled in Settings, so you can show the universe when useful and hide it when Mercury is already enough.
 
 ---
 
 ## 📔 Diary, mood and habits
 
-Lavender keeps a private diary: pick a mood, write freely, add photos, track sleep, water and energy. The weekly review and mood chart build themselves as you write.
+Lavender keeps a private diary with:
 
-- **Habits** open your day at a glance: events, mood, water, habits and quick time blocks.
-- Tick a habit three days in a row and feel like a functional adult.
-- *(The standalone Diary tab was retired in v9, but your diary data is kept.)*
+- Date-by-date entries.
+- Mood colours.
+- Free text.
+- Sleep, water and energy tracking.
+- Searchable diary history.
+- Weekly and monthly summaries.
+- Habit checklists.
+- Quick time blocks.
+- Mood trends and heatmaps.
+
+Habits open your day at a glance: events, mood, water, habits and quick blocks. Tick one consistently and briefly become the sort of person who owns a drawer with labels.
+
+Diary entries and habit state stay on the same device and in the same local backup.
+
+---
+
+## ⏱️ Focus, Insights and Countdown
+
+### Focus
+
+- Pomodoro timer.
+- Breaks.
+- Calm background noise.
+- Finished sessions saved as focus blocks on the calendar.
+
+### Insights
+
+- Weekly totals.
+- Events per weekday.
+- 12-week heatmap.
+- A calendar-shaped way to learn that Thursday has developed opinions.
+
+### Countdown
+
+- Days left for celebrations, tasks and starred items.
+- Useful suspense, but in tasteful PDF-compatible packaging.
 
 ---
 
 ## 🎮 Quests
 
-Eight tiny missions teach you every feature and grow your level from **Seedling → Sprout → Bud → Bloom → Full bloom** 🌸. Planning, finally, with momentum and a little XP.
+Lavender has two kinds of quests:
+
+- **Milestone quests** teach the app and grow your level:
+  Seedling → Sprout → Bud → Bloom → Full bloom.
+- **Monthly quests** and monthly suggestions adapt to the current month and can add ideas to the calendar in one click.
+
+Planning becomes slightly more satisfying when it occasionally gives you XP. Lavender does not ask you to defeat the final boss of taxes.
 
 ---
 
-## 🎨 Themes
+## 🎨 Themes and typography
 
-Five soft classics and more: **Lavender, Dawn, Ocean, Mist, Night**, plus seasonal sets (**Maple, Harvest, Embers, Frost, Pine, Rain**) and special ones (**Sakura, Meadow, Citrus, Lagoon, Dusk, Snowfall**). Or build your own **Custom theme**. **Yakisoba** is the new default: a refined dark theme in ink violet with a peach and pink glow. **Ginger** is its light sibling.
+Available themes include:
 
-### 🔤 Typography *(new in v11)*
+- Lavender
+- Dawn
+- Ocean
+- Mist
+- Night
+- Maple
+- Harvest
+- Embers
+- Frost
+- Pine
+- Rain
+- Sakura
+- Meadow
+- Citrus
+- Lagoon
+- Dusk
+- Snowfall
+- Yakisoba
+- Ginger
+- Custom
 
-Pick your typeface in Settings:
+**Yakisoba** is the refined dark theme: ink violet, peach and pink glow. **Ginger** is the light companion for people who prefer their calendar not to resemble a goth's filing cabinet.
+
+Typography:
 
 | Name | Font |
 |---|---|
-| **Lavender Simple Google** | Google Sans (the classic) |
-| **Lavender Github Cubed** | Mona Sans, loaded from Google Fonts |
+| Lavender Simple Google | Google Sans |
+| Lavender Github Cubed | Mona Sans |
+
+You can also build a custom theme from two colours and a dark/light setting.
 
 ---
 
-## 🌍 Languages
+## 🌐 Languages
 
-| | Language |
-|---|---|
-| 🇬🇧 | English |
-| 🏴 | Català |
-| 🇫🇷 | Français |
-| 🏔️ | Aranés (Occitan) |
-| 🇨🇳 | 中文 (fully translated interface and landing page in v10) |
+Lavender currently includes interface translations for:
+
+| Language |
+|---|
+| English |
+| Català |
+| Français |
+| Aranés |
+| 中文 |
+| Português |
+| 日本語 |
+
+That is seven languages and precisely no excuse for the calendar to remain mysterious.
 
 ---
 
@@ -202,34 +328,44 @@ Pick your typeface in Settings:
 
 | Key | Does |
 |---|---|
-| `D` `W` `M` `Y` | Day, Week, Month, Year |
+| `D` | Day view |
+| `W` | Week view |
+| `M` | Month view |
+| `Y` | Year view |
 | `T` | Go to today |
 | `C` | Create |
-| `Ctrl+Z` / `Ctrl+Y` | Undo / redo |
-| `Ctrl+K` | Open the Mangosoft bar |
+| `Ctrl+Z` | Undo |
+| `Ctrl+Y` | Redo |
+| `Ctrl+K` | Open Mangosoft |
 
 ---
 
-## 📦 Import, export and moving house
+## 📦 Import and export
 
-- 📅 **`.ics`** — import and export. Works with Apple Calendar, Google Calendar and friends.
-- 💾 **`.json`** — full backup and restore.
-- 📝 **`.txt`** — export your diary.
-- 🔗 **Add to Google Calendar** link inside every event.
+- `.ics` import and export for Google Calendar, Apple Calendar and other calendar applications.
+- `.json` full backup and restore.
+- `.txt` diary export.
+- `.ics` direct import.
+- Full data backup from Settings.
+- Print/PDF support.
+- Google Calendar event links.
 
-> Your data lives in your browser's storage. **Download a backup now and then.** Browsers can be dramatic about clearing things.
+Browsers can be dramatic about clearing storage. Download a JSON backup now and then, especially before deleting browser data, changing devices or issuing a formal apology to 2019.
 
 ---
 
-## 🔒 Privacy (the boring part we love)
+## 🔒 Privacy
 
-- ✅ No account
-- ✅ No servers receiving your data
-- ✅ No analytics, no trackers, no ads
-- ✅ Mangosoft is **not** a cloud AI. It's local rules in your browser.
-- ✅ Everything is open source, so you can audit it yourself
+- ✅ No account.
+- ✅ No central server receiving your calendar.
+- ✅ No analytics or trackers.
+- ✅ No ads.
+- ✅ No cloud AI.
+- ✅ All calendar, diary and habit data stays in browser storage.
+- ✅ Full `.json` backups controlled by you.
+- ✅ Open source and auditable.
 
-The only external requests the app makes are loading the fonts (Google Sans and Mona Sans) from Google Fonts. If that bugs you, self-host the font. Free software, free choices.
+The app loads fonts from Google Fonts. If you prefer a fully offline/fully self-hosted typography situation, replace or self-host the fonts. Lavender itself does not need an account or a server.
 
 ---
 
@@ -237,59 +373,50 @@ The only external requests the app makes are loading the fonts (Google Sans and 
 
 | | Lavender | Google Calendar | Apple Calendar |
 |---|:---:|:---:|:---:|
-| Talk to it in plain language | ✅ | ➖ | ➖ |
+| Plain-language scheduling | ✅ | ➖ | ➖ |
 | Works with no account | ✅ | ❌ | ❌ |
 | Your data stays on your device | ✅ | ❌ | ➖ |
 | Notes and checklists inside events | ✅ | ➖ | ➖ |
-| Focus timer, diary and habits | ✅ | ❌ | ❌ |
-| Import / export `.ics` | ✅ | ✅ | ✅ |
+| Diary, habits and focus timer | ✅ | ❌ | ❌ |
+| Local bulk changes | ✅ | ➖ | ➖ |
+| `.ics` import/export | ✅ | ✅ | ✅ |
 | Free forever, no ads | ✅ | ➖ | ➖ |
 
-*(Honest note: those two are great at team sharing and cross-device sync. Lavender is going its own way. See the roadmap.)*
+Google and Apple are excellent for team sharing and ecosystem sync. Lavender is deliberately a private, browser-local alternative: less orbiting datacentres, more calendar on your own machine.
 
 ---
 
-## 🏁 The final version
+## 🔄 Current version
 
-**v13finale is the last version of Lavender.** No more features, no more updates: it stays exactly as it is, free, local and yours. Read the full story in [`finale.md`](finale.md).
+**Lavender v19 Yakisoba** is the current release represented by this repository.
 
----
-
-## 📜 Changelog highlights
-
-| Version | Headline |
-|---|---|
-| **v13finale** | The final version. One engine (yakisoba-1), the final Yakisoba design, and the end of updates. |
-| **v12yakisoba · Més Dinàmic** | New universe: refined Yakisoba theme, Mangosoft as a bar of selectors with bulk changes, saved bars and Ctrl+K. |
-| **v11yakisoba** | New universe: Yakisoba and Ginger themes, fresh motion, two typefaces (Simple Google / Github Cubed), yakisoba-1 with daily and weekly summaries. |
-| **v10chaufa** | Event colours, starred filter, 12/24h, Google Calendar link, complete Chinese, animated landing. |
-| **v9chaufa** | Focus, Insights and Countdown tabs. Undo/redo. New Mangosoft screen. Chinese added. |
-
-Full details live in [`CHANGELOG.md`](CHANGELOG.md).
+It brings the current Yakisoba presentation together with the Mangosoft selector bar, yakisoba-1, World Days, monthly quests, seven languages, diary and habits, focus tools, PWA support and local `.ics` / `.json` workflows.
 
 ---
 
 ## 🤝 Contributing
 
-Lavender is finished: v13finale is the last version, so no new features are planned. You are very welcome to fork it under the GPLv3 and take it somewhere new (please pick your own name).
+Lavender welcomes forks and careful improvements.
 
-- Keep the **privacy-first** spirit: no trackers, no accounts, no servers.
-- Contributions are licensed under **GPLv3**, like the rest of the project.
-- Be kind. It's a calendar, not a battlefield.
+- Keep the **privacy-first** spirit: no trackers, no accounts, no surprise servers.
+- Keep new features genuinely local unless a contribution is explicitly designed otherwise.
+- Preserve the GPLv3 license.
+- If you fork the project, please pick your own name. Lavender, Mangosoft, Mango One and the chaufa/yakisoba engine names belong to the original project.
+- Be kind. It is a calendar, not a competitive sport.
 
 ---
 
 ## ⚖️ License and legal
 
-Lavender is licensed under the **GNU General Public License v3.0**, with the additional terms and attributions in [`LEGAL.md`](LEGAL.md).
+Lavender is licensed under the **GNU General Public License v3.0**.
 
-The names **Lavender**, **Mangosoft**, **Mango One** and the **chaufa / yakisoba** engine naming belong to the original project. Forks are welcome under the GPLv3, but please pick your own name. Google Calendar and Apple Calendar are trademarks of their respective owners, mentioned here only for comparison.
+Google Calendar and Apple Calendar are trademarks of their respective owners. Lavender mentions them only for interoperability and comparison.
 
 ---
 
 ## 💜 Credits
 
-Envisioned, designed and developed with a lot of joy by **Etienne González Zárate (eichi)** in **Sant Cugat del Vallès, Catalonia** 🇪🇸, since September 2026.
+Envisioned, designed and developed with unreasonable amounts of joy by **Etienne González Zárate (eichi)** in **Sant Cugat del Vallès, Catalonia** 🇪🇸.
 
 <div align="center">
 
