@@ -28,7 +28,7 @@ export default function App() {
             <div className="lg" data-open>
               lavender<span className="lxp">.</span>
             </div>
-            <a className="by-pill" href="https://mehillana.github.io/mehillana/" target="_blank" rel="noopener noreferrer">
+            <a className="by-pill" href="https://mehillana.cat/" target="_blank" rel="noopener noreferrer">
               by /mehillana
             </a>
             <div className="dd-wrap" id="land-menu-dd">
@@ -47,8 +47,8 @@ export default function App() {
                   <span>Questions, answered</span>
                 </a>
                 <div className="dd-sep" />
-                <a className="dd-item" href="https://mehillana.github.io/mehillana/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
-                  <span>mehillana.github.io/mehillana</span>
+                <a className="dd-item" href="https://mehillana.cat/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
+                  <span>mehillana.cat</span>
                 </a>
               </div>
             </div>
@@ -365,7 +365,7 @@ export default function App() {
 
           <footer className="lxft">
             <span>Lavender · Open source</span> ·{' '}
-            <a href="https://mehillana.github.io/mehillana/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
+            <a href="https://mehillana.cat/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
               by /mehillana
             </a>
           </footer>
