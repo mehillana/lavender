@@ -1,8 +1,0 @@
-{
-  "name": "Lavender",
-  "description": "A private, local-first calendar and daily planning workspace with natural-language scheduling, block notes, diary, habits, focus timer, and insights.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}

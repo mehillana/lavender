@@ -88,7 +88,7 @@ lavender > ✓ Dinner moved to Friday 21:00
 you      > (leans back in chair like a movie villain)
 ```
 
-You can also host it as a static site. GitHub Pages, Netlify, a USB stick, or the server in your cousin's garage: Lavender is not picky. It is a static app.
+You can also host it as a static site. Any web server, a Raspberry Pi, a USB stick, or the server in your cousin's garage: Lavender is not picky. It is a static app.
 
 ---
 

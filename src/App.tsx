@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { mountLavender } from './runtime/mountLavender';
 
-// Perfil de l'autor: mehillana.cat quan s'hi accedeix des del domini nou, si no GitHub Pages
+// Perfil de l'autor: mehillana.cat des del domini propi; des de l'adreça antiga, el perfil antic
 const PERFIL_URL =
   typeof window !== 'undefined' && window.location.hostname.endsWith('mehillana.cat')
     ? 'https://mehillana.cat/'
