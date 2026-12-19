@@ -105,6 +105,8 @@ button { cursor: pointer; border: 0; background: none; }
 .mu { color: var(--mu); }
 .sm { font-size: 12.5px; }
 .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 21px; letter-spacing: -.045em; cursor: pointer; }
+.logo-icon { width: 28px; height: 28px; border-radius: 8px; flex: none; }
+.lxn .lg .logo-icon { margin-right: 8px; }
 .lxp { background: var(--lg, var(--g)); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 800; display: inline-block; animation: ykDot 3.6s ease-in-out infinite; }
 @keyframes ykDot { 0%,100%{transform:none} 45%{transform:translateY(-4px) scale(1.25)} }
 

@@ -32,6 +32,7 @@ export default function App() {
 
           <nav className="lxn">
             <div className="lg" data-open>
+              <img className="logo-icon" src="./icon.svg" alt="" width="28" height="28" />
               lavender<span className="lxp">.</span>
             </div>
             <a className="by-pill" href={PERFIL_URL} target="_blank" rel="noopener noreferrer">
@@ -381,7 +382,8 @@ export default function App() {
       <div id="app" data-tab="cal">
         <div className="top glass">
           <div className="logo" data-home title="Home">
-            lavender<span className="lxp">.</span>
+            <img className="logo-icon" src="./icon.svg" alt="" width="28" height="28" />
+              lavender<span className="lxp">.</span>
           </div>
 
           <div className="sg" id="tabs">
