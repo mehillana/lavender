@@ -560,3 +560,10 @@ kbd { display: inline-block; padding: 3px 8px; border-radius: 8px; border: 1px s
 .mb-pv-chip { min-width: 160px; max-width: 280px; }
 .mb-pv-chip .ch { margin-top: 0; pointer-events: none; }
 
+
+/* A l'ordinador, el títol s'escurça (…) en lloc de fer saltar la barra a dues files (p. ex. en català) */
+@media (min-width: 1240px) {
+  .top { flex-wrap: nowrap; }
+  .top h2 { flex: 1 1 0; min-width: 210px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .top .sqw { flex: 0 1 190px; min-width: 110px; }
+}

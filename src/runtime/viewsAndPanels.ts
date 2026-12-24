@@ -564,7 +564,8 @@ export function closeModal(): void {
   runtimeCtx.E = null;
   runtimeCtx.draft = null;
   $('#md')?.classList.remove('on');
-  after();
+  // Amb historial: així «desfés» també recupera esdeveniments creats, editats o esborrats al formulari
+  (runtimeCtx.afterFn || after)();
 }
 
 // Diary

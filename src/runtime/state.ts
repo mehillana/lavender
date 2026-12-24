@@ -1,5 +1,21 @@
 import { addDays, isoWeek, pad2, parseIsoDate, toIsoDate, weekStart } from '../logic/calendarLogic';
 
+/** Idioma inicial: el primer idioma del navegador que Lavender sap parlar; si no, anglès. */
+function idiomaNavegador(): 'en' | 'ca' | 'fr' | 'oc' | 'zh' | 'pt' | 'ja' {
+  const suportats = ['ca', 'en', 'fr', 'oc', 'zh', 'pt', 'ja'] as const;
+  const llista = typeof navigator !== 'undefined' ? navigator.languages?.length ? navigator.languages : [navigator.language] : [];
+  for (const l of llista) {
+    const codi = (l || '').toLowerCase().split('-')[0];
+    const trobat = suportats.find((s) => s === codi);
+    if (trobat) return trobat;
+  }
+  return 'en';
+}
+
+/** Nom del calendari per defecte en l'idioma inicial. */
+const NOM_JO: Record<string, string> = { ca: 'Jo', en: 'Me', fr: 'Moi', oc: 'Ieu', pt: 'Eu', ja: '私', zh: '我' };
+const nomJo = (): string => NOM_JO[idiomaNavegador()] || 'Me';
+
 export interface NoteBlock {
   t: 'h' | 'p' | 'c' | 'r' | string;
   x: string;
@@ -115,7 +131,7 @@ export const TG: Array<[string, string[]]> = [
 ];
 
 export const defaultState = (): LavenderState => ({
-  cals: [{ id: 'c0', name: 'Me', color: COL[0], on: 1 }],
+  cals: [{ id: 'c0', name: nomJo(), color: COL[0], on: 1 }],
   ev: [],
   ty: { event: 1, celebration: 1, task: 1, other: 1 },
   q: {},
@@ -131,7 +147,7 @@ export const defaultState = (): LavenderState => ({
   bg: 'yakisoba',
   bgv: 13,
   font: 'simple',
-  lang: 'en',
+  lang: idiomaNavegador(),
   pf: { n: '', c: COL[0], m: '' },
   fo: { c: 1, lg: 0, th: 0, mt: 0, dt: 0 },
   dy: {},
@@ -161,7 +177,7 @@ export function loadState(): void {
     S.ms = Object.assign({ open: 1, model: 'yakisoba-1', hist: [] }, S.ms);
     S.mbp = S.mbp || [];
     if (S.wd === undefined) S.wd = 1;
-    if (!S.cals || !S.cals.length) S.cals = [{ id: 'c0', name: 'Me', color: COL[0], on: 1 }];
+    if (!S.cals || !S.cals.length) S.cals = [{ id: 'c0', name: nomJo(), color: COL[0], on: 1 }];
   } catch {
     // ignore corrupt storage
   }
