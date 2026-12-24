@@ -5,7 +5,7 @@ import { mountLavender } from './runtime/mountLavender';
 const PERFIL_URL =
   typeof window !== 'undefined' && window.location.hostname.endsWith('mehillana.cat')
     ? 'https://mehillana.cat/'
-    : 'https://mehillana.github.io/mehillana/';
+    : 'https://mehillana.github.io/';
 
 const Chevron = () => (
   <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
