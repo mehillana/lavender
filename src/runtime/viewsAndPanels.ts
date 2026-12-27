@@ -381,7 +381,7 @@ export function side(): void {
     `<div class="cr${S.mo ? '' : ' off'}" data-z="mo"><i style="--c:#8a9bd6"></i><span>${tt('Moon phases')}</span></div></details>` +
     `<details class="fd" data-f="th"${S.fo.th ? ' open' : ''}><summary>${tt('Theme')}</summary>${themesHtml}` +
     `<div class="sh">${tt('Typography')}</div><div class="ftw">${F.map(
-      ([k, n, f]) => `<button type="button" class="ft${(k === 'cubed') === cuF ? ' on' : ''}" data-ft="${k}"><b>${n}</b><small>${f}</small></button>`
+      ([k, n, f]) => `<button type="button" class="ft${(k === 'cubed') === cuF ? ' on' : ''}" data-ft="${k}"><b>${tt(n)}</b><small>${f}</small></button>`
     ).join('')}</div></details>` +
     `<details class="fd" data-f="mt"${S.fo.mt ? ' open' : ''}><summary>${tt('More tools')}</summary>` +
     `<div class="rw"><button class="ib" data-wk>${tt('Share this week')}</button><button class="ib" data-pr>${tt('Print / PDF')}</button></div>` +

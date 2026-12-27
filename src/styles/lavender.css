@@ -567,3 +567,51 @@ kbd { display: inline-block; padding: 3px 8px; border-radius: 8px; border: 1px s
   .top h2 { flex: 1 1 0; min-width: 210px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .top .sqw { flex: 0 1 190px; min-width: 110px; }
 }
+
+/* Tria d'idioma en entrar */
+#tria-idioma { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 20px; background: rgba(12, 8, 30, .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); animation: tiIn .3s ease; }
+#tria-idioma.fora { opacity: 0; transition: opacity .25s; }
+@keyframes tiIn { from { opacity: 0; } }
+#tria-idioma .ti-caixa { width: min(420px, 100%); border-radius: 26px; padding: 26px 22px 20px; text-align: center; color: #fff; border: 1px solid rgba(255, 255, 255, .16); background: linear-gradient(160deg, rgba(60, 40, 110, .92), rgba(24, 16, 48, .94)); }
+#tria-idioma img { border-radius: 12px; margin: 0 auto 10px; display: block; }
+#tria-idioma h2 { font-size: 22px; font-weight: 700; letter-spacing: -.02em; margin: 0 0 16px; }
+#tria-idioma h2 span { display: block; font-size: 14px; font-weight: 500; opacity: .7; margin-top: 2px; }
+#tria-idioma .ti-llista { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#tria-idioma .ti-llista button { padding: 13px 10px; border-radius: 14px; font-size: 15px; font-weight: 600; color: #fff; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); transition: transform .18s, background .18s; }
+#tria-idioma .ti-llista button:hover, #tria-idioma .ti-llista button:focus-visible { background: rgba(255, 255, 255, .18); transform: translateY(-1px); outline: none; }
+#tria-idioma .ti-llista .ti-primer { grid-column: 1 / -1; background: linear-gradient(90deg, #ffb36b, #ff6f9c 55%, #a37bff); border: 0; font-size: 17px; padding: 15px; }
+#tria-idioma p { font-size: 12.5px; opacity: .65; margin: 14px 0 0; }
+
+/* Pestanyes que només surten al mòbil */
+.nomes-mobil { display: none; }
+
+/* Mòbil: capçalera més endreçada, apps al peu i setmana llegible */
+@media (max-width: 860px) {
+  .nomes-mobil { display: inline-flex; }
+  #more-tabs-dd { display: none !important; }
+  .top { padding: 8px 10px 10px; gap: 8px; border-radius: 22px; }
+  .top .logo { order: 1; font-size: 0; gap: 0; }
+  .top .logo .logo-icon { width: 30px; height: 30px; }
+  #tl { order: 2; flex: 1 1 0; min-width: 0; font-size: 18px; padding-left: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-right: 0; }
+  #tl .wn { font-size: 10.5px; margin-left: 6px; padding: 1px 7px; }
+  #tools-dd { order: 3; }
+  #tools-dd .dd-btn { padding: 7px 11px; font-size: 13px; }
+  #pft { order: 4; }
+  .top::after { content: ""; order: 5; flex-basis: 100%; height: 0; }
+  .nav-sg { order: 6; flex: 1 1 auto; justify-content: space-between; }
+  .nav-sg button { padding: 7px 14px; }
+  #views { order: 7; }
+  #app[data-tab="ms"] .top::after, #app:not([data-tab="cal"]) .top::after { display: none; }
+  #strip { padding: 0 8px; font-size: 12.5px; }
+  #view { padding: 8px; border-radius: 20px; }
+  .th, .bd { grid-template-columns: 34px repeat(var(--n), 1fr); }
+  .hd { padding: 6px 1px; font-size: 11.5px; line-height: 1.2; }
+  #tabs { gap: 4px; }
+  #tabs button { min-width: 0; padding: 9px 12px; font-size: 12.5px; }
+}
+#tria-idioma .ti-llista .ti-primer:hover, #tria-idioma .ti-llista .ti-primer:focus-visible { background: linear-gradient(90deg, #ffb36b, #ff6f9c 55%, #a37bff); box-shadow: 0 0 0 3px rgba(255, 255, 255, .35); }
+@media (max-width: 860px) {
+  .top .sp1 { display: none !important; }
+  .top .logo { margin-right: auto; }
+  #app[data-tab="cal"] .top .logo { margin-right: 0; }
+}

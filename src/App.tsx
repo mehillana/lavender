@@ -44,8 +44,8 @@ export default function App() {
                 <Chevron />
               </button>
               <div className="dd-menu">
-                <a className="dd-item" href="#lxm" style={{ textDecoration: 'none' }}>
-                  <span>Mangosoft</span>
+                <a className="dd-item" href="#lx-com" style={{ textDecoration: 'none' }}>
+                  <span>How it works</span>
                 </a>
                 <a className="dd-item" href="#lx-live-sec" style={{ textDecoration: 'none' }}>
                   <span>World days</span>
@@ -55,7 +55,7 @@ export default function App() {
                 </a>
                 <div className="dd-sep" />
                 <a className="dd-item" href={PERFIL_URL} target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
-                  <span>mehillana.cat</span>
+                  <span>/mehillana</span>
                 </a>
               </div>
             </div>
@@ -69,22 +69,18 @@ export default function App() {
             <div>
               <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center', marginBottom: '16px' }}>
                 <span className="eb" style={{ marginBottom: 0 }}>
-                  Private · Open source · 100% local
+                  Private · Open source · No account
                 </span>
               </div>
-              <h1>
-                Tired of your life being a calendar with more questions than answers? <em>Here is Lavender.</em>
-              </h1>
-              <p className="ld">
-                Meet the Mangosoft bar, powered by the local yakisoba engine. Choose the type, day and name, add more days or change everything at once, and watch it happen live on your calendar.
-              </p>
+              <h1>A calm calendar for your whole life. <em>And it stays on your device.</em></h1>
+              <p className="ld">Write “dinner with Marta on Friday at 9” and Lavender puts it on the right day. Events, tasks, birthdays, a diary and habits, all in one place.</p>
               <div className="lxc">
                 <button type="button" className="lxb" data-open>
                   Open Lavender, it's free
                 </button>
-                <a href="#lxm">
+                <a href="#lx-com">
                   <button type="button" className="lxg">
-                    See the bar in action
+                    See how it works
                   </button>
                 </a>
               </div>
@@ -122,46 +118,39 @@ export default function App() {
 
           <div className="lxm">
             <div>
-              <span>Calendar</span>
-              <span>Tasks</span>
-              <span>Celebrations</span>
-              <span>Diary</span>
-              <span>Habits</span>
-              <span>World days</span>
-              <span>Mangosoft</span>
-              <span>Calendar</span>
-              <span>Tasks</span>
-              <span>Celebrations</span>
-              <span>Diary</span>
-              <span>Habits</span>
-              <span>World days</span>
-              <span>Mangosoft</span>
+              {['Calendar', 'Tasks', 'Celebrations', 'Diary', 'Habits', 'World days', 'Focus', 'Calendar', 'Tasks', 'Celebrations', 'Diary', 'Habits', 'World days', 'Focus'].map((x, i) => (
+                <span key={i}>{x}</span>
+              ))}
             </div>
           </div>
 
           <section>
             <h2>What is lavender.</h2>
-            <p className="lxw">
-              lavender. is a private, open source calendar that lives in your browser. It brings your events, tasks, celebrations, diary and habits into one calm place, with a bar, Mangosoft, where you simply choose what you want.
-            </p>
+            <p className="lxw">Lavender is a free calendar that works in your browser, with no account and nothing sent to any server. You can write what you want to do in your own words, or tap a day on the calendar.</p>
           </section>
 
           <section>
-            <h2>How lavender works</h2>
-            <div className="lxk4">
+            <h2>What you can do</h2>
+            <div className="lxk3">
               <div className="lxk">
-                <h3>Add anything</h3>
-                <p>Click the grid or use the Mangosoft bar. Events, tasks, celebrations and repeats, with reminders and notes.</p>
+                <h3>Write it your way</h3>
+                <p>Type a sentence like “Marta’s birthday on 3 May” and Lavender finds the day, the time and the people.</p>
               </div>
               <div className="lxk">
                 <h3>See your time</h3>
-                <p>
-                  Day, week, month, year and agenda views, with week numbers and a go-to-date picker. Every calendar has its own color, and you can show or hide each one.
-                </p>
+                <p>Day, week, month, year and agenda views, with week numbers and a go-to-date picker. Every calendar has its own color, and you can show or hide each one.</p>
               </div>
               <div className="lxk">
                 <h3>Keep your life together</h3>
                 <p>A private diary with mood colors, habits and time blocks, all in one calm place.</p>
+              </div>
+              <div className="lxk">
+                <h3>Change many things at once</h3>
+                <p>Move, colour or delete several events in one go, and undo it with one tap.</p>
+              </div>
+              <div className="lxk">
+                <h3>An assistant that helps</h3>
+                <p>Ask for a summary of your day or week. It warns you when a day is too full or has no breaks.</p>
               </div>
               <div className="lxk">
                 <h3>World days</h3>
@@ -170,83 +159,29 @@ export default function App() {
             </div>
           </section>
 
-          <section id="lxm">
-            <h2>One engine. One goal: your time.</h2>
-            <div className="lxk3">
-              <div className="lxk pro">
-                <span className="lxbd">Local</span>
-                <h3>yakisoba-1</h3>
-                <p>The one engine behind the bar: bulk changes, summaries, conflict checks and saved bars, all in your browser.</p>
-              </div>
-              <div className="lxk">
-                <h3>Long-term memory</h3>
-                <p>It looks back through months of your own history, locally.</p>
-              </div>
-              <div className="lxk">
-                <h3>Focus blocks and conflict fixes</h3>
-                <p>It suggests focus blocks in your gaps and offers three better slots when events collide. Nothing is booked without your tap.</p>
-              </div>
-            </div>
-          </section>
-
-          <section>
-            <h2>Built down to the last detail</h2>
-            <div className="lxk4">
-              <div className="lxk">
-                <h3>Polished glass &amp; motion</h3>
-                <p>Yakisoba polished down to the last pixel: softer glass, gradient edges and calm motion.</p>
-              </div>
-              <div className="lxk">
-                <h3>Private &amp; browser-local</h3>
-                <p>Everything runs inside your browser with zero accounts, zero tracking, and instant .ics or .json export.</p>
-              </div>
-              <div className="lxk">
-                <h3>A bar, not a chat</h3>
-                <p>Mangosoft is now a bar of selectors: type, day, name, days, time, repeat, person and colour.</p>
-              </div>
-              <div className="lxk">
-                <h3>Change everything at once</h3>
-                <p>Filter by type, name or dates, see how many items match, then set, move, duplicate, colour or delete them all.</p>
-              </div>
-              <div className="lxk">
-                <h3>Saved bars</h3>
-                <p>Save any bar as a preset and run it again with one tap.</p>
-              </div>
-              <div className="lxk">
-                <h3>Daily and weekly summaries</h3>
-                <p>Ask yakisoba-1 for a recap of your day or week. Overloaded days and missing breaks get flagged.</p>
-              </div>
-              <div className="lxk">
-                <h3>Monthly quests</h3>
-                <p>Ideas you can add to your calendar in one click.</p>
-              </div>
-              <div className="lxk">
-                <h3>Two typefaces</h3>
-                <p>Lavender Simple Google or Lavender Github Cubed. Choose yours in Settings.</p>
-              </div>
-            </div>
-          </section>
-
-          <section>
-            <h2>How the bar works</h2>
+          <section className="lxhw" id="lx-com">
+            <h2>Up and running in three steps</h2>
             <div className="lxk3">
               <div className="lxk">
-                <h3>Choose</h3>
-                <p>Pick the type, day, name and more with simple selectors.</p>
+                <b className="stn">1</b>
+                <h3>Write it or tap it</h3>
+                <p>Write a sentence, use the quick bar, or tap any day or hour on the calendar.</p>
               </div>
               <div className="lxk">
-                <h3>Preview</h3>
-                <p>The bar tells you what will happen and how many items match, before you press go.</p>
+                <b className="stn">2</b>
+                <h3>Lavender understands</h3>
+                <p>Dates, times, people and repeats are read for you and placed on the right calendar.</p>
               </div>
               <div className="lxk">
-                <h3>Apply live</h3>
-                <p>Each step appears on your calendar as it happens, with undo one tap away.</p>
+                <b className="stn">3</b>
+                <h3>Keep it, move it, share it</h3>
+                <p>Star what matters, colour your events, and export to Google or Apple Calendar with .ics.</p>
               </div>
             </div>
           </section>
 
           <section>
-            <h2>Pick it your way</h2>
+            <h2>Try an example</h2>
             <p className="lxf">Tap one to load it into the bar.</p>
             <div id="lxx" />
           </section>
@@ -267,27 +202,6 @@ export default function App() {
             </div>
           </section>
 
-          <section className="lxhw">
-            <h2>Up and running in three steps</h2>
-            <div className="lxk3">
-              <div className="lxk">
-                <b className="stn">1</b>
-                <h3>Choose it or click it</h3>
-                <p>Use the Mangosoft bar, write a sentence in the Smart bar, or click any day or hour on the grid.</p>
-              </div>
-              <div className="lxk">
-                <b className="stn">2</b>
-                <h3>Lavender understands</h3>
-                <p>Dates, times, people and repeats are read for you and placed on the right calendar.</p>
-              </div>
-              <div className="lxk">
-                <b className="stn">3</b>
-                <h3>Keep it, move it, share it</h3>
-                <p>Star what matters, colour your events, and export to Google or Apple Calendar with .ics.</p>
-              </div>
-            </div>
-          </section>
-
           <section>
             <h2>Lavender vs Google and Apple Calendar</h2>
             <div className="cmpw">
@@ -301,42 +215,12 @@ export default function App() {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr>
-                    <td>Talk to it in plain language</td>
-                    <td>✓</td>
-                    <td>·</td>
-                    <td>·</td>
-                  </tr>
-                  <tr>
-                    <td>Works with no account</td>
-                    <td>✓</td>
-                    <td>✗</td>
-                    <td>✗</td>
-                  </tr>
-                  <tr>
-                    <td>Your data stays on your device</td>
-                    <td>✓</td>
-                    <td>✗</td>
-                    <td>·</td>
-                  </tr>
-                  <tr>
-                    <td>Notes and checklists inside events</td>
-                    <td>✓</td>
-                    <td>·</td>
-                    <td>·</td>
-                  </tr>
-                  <tr>
-                    <td>Focus timer, diary and habits</td>
-                    <td>✓</td>
-                    <td>✗</td>
-                    <td>✗</td>
-                  </tr>
-                  <tr>
-                    <td>Import and export .ics</td>
-                    <td>✓</td>
-                    <td>✓</td>
-                    <td>✓</td>
-                  </tr>
+                  <tr><td>Talk to it in plain language</td><td>✓</td><td>·</td><td>·</td></tr>
+                  <tr><td>Works with no account</td><td>✓</td><td>✗</td><td>✗</td></tr>
+                  <tr><td>Your data stays on your device</td><td>✓</td><td>✗</td><td>·</td></tr>
+                  <tr><td>Notes and checklists inside events</td><td>✓</td><td>·</td><td>·</td></tr>
+                  <tr><td>Focus timer, diary and habits</td><td>✓</td><td>✗</td><td>✗</td></tr>
+                  <tr><td>Import and export .ics</td><td>✓</td><td>✓</td><td>✓</td></tr>
                 </tbody>
               </table>
             </div>
@@ -347,6 +231,10 @@ export default function App() {
             <details>
               <summary>Is it really free?</summary>
               <p>Yes. It is open source, with no ads and no paid tier.</p>
+            </details>
+            <details>
+              <summary>Is it in Catalan?</summary>
+              <p>Lavender works in Catalan, English, French, Aranese, Portuguese, Japanese and Chinese, and you can change the language at any time.</p>
             </details>
             <details>
               <summary>Can I use it with Google or Apple Calendar?</summary>
@@ -360,7 +248,7 @@ export default function App() {
 
           <section className="lxpv">
             <h2>100% local. 100% yours.</h2>
-            <p>yakisoba-1 runs in your browser. Your calendar and diary never leave your device. No servers, no accounts, no tracking.</p>
+            <p>Lavender runs in your browser. Your calendar and diary never leave your device. No servers, no accounts, no tracking.</p>
           </section>
 
           <section className="lxz">
@@ -391,7 +279,19 @@ export default function App() {
               Calendar
             </button>
             <button type="button" data-p="ms">
-              Mangosoft
+              Assistant
+            </button>
+            <button type="button" data-p="diary" className="nomes-mobil">
+              Diary
+            </button>
+            <button type="button" data-p="focus" className="nomes-mobil">
+              Focus
+            </button>
+            <button type="button" data-p="ins" className="nomes-mobil">
+              Insights
+            </button>
+            <button type="button" data-p="cd" className="nomes-mobil">
+              Countdown
             </button>
           </div>
 

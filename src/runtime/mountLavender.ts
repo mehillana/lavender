@@ -1560,6 +1560,39 @@ export function mountLavender(): () => void {
   // Initial hydration
   applyBg();
   initLang();
+  // Primera visita: es tria l'idioma en entrar a la web
+  const CLAU_IDIOMA = 'lavender:idioma-triat';
+  let jaTriat = false;
+  try { jaTriat = localStorage.getItem(CLAU_IDIOMA) === '1'; } catch { jaTriat = true; }
+  if (!jaTriat) {
+    const caixa = document.createElement('div');
+    caixa.id = 'tria-idioma';
+    caixa.setAttribute('role', 'dialog');
+    caixa.setAttribute('aria-modal', 'true');
+    const ordre: Array<[string, string, string, string]> = [
+      ['ca', 'Català', 'Tria l’idioma', 'El pots canviar més endavant a Eines.'],
+      ['en', 'English', 'Choose your language', 'You can change it later in Tools.'],
+      ['fr', 'Français', 'Choisissez votre langue', 'Vous pourrez la changer plus tard dans Outils.'],
+      ['oc', 'Aranés', 'Tria era lengua', 'Ac pòs cambiar mès tard en Aisines.'],
+      ['pt', 'Português', 'Escolha o idioma', 'Pode mudar mais tarde em Ferramentas.'],
+      ['ja', '日本語', '言語を選んでください', 'あとで「ツール」から変更できます。'],
+      ['zh', '中文', '选择语言', '之后可以在“工具”中更改。'],
+    ];
+    caixa.innerHTML =
+      `<div class="ti-caixa glass"><img src="./icon.svg" alt="" width="44" height="44"><h2>Tria l’idioma <span>· Choose your language</span></h2>` +
+      `<div class="ti-llista">${ordre.map(([c, n]) => `<button type="button" data-idioma="${c}" class="${c === 'ca' ? 'ti-primer' : ''}">${n}</button>`).join('')}</div>` +
+      `<p>El pots canviar més endavant a Eines · You can change it later in Tools.</p></div>`;
+    document.body.appendChild(caixa);
+    caixa.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-idioma]');
+      if (!b) return;
+      setLang(b.dataset.idioma!);
+      try { localStorage.setItem(CLAU_IDIOMA, '1'); } catch { /* res */ }
+      caixa.classList.add('fora');
+      setTimeout(() => caixa.remove(), 260);
+    });
+    setTimeout(() => caixa.querySelector<HTMLButtonElement>('.ti-primer')?.focus(), 50);
+  }
   lxEx();
   updateQuickToolStates();
   if (S.en) {

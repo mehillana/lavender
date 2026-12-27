@@ -9,7 +9,7 @@ function idiomaNavegador(): 'en' | 'ca' | 'fr' | 'oc' | 'zh' | 'pt' | 'ja' {
     const trobat = suportats.find((s) => s === codi);
     if (trobat) return trobat;
   }
-  return 'en';
+  return 'ca';
 }
 
 /** Nom del calendari per defecte en l'idioma inicial. */
@@ -352,7 +352,8 @@ export const hasDiary = (d?: DiaryEntry): boolean =>
   Boolean(d && (d.m >= 0 || d.x || d.g || (d.p && d.p.length) || d.w || d.s));
 
 export const runtimeCtx = {
-  view: 'month' as 'day' | 'week' | 'month' | 'year' | 'agenda',
+  // al mòbil, la setmana es veu millor que el mes sencer
+  view: (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width: 860px)').matches ? 'week' : 'month') as 'day' | 'week' | 'month' | 'year' | 'agenda',
   cur: tdy(),
   TAB: 'cal' as 'cal' | 'focus' | 'ms' | 'diary' | 'ins' | 'cd',
   E: null as CalEvent | null,

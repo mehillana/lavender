@@ -1,9 +1,10 @@
 import baseTranslations from '../data/baseTranslations.json';
 import { I18N_FIXES_AND_NEW, type LangCode } from '../data/i18nFixesAndNew';
 import { I18N_PT_JA_CORE } from '../data/i18nPtJaCore';
+import { I18N_HUMA } from '../data/i18nHuma';
 import { $, $$, S, ac, ad, esc, iso, pad, pd, runtimeCtx, save, tdy, ws } from './state';
 
-type DictMap = Record<string, Partial<Record<Exclude<LangCode, 'en'>, string>>>;
+type DictMap = Record<string, Partial<Record<LangCode, string>>>;
 const DICT: DictMap = Object.create(null);
 
 for (const [k, v] of Object.entries(baseTranslations as DictMap)) {
@@ -13,6 +14,10 @@ for (const [k, v] of Object.entries(I18N_PT_JA_CORE)) {
   DICT[k] = Object.assign(DICT[k] || {}, v);
 }
 for (const [k, v] of Object.entries(I18N_FIXES_AND_NEW)) {
+  DICT[k] = Object.assign(DICT[k] || {}, v);
+}
+// els textos humans, sense noms en clau, passen per davant de tot (també en anglès)
+for (const [k, v] of Object.entries(I18N_HUMA)) {
   DICT[k] = Object.assign(DICT[k] || {}, v);
 }
 
@@ -52,10 +57,8 @@ export let DI = DIS[S.lang] || DIS.en;
 export function tt(k: string, ...a: Array<string | number>): string {
   const lang = S.lang;
   let s = k;
-  if (lang !== 'en') {
-    const entry = DICT[k];
-    if (entry && entry[lang]) s = entry[lang] as string;
-  }
+  const entry = DICT[k];
+  if (entry && entry[lang]) s = entry[lang] as string;
   a.forEach((x, j) => {
     s = s.split('{' + j + '}').join(String(x));
   });

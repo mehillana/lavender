@@ -949,7 +949,7 @@ export function mbR(): void {
         .map((p, i) => `<span class="mb-pr"><button class="mb-pb" data-mb="pl:${i}">${esc(p.n)}</button><u data-mb="pd:${i}">×</u></span>`)
         .join('')}</div>`
     : '';
-  el.innerHTML = `<div class="mbh"><b>Mangosoft</b><span>${tt('Pick it. Watch it move.')}</span><i style="flex:1"></i><button class="ib" data-mb="un">${tt(
+  el.innerHTML = `<div class="mbh"><b>${tt('Assistant')}</b><span>${tt('Pick it. Watch it move.')}</span><i style="flex:1"></i><button class="ib" data-mb="un">${tt(
     'Undo'
   )}</button></div><div class="mb-bar">${b}<button class="mb-go" id="mbg" data-mb="go">${tt(
     M === 'create' ? 'Create' : M === 'change' ? 'Apply' : 'Ask'
